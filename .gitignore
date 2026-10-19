@@ -1,0 +1,12 @@
+# Obsidian per-device window state
+.obsidian/workspace.json
+.obsidian/workspaces.json
+
+# Keep device-specific plugins and their credentials local
+.obsidian/plugins/
+.obsidian/community-plugins.json
+
+# Local trash and operating-system files
+.trash/
+.DS_Store
+Thumbs.db
