@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">拆围机制：从七人包围到连续局部交锋</title>
+  <desc id="desc">左侧是七名敌人接近玩家；中间玩家踢动椅子分隔追兵；右侧玩家越过柜台，先面对两名敌人，其余敌人绕路追来。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2f424b"/></marker>
+    <marker id="teal-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#087f74"/></marker>
+    <style>
+      text { font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #17252c; }
+      .head { font-size: 27px; font-weight: 700; }
+      .label { font-size: 19px; font-weight: 700; }
+      .body { font-size: 15px; }
+      .small { font-size: 13px; }
+      .zone { fill: #f5f7f6; stroke: #d7e0de; stroke-width: 2; }
+      .enemy { fill: #d96948; stroke: #af4b2f; stroke-width: 2; }
+      .player { fill: #087f74; stroke: #075e57; stroke-width: 2; }
+    </style>
+  </defs>
+  <rect width="1200" height="500" fill="#ffffff"/>
+  <text x="40" y="45" class="head">拆围：改变敌人抵达的顺序</text>
+  <text x="40" y="74" class="body">短动作改变人、物、通道的位置，让大群敌人暂时分批接触玩家。</text>
+
+  <rect x="40" y="106" width="340" height="316" rx="6" class="zone"/>
+  <rect x="430" y="106" width="340" height="316" rx="6" class="zone"/>
+  <rect x="820" y="106" width="340" height="316" rx="6" class="zone"/>
+  <text x="60" y="140" class="label">1  压力汇合</text>
+  <text x="450" y="140" class="label">2  借物错开追路</text>
+  <text x="840" y="140" class="label">3  越障形成局部</text>
+
+  <circle cx="188" cy="262" r="27" class="player"/><text x="188" y="268" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">玩家</text>
+  <circle cx="123" cy="204" r="15" class="enemy"/><circle cx="265" cy="193" r="15" class="enemy"/>
+  <circle cx="290" cy="249" r="15" class="enemy"/><circle cx="274" cy="311" r="15" class="enemy"/>
+  <circle cx="96" cy="294" r="15" class="enemy"/><circle cx="126" cy="346" r="15" class="enemy"/><circle cx="216" cy="354" r="15" class="enemy"/>
+  <path d="M270 213 L225 241 M274 256 L227 260 M258 307 L220 282" stroke="#d96948" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="60" y="390" class="body">侧翼与退路同时被挤压</text>
+
+  <circle cx="520" cy="252" r="27" class="player"/><text x="520" y="258" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">玩家</text>
+  <path d="M564 289 l56 -12 l12 18 l-56 12 Z" fill="#e6b452" stroke="#8c6930" stroke-width="2"/>
+  <path d="M558 270 Q590 273 612 283" fill="none" stroke="#087f74" stroke-width="4" marker-end="url(#teal-arrow)"/>
+  <circle cx="686" cy="215" r="15" class="enemy"/><circle cx="704" cy="264" r="15" class="enemy"/>
+  <circle cx="621" cy="344" r="15" class="enemy"/><circle cx="672" cy="350" r="15" class="enemy"/><circle cx="729" cy="345" r="15" class="enemy"/>
+  <path d="M589 319 L748 319" stroke="#d96948" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="452" y="392" class="body">椅子改变后排敌人的到达时间</text>
+
+  <path d="M886 294 L1078 294" stroke="#8d9b9c" stroke-width="14" stroke-linecap="round"/>
+  <text x="930" y="321" class="small">柜台</text>
+  <circle cx="1010" cy="236" r="27" class="player"/><text x="1010" y="242" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">玩家</text>
+  <circle cx="922" cy="208" r="15" class="enemy"/><circle cx="1092" cy="216" r="15" class="enemy"/>
+  <circle cx="890" cy="346" r="15" class="enemy"/><circle cx="944" cy="353" r="15" class="enemy"/><circle cx="1000" cy="354" r="15" class="enemy"/>
+  <path d="M935 356 Q967 325 982 266" fill="none" stroke="#d96948" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+  <text x="838" y="392" class="body">先应付身边两人，后排仍会追来</text>
+
+  <path d="M386 252 L420 252 M776 252 L810 252" stroke="#2f424b" stroke-width="3" marker-end="url(#arrow)"/>
+  <circle cx="52" cy="457" r="8" class="player"/><text x="70" y="462" class="small">玩家</text>
+  <circle cx="148" cy="457" r="8" class="enemy"/><text x="166" y="462" class="small">敌人</text>
+  <rect x="252" y="450" width="21" height="13" fill="#e6b452" stroke="#8c6930"/><text x="284" y="462" class="small">物件／障碍</text>
+  <text x="818" y="462" class="small">示意关系，不代表固定击倒人数或必经路线</text>
+</svg>
