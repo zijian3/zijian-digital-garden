@@ -26,14 +26,14 @@
   <text x="450" y="140" class="label">2  借物错开追路</text>
   <text x="840" y="140" class="label">3  越障形成局部</text>
 
-  <circle cx="188" cy="262" r="27" class="player"/><text x="188" y="268" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">玩家</text>
+  <circle cx="188" cy="262" r="27" class="player"/><text x="188" y="268" text-anchor="middle" font-size="15" font-weight="700" style="fill:#ffffff">玩家</text>
   <circle cx="123" cy="204" r="15" class="enemy"/><circle cx="265" cy="193" r="15" class="enemy"/>
   <circle cx="290" cy="249" r="15" class="enemy"/><circle cx="274" cy="311" r="15" class="enemy"/>
   <circle cx="96" cy="294" r="15" class="enemy"/><circle cx="126" cy="346" r="15" class="enemy"/><circle cx="216" cy="354" r="15" class="enemy"/>
   <path d="M270 213 L225 241 M274 256 L227 260 M258 307 L220 282" stroke="#d96948" stroke-width="2" marker-end="url(#arrow)"/>
   <text x="60" y="390" class="body">侧翼与退路同时被挤压</text>
 
-  <circle cx="520" cy="252" r="27" class="player"/><text x="520" y="258" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">玩家</text>
+  <circle cx="520" cy="252" r="27" class="player"/><text x="520" y="258" text-anchor="middle" font-size="15" font-weight="700" style="fill:#ffffff">玩家</text>
   <path d="M564 289 l56 -12 l12 18 l-56 12 Z" fill="#e6b452" stroke="#8c6930" stroke-width="2"/>
   <path d="M558 270 Q590 273 612 283" fill="none" stroke="#087f74" stroke-width="4" marker-end="url(#teal-arrow)"/>
   <circle cx="686" cy="215" r="15" class="enemy"/><circle cx="704" cy="264" r="15" class="enemy"/>
@@ -43,7 +43,7 @@
 
   <path d="M886 294 L1078 294" stroke="#8d9b9c" stroke-width="14" stroke-linecap="round"/>
   <text x="930" y="321" class="small">柜台</text>
-  <circle cx="1010" cy="236" r="27" class="player"/><text x="1010" y="242" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">玩家</text>
+  <circle cx="1010" cy="236" r="27" class="player"/><text x="1010" y="242" text-anchor="middle" font-size="15" font-weight="700" style="fill:#ffffff">玩家</text>
   <circle cx="922" cy="208" r="15" class="enemy"/><circle cx="1092" cy="216" r="15" class="enemy"/>
   <circle cx="890" cy="346" r="15" class="enemy"/><circle cx="944" cy="353" r="15" class="enemy"/><circle cx="1000" cy="354" r="15" class="enemy"/>
   <path d="M935 356 Q967 325 982 266" fill="none" stroke="#d96948" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#arrow)"/>

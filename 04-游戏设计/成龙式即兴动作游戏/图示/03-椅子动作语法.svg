@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610" role="img" aria-labelledby="title desc">
+  <title id="title">同一把椅子的四种情境化用途</title>
+  <desc id="desc">倒地椅子可被跑动踢出，立着的椅子可推倒，玩家也可主动拿起适合持有的椅子；受撞击卡住门口后则成为改变路线的障碍。</desc>
+  <defs>
+    <marker id="teal-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#087f74"/></marker>
+    <style>
+      text { font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #17252c; }
+      .head { font-size: 27px; font-weight: 700; }
+      .label { font-size: 19px; font-weight: 700; }
+      .body { font-size: 15px; }
+      .pill { fill: #e4f2ee; stroke: #79b5a9; stroke-width: 1; }
+      .panel { fill: #f5f7f6; stroke: #d7e0de; stroke-width: 2; }
+      .chair { fill: #e6b452; stroke: #87662e; stroke-width: 3; stroke-linejoin: round; }
+      .player { fill: #087f74; stroke: #075e57; stroke-width: 2; }
+      .enemy { fill: #d96948; stroke: #ad4c31; stroke-width: 2; }
+    </style>
+  </defs>
+  <rect width="1200" height="610" fill="#ffffff"/>
+  <text x="45" y="46" class="head">同一把椅子，四种不同的空间作用</text>
+  <text x="45" y="75" class="body">物件状态和接触方式决定动作。玩家分别表达“即时借用”与“拿起持有”的意图。</text>
+
+  <rect x="45" y="105" width="532" height="207" rx="6" class="panel"/>
+  <rect x="623" y="105" width="532" height="207" rx="6" class="panel"/>
+  <rect x="45" y="342" width="532" height="207" rx="6" class="panel"/>
+  <rect x="623" y="342" width="532" height="207" rx="6" class="panel"/>
+
+  <text x="64" y="139" class="label">倒地：跑动中顺脚踢出</text>
+  <rect x="65" y="154" width="96" height="29" rx="5" class="pill"/><text x="79" y="174" class="body">RB 即时借用</text>
+  <circle cx="126" cy="250" r="22" class="player"/><path d="M147 250 L184 250" stroke="#087f74" stroke-width="5" marker-end="url(#teal-arrow)"/>
+  <path d="M218 224 L280 216 L286 239 L224 248 Z M227 248 L220 266 M282 239 L290 261" class="chair"/>
+  <path d="M300 233 L393 233" stroke="#087f74" stroke-width="4" marker-end="url(#teal-arrow)"/>
+  <circle cx="446" cy="232" r="18" class="enemy"/>
+  <text x="64" y="292" class="body">冲量沿行进线释放；椅子可绊人，也可逼人绕路。</text>
+
+  <text x="642" y="139" class="label">立放：推翻，改变通道宽度</text>
+  <rect x="643" y="154" width="96" height="29" rx="5" class="pill"/><text x="657" y="174" class="body">RB 即时借用</text>
+  <circle cx="694" cy="250" r="22" class="player"/>
+  <path d="M724 236 L764 236" stroke="#087f74" stroke-width="4" marker-end="url(#teal-arrow)"/>
+  <path d="M799 209 L856 209 L856 233 L799 233 Z M806 234 L797 270 M848 233 L857 270 M799 209 L795 190 L851 190" class="chair"/>
+  <path d="M880 215 Q938 191 978 225" fill="none" stroke="#087f74" stroke-width="4" marker-end="url(#teal-arrow)"/>
+  <path d="M1002 202 L1038 244 L1016 261" fill="none" stroke="#87662e" stroke-width="7" stroke-linecap="round"/>
+  <text x="642" y="292" class="body">站位与推力决定倒向；敌人要经过可见动作处理障碍。</text>
+
+  <text x="64" y="376" class="label">拿起：短暂占用身体和路线</text>
+  <rect x="65" y="391" width="89" height="29" rx="5" class="pill"/><text x="79" y="411" class="body">LB 拿起</text>
+  <circle cx="159" cy="481" r="23" class="player"/>
+  <path d="M180 468 L214 447" stroke="#087f74" stroke-width="7" stroke-linecap="round"/>
+  <path d="M214 426 L276 426 L276 448 L214 448 Z M220 448 L212 471 M270 448 L280 471 M214 426 L211 409 L271 409" class="chair"/>
+  <path d="M310 477 L368 477" stroke="#8da29d" stroke-width="13" stroke-linecap="round"/>
+  <text x="64" y="527" class="body">能打、能挡；较大的持有物会限制越障，须主动放下。</text>
+
+  <text x="642" y="376" class="label">撞击后：物件留在场中继续起作用</text>
+  <rect x="643" y="391" width="100" height="29" rx="5" class="pill"/><text x="657" y="411" class="body">状态改变</text>
+  <path d="M875 430 L875 493 M1021 430 L1021 493" stroke="#344952" stroke-width="12"/>
+  <path d="M904 479 L941 451 L973 480 M934 461 L942 491 M972 481 L987 500" fill="none" stroke="#87662e" stroke-width="8" stroke-linecap="round"/>
+  <path d="M772 470 Q817 435 861 453" fill="none" stroke="#d96948" stroke-width="4" stroke-dasharray="7 6"/>
+  <path d="M824 480 Q848 514 889 516" fill="none" stroke="#d96948" stroke-width="4" stroke-dasharray="7 6"/>
+  <text x="642" y="527" class="body">翻倒、卡住或破裂有可见原因；后排追兵改道。</text>
+  <text x="45" y="587" class="body">图中 RB / LB 为建议手柄布局，正式键位仍以实际手感验证为准。</text>
+</svg>

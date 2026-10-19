@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">挡击、踢椅、翻柜台的三格动作分镜</title>
+  <desc id="desc">第一格玩家挡住正面敌人的拳，身后有追兵；第二格玩家边跑边踢倒地椅子，椅子滑向追兵；第三格玩家翻越柜台，追兵被障碍隔开但仍可重新追来。</desc>
+  <defs>
+    <marker id="motion" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#087f74"/></marker>
+    <style>
+      text { font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #17252c; }
+      .head { font-size: 27px; font-weight: 700; }
+      .label { font-size: 18px; font-weight: 700; }
+      .body { font-size: 14px; }
+      .panel { fill: #f5f7f6; stroke: #d7e0de; stroke-width: 2; }
+      .floor { stroke: #8ca29d; stroke-width: 4; }
+      .hero { fill: none; stroke: #087f74; stroke-width: 13; stroke-linecap: round; stroke-linejoin: round; }
+      .foe { fill: none; stroke: #d96948; stroke-width: 13; stroke-linecap: round; stroke-linejoin: round; }
+      .hhead { fill: #087f74; }
+      .fhead { fill: #d96948; }
+      .chair { fill: #e6b452; stroke: #87662e; stroke-width: 4; }
+    </style>
+  </defs>
+  <rect width="1200" height="520" fill="#ffffff"/>
+  <text x="42" y="45" class="head">动作分镜：狼狈发生在局势中，操控仍然清楚</text>
+  <text x="42" y="73" class="body">同一遭遇的三种连续选择。动作可由玩家临场重排，分镜只展示一条可能的因果链。</text>
+  <rect x="43" y="103" width="335" height="335" rx="6" class="panel"/>
+  <rect x="432" y="103" width="335" height="335" rx="6" class="panel"/>
+  <rect x="821" y="103" width="335" height="335" rx="6" class="panel"/>
+  <text x="62" y="139" class="label">01  挡住正面，侧翼正在靠近</text>
+  <text x="451" y="139" class="label">02  顺脚踢椅，错开追兵</text>
+  <text x="840" y="139" class="label">03  越过柜台，换一处局部</text>
+
+  <path d="M61 355 H359" class="floor"/>
+  <circle cx="164" cy="201" r="18" class="hhead"/>
+  <path d="M164 227 L169 290 M163 244 L202 221 M164 248 L135 269 M169 290 L143 348 M169 290 L194 348" class="hero"/>
+  <circle cx="263" cy="201" r="18" class="fhead"/>
+  <path d="M263 227 L254 291 M259 245 L210 224 M261 246 L288 269 M254 291 L232 348 M254 291 L280 348" class="foe"/>
+  <path d="M204 205 Q219 213 213 233" fill="none" stroke="#087f74" stroke-width="5"/>
+  <path d="M88 288 Q113 251 130 254" fill="none" stroke="#d96948" stroke-width="4" stroke-dasharray="7 6"/>
+  <text x="67" y="387" class="body">正面轻击被守住，不强制后退。</text>
+  <text x="67" y="410" class="body">玩家看见侧翼后，决定继续移动。</text>
+
+  <path d="M450 355 H749" class="floor"/>
+  <circle cx="527" cy="209" r="18" class="hhead"/>
+  <path d="M534 230 L552 284 M543 245 L511 263 M543 245 L579 247 M552 284 L516 337 M552 284 L612 315" class="hero"/>
+  <path d="M609 312 L660 306 L667 324 L617 330 Z M612 312 L602 289 M660 322 L679 337" class="chair"/>
+  <path d="M682 315 L715 315" stroke="#087f74" stroke-width="5" marker-end="url(#motion)"/>
+  <circle cx="720" cy="215" r="17" class="fhead"/>
+  <path d="M720 239 L718 292 M719 257 L693 275 M720 257 L744 272 M718 292 L702 348 M718 292 L740 348" class="foe"/>
+  <path d="M472 288 L501 281 M470 307 L499 299" stroke="#087f74" stroke-width="3" stroke-linecap="round"/>
+  <text x="455" y="387" class="body">跑动踢沿行进方向释放冲量。</text>
+  <text x="455" y="410" class="body">敌人反应由站位和椅子轨迹决定。</text>
+
+  <path d="M838 355 H1138" class="floor"/>
+  <path d="M926 306 H1054" stroke="#728e88" stroke-width="24" stroke-linecap="round"/>
+  <path d="M942 318 L942 355 M1038 318 L1038 355" stroke="#728e88" stroke-width="8"/>
+  <circle cx="991" cy="191" r="18" class="hhead"/>
+  <path d="M987 217 L973 263 M981 233 L940 293 M983 232 L1019 269 M973 263 L934 295 M973 263 L1020 302" class="hero"/>
+  <circle cx="869" cy="238" r="16" class="fhead"/>
+  <path d="M869 259 L871 309 M869 272 L841 289 M871 273 L893 289 M871 309 L855 353 M871 309 L892 353" class="foe"/>
+  <circle cx="905" cy="238" r="16" class="fhead"/>
+  <path d="M905 259 L905 309 M905 273 L928 287 M905 309 L890 353 M905 309 L917 353" class="foe"/>
+  <path d="M1071 268 L1110 244" stroke="#087f74" stroke-width="4" marker-end="url(#motion)"/>
+  <text x="844" y="387" class="body">后排被柜台隔开，但会绕行或越过。</text>
+  <text x="844" y="410" class="body">玩家趁时间差进入下一段路线。</text>
+  <text x="43" y="478" class="body">关键验收：人物动作看起来险，按下的防御、踢物方向和越障落点仍可预测。</text>
+</svg>
