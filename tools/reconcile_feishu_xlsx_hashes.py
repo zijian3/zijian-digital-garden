@@ -12,7 +12,7 @@ from repair_feishu_xlsx_dimensions import DIMENSION
 
 
 ROOT = Path(__file__).resolve().parents[1]
-PROJECT = ROOT / "麦琪的花园项目"
+PROJECT = ROOT / "麦琪的花园项目" / "原始导出"
 MANIFEST = PROJECT / ".sync-manifest.json"
 
 

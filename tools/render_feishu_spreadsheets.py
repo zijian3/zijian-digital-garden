@@ -11,7 +11,7 @@ from zipfile import ZipFile
 
 
 ROOT = Path(__file__).resolve().parents[1]
-PROJECT = ROOT / "麦琪的花园项目"
+PROJECT = ROOT / "麦琪的花园项目" / "原始导出"
 PREVIEWS = PROJECT / "_表格预览"
 SHEET_NS = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
 REL_NS = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"

@@ -17,10 +17,11 @@ from urllib.parse import urlsplit
 
 from repair_feishu_xlsx_dimensions import repair as repair_xlsx_dimensions
 from render_feishu_spreadsheets import render_all
+from organize_feishu import build_view
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DEST = ROOT / "麦琪的花园项目"
+DEST = ROOT / "麦琪的花园项目" / "原始导出"
 MANIFEST = DEST / ".sync-manifest.json"
 FORMATS = {
     "docx": ("markdown", "docx"),
@@ -251,6 +252,7 @@ def sync(cli, items):
                 counts["failed"] += 1
                 print(f"FAILED {item.get('title', '<untitled>')}: {exc}", file=sys.stderr)
     render_all()
+    build_view(DEST)
     print(json.dumps(counts, ensure_ascii=False))
     return 1 if counts["failed"] or counts["conflict"] else 0
 
