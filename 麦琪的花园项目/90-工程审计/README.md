@@ -1,4 +1,4 @@
-# 《麦琪的花园》GenerativeGame Git 工作盘点（完整逐提交审查）
+# 《麦琪的花园》工程审计（GenerativeGame Git 工作盘点）
 
 审查时间：2026-10-21。源仓库：`C:\GenerativeGame\GenerativeGame`，截至本地 `master` 的 `8c9006b922` 及当时全部本地引用。本报告只归纳 Git 作者 `wangweichao <wangweichao@autogame.ai>` 的提交；当前项目仓库与本资料库的 Git 配置均使用这个身份。`C:\GenerativeGame` 顶层本身不是 Git 仓库。
 
