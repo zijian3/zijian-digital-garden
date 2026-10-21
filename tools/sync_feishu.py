@@ -2,6 +2,7 @@
 
 import argparse
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import html
 import json
@@ -27,13 +28,19 @@ FORMATS = {
 }
 EXTENSIONS = {"markdown": "md", "docx": "docx", "xlsx": "xlsx", "base": "base", "pptx": "pptx"}
 SEARCH_TYPES = "doc,docx,sheet,bitable,slides,wiki,mindnote"
+MEDIA_RE = re.compile(r"https://feishu\.cn/file/([A-Za-z0-9]+)")
+WHITEBOARD_RE = re.compile(r'<whiteboard token="([A-Za-z0-9]+)"\s*(?:/>|></whiteboard>)')
 
 
 def cli_path():
     name = "lark-cli.cmd" if os.name == "nt" else "lark-cli"
-    found = shutil.which(name)
+    found = os.environ.get("LARK_CLI") or shutil.which(name)
+    if not found and os.name == "nt":
+        cache = Path.home() / "AppData/Local/npm-cache/_npx"
+        candidates = cache.glob("*/node_modules/.bin/lark-cli.cmd")
+        found = next((str(path) for path in sorted(candidates, key=lambda path: path.stat().st_mtime, reverse=True)), None)
     if not found:
-        raise RuntimeError(f"{name} is not on PATH")
+        raise RuntimeError(f"{name} was not found; set LARK_CLI to its full path")
     return found
 
 
@@ -116,6 +123,44 @@ def export(cli, url, kind, fmt, temporary):
     return matches[0]
 
 
+def download_media(cli, token, media_type, temporary):
+    stem = temporary / f"{media_type}-{token}"
+    output = os.path.relpath(stem, ROOT)
+    result = subprocess.run(
+        [cli, "docs", "+media-download", "--type", media_type, "--token", token,
+         "--output", output, "--as", "user", "--format", "json"],
+        cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace",
+        check=False,
+    )
+    if result.returncode:
+        raise RuntimeError(f"Could not download {media_type} {token}: {result.stderr.strip()}")
+    matches = list(temporary.glob(stem.name + ".*"))
+    if len(matches) != 1 or matches[0].stat().st_size == 0:
+        raise RuntimeError(f"Expected one nonempty download for {media_type} {token}")
+    return matches[0]
+
+
+def localize_markdown(cli, text, key, temporary):
+    media = {(match.group(1), "media") for match in MEDIA_RE.finditer(text)}
+    media.update((match.group(1), "whiteboard") for match in WHITEBOARD_RE.finditer(text))
+    if not media:
+        return text, {}
+
+    media_dir = temporary / key[:16]
+    media_dir.mkdir(exist_ok=True)
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        futures = {item: pool.submit(download_media, cli, item[0], item[1], media_dir) for item in media}
+        assets = {item: future.result() for item, future in futures.items()}
+
+    names = {item: f"_assets/{key[:12]}/{path.name}"
+             for item, path in assets.items()}
+    text = MEDIA_RE.sub(lambda match: names[(match.group(1), "media")], text)
+    text = WHITEBOARD_RE.sub(
+        lambda match: f"![画板]({names[(match.group(1), 'whiteboard')]})", text
+    )
+    return text, {names[item]: path for item, path in assets.items()}
+
+
 def save_manifest(manifest):
     DEST.mkdir(exist_ok=True)
     staged = MANIFEST.with_suffix(".tmp")
@@ -146,16 +191,38 @@ def sync(cli, items):
                     counts["conflict"] += 1
                     print(f"CONFLICT {title}: local file changed or destination occupied; skipped")
                     continue
-                if edited and edited == previous.get("edited") and all((DEST / name).exists() for name in names):
+                same_source = edited and edited == previous.get("edited") and all(
+                    (DEST / name).exists() for name in old_files
+                ) and all((DEST / name).exists() for name in names)
+                needs_assets = kind == "docx" and (DEST / names[0]).exists() and bool(
+                    MEDIA_RE.search((DEST / names[0]).read_text(encoding="utf-8")) or
+                    WHITEBOARD_RE.search((DEST / names[0]).read_text(encoding="utf-8"))
+                )
+                if same_source and not needs_assets:
                     counts["unchanged"] += 1
                     continue
-                outputs = [export(cli, url, kind, fmt, temporary) for fmt in FORMATS[kind]]
+                outputs = ([DEST / name for name in names] if same_source else
+                           [export(cli, url, kind, fmt, temporary) for fmt in FORMATS[kind]])
+                if kind == "docx":
+                    markdown, assets = localize_markdown(
+                        cli, outputs[0].read_text(encoding="utf-8"), key, temporary
+                    )
+                    if assets:
+                        staged_markdown = temporary / f"{key[:16]}-localized.md"
+                        staged_markdown.write_text(markdown, encoding="utf-8")
+                        outputs[0] = staged_markdown
                 DEST.mkdir(exist_ok=True)
                 hashes = {}
                 for output, name in zip(outputs, names):
                     target = DEST / name
                     if not target.exists() or sha256(target) != sha256(output):
-                        os.replace(output, target)
+                        if output != target:
+                            os.replace(output, target)
+                    hashes[name] = sha256(target)
+                for name, output in assets.items() if kind == "docx" else ():
+                    target = DEST / name
+                    target.parent.mkdir(parents=True, exist_ok=True)
+                    os.replace(output, target)
                     hashes[name] = sha256(target)
                 manifest[key] = {"title": title, "url": url, "kind": kind, "edited": edited, "files": hashes}
                 save_manifest(manifest)
