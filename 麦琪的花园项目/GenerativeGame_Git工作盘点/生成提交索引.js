@@ -114,6 +114,30 @@ writeCsv('提交文件明细.csv',
     file.file, file.added, file.deleted, file.added === null ? '是' : '否',
     item.onMaster ? '是' : '否', item.parents.length > 1 ? '是' : '否'])));
 
+const binaryCompanions = commits.flatMap((commit) => {
+  const textFiles = new Set(commit.files.filter((file) => file.added !== null).map((file) => file.file));
+  return commit.files.filter((file) => file.added === null).map((file) => {
+    const table = file.file.match(/^Content\/Table\/(.+)\.uasset$/);
+    const map = file.file.match(/^Content\/Maps\/.+\/([^/]+)\.umap$/);
+    const candidates = [];
+    let assetType = '其他资产';
+    if (table) {
+      assetType = '数据表资产';
+      candidates.push(`Tool/Table/${table[1]}.json`);
+    } else if (map) {
+      assetType = '地图资产';
+      candidates.push(`Content/SceneJsonExports/${map[1]}.scene.json`);
+      candidates.push(`Tool/SceneMapEditor/Documents/${map[1]}.smap`);
+      candidates.push(`Tool/SceneMapEditor/Documents/${map[1]}.smap.json`);
+    }
+    return [commit.hash, commit.date, file.file, assetType,
+      candidates.filter((candidate) => textFiles.has(candidate)).join('；')];
+  });
+});
+writeCsv('二进制资产与同提交文本关联.csv',
+  ['完整SHA', '提交日期', '二进制资产路径', '资产类型', '同提交的对应JSON或场景文档'],
+  binaryCompanions);
+
 const monthly = new Map();
 const touched = new Map();
 const topics = new Map();
@@ -137,6 +161,7 @@ const stats = {
   merges: commits.filter((item) => item.parents.length > 1).length,
   fileChanges: commits.reduce((sum, item) => sum + item.files.length, 0),
   binaryChanges: commits.reduce((sum, item) => sum + item.binary, 0),
+  binaryWithSameCommitCompanion: binaryCompanions.filter((row) => row[4]).length,
   monthly: Object.fromEntries([...monthly].sort()),
   topicCommitCounts: Object.fromEntries([...topics].sort((a, b) => b[1] - a[1])),
   topDirectories: [...touched.entries()].sort((a, b) => b[1] - a[1]).slice(0, 50),
