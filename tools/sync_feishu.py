@@ -1,7 +1,9 @@
 """One-way export of documents originally created by the signed-in Feishu user."""
 
 import argparse
+from collections import Counter
 import hashlib
+import html
 import json
 import os
 from pathlib import Path
@@ -14,7 +16,7 @@ from urllib.parse import urlsplit
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DEST = ROOT / "06-飞书同步"
+DEST = ROOT / "麦琪的花园项目"
 MANIFEST = DEST / ".sync-manifest.json"
 FORMATS = {
     "docx": ("markdown", "docx"),
@@ -78,16 +80,17 @@ def search_all(cli):
 def source_info(cli, item):
     meta = item.get("result_meta") or {}
     url = item.get("url") or item.get("doc_url") or meta.get("url")
-    kind = str(item.get("doc_type") or item.get("type") or meta.get("doc_type") or "").lower()
+    kind = str(item.get("doc_type") or item.get("type") or meta.get("doc_type") or meta.get("doc_types") or "").lower()
     if kind not in FORMATS and kind != "mindnote":
         kind = next((part for part in urlsplit(url).path.split("/") if part in FORMATS or part in ("wiki", "mindnote")), kind)
-    title = item.get("title") or meta.get("title") or "未命名"
+    title = html.unescape(item.get("title") or meta.get("title") or item.get("title_highlighted") or "未命名")
     if kind == "wiki":
         detail = call_cli(cli, "drive", "+inspect", "--url", url)
         kind = str(detail.get("type") or detail.get("doc_type") or "").lower()
         url = detail.get("url") or url
         title = detail.get("title") or title
-    return url, kind, title, str(item.get("edit_time") or item.get("edit_time_iso") or "")
+    edited = item.get("edit_time") or meta.get("update_time") or item.get("edit_time_iso") or meta.get("update_time_iso")
+    return url, kind, title, str(edited or "")
 
 
 def filename(title, url, extension):
@@ -171,12 +174,20 @@ def sync(cli, items):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dry-run", action="store_true", help="List the number of matching documents without exporting")
+    parser.add_argument("--limit", type=int, help="Sync at most this many search results for a trial run")
     args = parser.parse_args()
+    if args.limit is not None and args.limit < 1:
+        parser.error("--limit must be positive")
     try:
         cli = cli_path()
         items = search_all(cli)
         print(f"Found {len(items)} documents originally created by the signed-in Feishu user")
-        return 0 if args.dry_run else sync(cli, items)
+        if args.dry_run:
+            types = Counter((item.get("result_meta") or {}).get("doc_types") or item.get("entity_type") or "unknown"
+                            for item in items)
+            print(json.dumps(types, ensure_ascii=False, sort_keys=True))
+            return 0
+        return sync(cli, items[:args.limit] if args.limit else items)
     except Exception as exc:
         print(f"Sync stopped: {exc}", file=sys.stderr)
         return 1

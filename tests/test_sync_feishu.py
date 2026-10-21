@@ -13,6 +13,21 @@ SPEC.loader.exec_module(sync_feishu)
 
 
 class FeishuSyncTests(unittest.TestCase):
+    def test_search_metadata_for_wiki_resource(self):
+        item = {
+            "entity_type": "WIKI",
+            "result_meta": {
+                "doc_types": "SHEET",
+                "update_time": 1792555099,
+                "url": "https://example.feishu.cn/wiki/abc",
+            },
+            "title_highlighted": "雪原&amp;沙漠",
+        }
+        with patch.object(sync_feishu, "call_cli") as cli:
+            info = sync_feishu.source_info("fake-cli", item)
+        self.assertEqual(info, ("https://example.feishu.cn/wiki/abc", "sheet", "雪原&沙漠", "1792555099"))
+        cli.assert_not_called()
+
     def test_search_all_follows_every_page_and_deduplicates(self):
         pages = [
             {"results": [{"url": "https://example/docx/1"}], "has_more": True, "page_token": "next"},
@@ -26,7 +41,7 @@ class FeishuSyncTests(unittest.TestCase):
     def test_local_changes_are_never_overwritten(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            dest = root / "06-飞书同步"
+            dest = root / "麦琪的花园项目"
             dest.mkdir()
             url = "https://example/docx/abc"
             name = sync_feishu.filename("Test", url, "md")
@@ -42,7 +57,7 @@ class FeishuSyncTests(unittest.TestCase):
     def test_renamed_document_replaces_only_its_previous_exports(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            dest = root / "06-飞书同步"
+            dest = root / "麦琪的花园项目"
             dest.mkdir()
             url = "https://example/docx/abc"
             old_names = [sync_feishu.filename("Old", url, extension) for extension in ("md", "docx")]
