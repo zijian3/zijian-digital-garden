@@ -1,0 +1,186 @@
+"""One-way export of documents originally created by the signed-in Feishu user."""
+
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+from urllib.parse import urlsplit
+
+
+ROOT = Path(__file__).resolve().parents[1]
+DEST = ROOT / "06-飞书同步"
+MANIFEST = DEST / ".sync-manifest.json"
+FORMATS = {
+    "docx": ("markdown", "docx"),
+    "doc": ("docx",),
+    "sheet": ("xlsx",),
+    "bitable": ("base",),
+    "slides": ("pptx",),
+}
+EXTENSIONS = {"markdown": "md", "docx": "docx", "xlsx": "xlsx", "base": "base", "pptx": "pptx"}
+SEARCH_TYPES = "doc,docx,sheet,bitable,slides,wiki,mindnote"
+
+
+def cli_path():
+    name = "lark-cli.cmd" if os.name == "nt" else "lark-cli"
+    found = shutil.which(name)
+    if not found:
+        raise RuntimeError(f"{name} is not on PATH")
+    return found
+
+
+def call_cli(cli, *args):
+    result = subprocess.run(
+        [cli, *args, "--as", "user", "--format", "json"],
+        cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace",
+        check=False,
+    )
+    try:
+        payload = json.loads(result.stdout if result.returncode == 0 else result.stderr)
+    except json.JSONDecodeError as exc:
+        raise RuntimeError(f"lark-cli {args[0]} returned non-JSON output (exit {result.returncode})") from exc
+    if result.returncode != 0 or payload.get("ok") is False:
+        error = payload.get("error", payload)
+        raise RuntimeError(f"lark-cli {args[0]}: {error.get('message', error)}; {error.get('hint', '')}")
+    return payload.get("data", payload)
+
+
+def search_all(cli):
+    found = {}
+    page_token = None
+    seen_pages = set()
+    while True:
+        args = ["drive", "+search", "--query", "", "--created-by-me", "--doc-types", SEARCH_TYPES, "--page-size", "20"]
+        if page_token:
+            args.extend(["--page-token", page_token])
+        page = call_cli(cli, *args)
+        if not isinstance(page.get("results"), list):
+            raise RuntimeError("Unexpected search response: results is missing")
+        for item in page["results"]:
+            url = item.get("url") or item.get("doc_url") or (item.get("result_meta") or {}).get("url")
+            if not url:
+                raise RuntimeError(f"Search result has no URL: {item.get('title', '<untitled>')}")
+            found[url] = item
+        if not page.get("has_more"):
+            return list(found.values())
+        page_token = page.get("page_token")
+        if not page_token or page_token in seen_pages:
+            raise RuntimeError("Search pagination stopped or repeated before the final page")
+        seen_pages.add(page_token)
+
+
+def source_info(cli, item):
+    meta = item.get("result_meta") or {}
+    url = item.get("url") or item.get("doc_url") or meta.get("url")
+    kind = str(item.get("doc_type") or item.get("type") or meta.get("doc_type") or "").lower()
+    if kind not in FORMATS and kind != "mindnote":
+        kind = next((part for part in urlsplit(url).path.split("/") if part in FORMATS or part in ("wiki", "mindnote")), kind)
+    title = item.get("title") or meta.get("title") or "未命名"
+    if kind == "wiki":
+        detail = call_cli(cli, "drive", "+inspect", "--url", url)
+        kind = str(detail.get("type") or detail.get("doc_type") or "").lower()
+        url = detail.get("url") or url
+        title = detail.get("title") or title
+    return url, kind, title, str(item.get("edit_time") or item.get("edit_time_iso") or "")
+
+
+def filename(title, url, extension):
+    safe = re.sub(r'[<>:"/\\|?*\x00-\x1f]', "_", title).strip(" .")[:90] or "未命名"
+    suffix = hashlib.sha256(url.encode("utf-8")).hexdigest()[:12]
+    return f"{safe}--{suffix}.{extension}"
+
+
+def sha256(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def export(cli, url, kind, fmt, temporary):
+    stem = hashlib.sha256((url + fmt).encode("utf-8")).hexdigest()[:16]
+    relative_dir = os.path.relpath(temporary, ROOT)
+    result = call_cli(cli, "drive", "+export", "--url", url, "--file-extension", fmt,
+                      "--file-name", stem, "--output-dir", relative_dir)
+    if result.get("ready") is False:
+        raise RuntimeError(f"Export is still processing (ticket {result.get('ticket', 'unknown')})")
+    matches = list(temporary.glob(stem + ".*"))
+    if len(matches) != 1:
+        raise RuntimeError(f"Expected one {fmt} export for {url}, found {len(matches)}")
+    return matches[0]
+
+
+def save_manifest(manifest):
+    DEST.mkdir(exist_ok=True)
+    staged = MANIFEST.with_suffix(".tmp")
+    staged.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    staged.replace(MANIFEST)
+
+
+def sync(cli, items):
+    manifest = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {}
+    counts = {"updated": 0, "unchanged": 0, "conflict": 0, "failed": 0}
+    with tempfile.TemporaryDirectory(prefix=".lark-sync-tmp-", dir=ROOT) as temp_name:
+        temporary = Path(temp_name)
+        for item in items:
+            try:
+                url, kind, title, edited = source_info(cli, item)
+                if kind not in FORMATS:
+                    raise RuntimeError(f"Unsupported Feishu document type: {kind}")
+                key = hashlib.sha256(url.encode("utf-8")).hexdigest()
+                previous = manifest.get(key, {})
+                names = [filename(title, url, EXTENSIONS[fmt]) for fmt in FORMATS[kind]]
+                old_files = previous.get("files", {})
+                locally_changed = any(
+                    (DEST / name).exists() and sha256(DEST / name) != digest
+                    for name, digest in old_files.items()
+                )
+                unexpected_target = any((DEST / name).exists() and name not in old_files for name in names)
+                if locally_changed or unexpected_target:
+                    counts["conflict"] += 1
+                    print(f"CONFLICT {title}: local file changed or destination occupied; skipped")
+                    continue
+                if edited and edited == previous.get("edited") and all((DEST / name).exists() for name in names):
+                    counts["unchanged"] += 1
+                    continue
+                outputs = [export(cli, url, kind, fmt, temporary) for fmt in FORMATS[kind]]
+                DEST.mkdir(exist_ok=True)
+                hashes = {}
+                for output, name in zip(outputs, names):
+                    target = DEST / name
+                    if not target.exists() or sha256(target) != sha256(output):
+                        os.replace(output, target)
+                    hashes[name] = sha256(target)
+                manifest[key] = {"title": title, "url": url, "kind": kind, "edited": edited, "files": hashes}
+                save_manifest(manifest)
+                for old_name in old_files:
+                    if old_name not in hashes and (DEST / old_name).exists():
+                        (DEST / old_name).unlink()
+                counts["updated"] += 1
+                print(f"SYNCED {title}")
+            except Exception as exc:
+                counts["failed"] += 1
+                print(f"FAILED {item.get('title', '<untitled>')}: {exc}", file=sys.stderr)
+    print(json.dumps(counts, ensure_ascii=False))
+    return 1 if counts["failed"] or counts["conflict"] else 0
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--dry-run", action="store_true", help="List the number of matching documents without exporting")
+    args = parser.parse_args()
+    try:
+        cli = cli_path()
+        items = search_all(cli)
+        print(f"Found {len(items)} documents originally created by the signed-in Feishu user")
+        return 0 if args.dry_run else sync(cli, items)
+    except Exception as exc:
+        print(f"Sync stopped: {exc}", file=sys.stderr)
+        return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -10,3 +10,7 @@
 .trash/
 .DS_Store
 Thumbs.db
+
+# Temporary Feishu exports are never committed.
+.lark-sync-tmp*/
+__pycache__/
