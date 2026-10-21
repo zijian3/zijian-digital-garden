@@ -15,6 +15,9 @@ import sys
 import tempfile
 from urllib.parse import urlsplit
 
+from repair_feishu_xlsx_dimensions import repair as repair_xlsx_dimensions
+from render_feishu_spreadsheets import render_all
+
 
 ROOT = Path(__file__).resolve().parents[1]
 DEST = ROOT / "麦琪的花园项目"
@@ -120,6 +123,8 @@ def export(cli, url, kind, fmt, temporary):
     matches = list(temporary.glob(stem + ".*"))
     if len(matches) != 1:
         raise RuntimeError(f"Expected one {fmt} export for {url}, found {len(matches)}")
+    if fmt == "xlsx":
+        repair_xlsx_dimensions(matches[0], True)
     return matches[0]
 
 
@@ -245,6 +250,7 @@ def sync(cli, items):
             except Exception as exc:
                 counts["failed"] += 1
                 print(f"FAILED {item.get('title', '<untitled>')}: {exc}", file=sys.stderr)
+    render_all()
     print(json.dumps(counts, ensure_ascii=False))
     return 1 if counts["failed"] or counts["conflict"] else 0
 
