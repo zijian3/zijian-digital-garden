@@ -13,4 +13,5 @@ Thumbs.db
 
 # Temporary Feishu exports are never committed.
 .lark-sync-tmp*/
+.lark-sync.log*
 __pycache__/

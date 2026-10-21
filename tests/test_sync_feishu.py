@@ -38,7 +38,7 @@ class FeishuSyncTests(unittest.TestCase):
         self.assertEqual(len(items), 2)
         self.assertIn("next", cli.call_args_list[1].args)
 
-    def test_local_changes_are_never_overwritten(self):
+    def test_local_changes_are_preserved_with_separate_incoming_copy(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             dest = root / "麦琪的花园项目"
@@ -46,13 +46,19 @@ class FeishuSyncTests(unittest.TestCase):
             url = "https://example/docx/abc"
             name = sync_feishu.filename("Test", url, "md")
             (dest / name).write_text("local edit", encoding="utf-8")
+
+            def fake_export(_cli, _url, _kind, fmt, temporary):
+                output = temporary / ("export." + fmt)
+                output.write_text("remote edit", encoding="utf-8")
+                return output
+
             with patch.multiple(sync_feishu, ROOT=root, DEST=dest, MANIFEST=dest / ".sync-manifest.json"), \
                  patch.object(sync_feishu, "source_info", return_value=(url, "docx", "Test", "2")), \
-                 patch.object(sync_feishu, "export") as export:
+                 patch.object(sync_feishu, "export", side_effect=fake_export):
                 code = sync_feishu.sync("fake-cli", [{"title": "Test"}])
-            self.assertEqual(code, 1)
+            self.assertEqual(code, 0)
             self.assertEqual((dest / name).read_text(encoding="utf-8"), "local edit")
-            export.assert_not_called()
+            self.assertEqual((dest / "_incoming" / name).read_text(encoding="utf-8"), "remote edit")
 
     def test_renamed_document_replaces_only_its_previous_exports(self):
         with tempfile.TemporaryDirectory() as directory:
