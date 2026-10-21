@@ -7,9 +7,9 @@
   "outsideMaster": 89,
   "snapshots": 36,
   "merges": 40,
-  "fileChanges": 26009,
-  "binaryChanges": 18564,
-  "binaryWithSameCommitCompanion": 2276,
+  "fileChanges": 25923,
+  "binaryChanges": 18484,
+  "binaryWithSameCommitCompanion": 2270,
   "monthly": {
     "2025-10": 24,
     "2025-11": 76,
@@ -45,7 +45,7 @@
     ],
     [
       "Content/Textures/Weapon",
-      4794
+      4782
     ],
     [
       "Tool/SceneMapEditor/Documents",
@@ -57,11 +57,11 @@
     ],
     [
       "Content/Blueprints/Animations",
-      1082
+      1081
     ],
     [
       "Content/Table/Items",
-      720
+      718
     ],
     [
       "Tool/Blueprints/Enemy",
@@ -69,11 +69,11 @@
     ],
     [
       "Content/Table/BiomeMap",
-      707
+      706
     ],
     [
       "Tool/Table/Items",
-      478
+      476
     ],
     [
       "Content/MapGen/SubLevel_Floor",
@@ -81,11 +81,11 @@
     ],
     [
       "Content/Table/AbilitySystem",
-      426
+      425
     ],
     [
       "Tool/Table/BiomeMap",
-      390
+      389
     ],
     [
       "Content/Table/DT_PlaceableItem.uasset",
@@ -93,7 +93,7 @@
     ],
     [
       "Tool/Table/AbilitySystem",
-      359
+      358
     ],
     [
       "Content/Blueprints/Enemy",
@@ -124,11 +124,11 @@
       106
     ],
     [
-      "Tool/Table/CombatRule",
+      "Content/Table/DT_Composites.uasset",
       106
     ],
     [
-      "Content/Table/DT_Composites.uasset",
+      "Tool/Table/CombatRule",
       106
     ],
     [
@@ -148,12 +148,12 @@
       75
     ],
     [
-      "Content/Table/Enemy",
+      "Content/Textures/Player",
       72
     ],
     [
-      "Content/Textures/Player",
-      72
+      "Content/Table/Enemy",
+      71
     ],
     [
       "Tool/ItemValueCalculator/Config",
@@ -161,11 +161,11 @@
     ],
     [
       "Config/DefaultGameplayTags.ini",
-      53
+      54
     ],
     [
       "Tool/Table/Enemy",
-      51
+      50
     ],
     [
       "Content/Table/Store",

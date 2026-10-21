@@ -6,6 +6,9 @@ const { execFileSync, spawn } = require('child_process');
 const repo = process.argv[2] || 'C:\\GenerativeGame\\GenerativeGame';
 const output = __dirname;
 const author = 'wangweichao@autogame.ai';
+const selected = process.argv[3]?.startsWith('--only=')
+  ? new Set(process.argv[3].slice('--only='.length).split(',')) : null;
+const suffix = selected ? '.incremental' : '';
 
 function git(args) {
   return execFileSync('git', args, { cwd: repo, encoding: 'utf8', maxBuffer: 16 * 1024 * 1024 });
@@ -103,7 +106,7 @@ async function main() {
     '--format=%H%x1f%ad%x1f%P%x1f%s']).trim().split(/\r?\n/).map((line) => {
     const [hash, date, parents, subject] = line.split('\x1f');
     return { hash, date, parents: parents.split(' ').filter(Boolean), subject };
-  });
+  }).filter((commit) => !selected || selected.has(commit.hash));
   const rows = [];
   const fileRows = [];
   for (let index = 0; index < commits.length; index++) {
@@ -136,11 +139,11 @@ async function main() {
       process.stderr.write(`inspected ${index + 1}/${commits.length}\n`);
     }
   }
-  writeCsv('逐提交可读Diff审查.csv',
+  writeCsv(`逐提交可读Diff审查${suffix}.csv`,
     ['日期', '完整SHA', '原提交信息', '可读改动文件数', '代码文件数', '代码文件', '新增代码符号',
       'DataTable源文件数', 'DataTable源文件', 'Diff出现的行ID', 'Diff出现的表字段',
       '场景文档及导出数', '场景文件', '实际新增文本行', '实际删除文本行'], rows);
-  writeCsv('逐文件可读Diff审查.csv',
+  writeCsv(`逐文件可读Diff审查${suffix}.csv`,
     ['完整SHA', '路径', '类型', 'Diff片段数', '实际新增文本行', '实际删除文本行',
       'Diff出现的JSON字段', 'Diff新增的Name行', 'Diff删除的Name行',
       '新增描述样本', '删除描述样本', '新增代码符号'], fileRows);
