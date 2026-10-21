@@ -170,7 +170,7 @@ def save_manifest(manifest):
 
 def sync(cli, items):
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {}
-    counts = {"updated": 0, "unchanged": 0, "conflict": 0, "failed": 0}
+    counts = {"updated": 0, "incoming": 0, "unchanged": 0, "conflict": 0, "failed": 0}
     with tempfile.TemporaryDirectory(prefix=".lark-sync-tmp-", dir=ROOT) as temp_name:
         temporary = Path(temp_name)
         for item in items:
@@ -181,27 +181,35 @@ def sync(cli, items):
                 key = hashlib.sha256(url.encode("utf-8")).hexdigest()
                 previous = manifest.get(key, {})
                 names = [filename(title, url, EXTENSIONS[fmt]) for fmt in FORMATS[kind]]
-                old_files = previous.get("files", {})
-                locally_changed = any(
+                original_files = previous.get("files", {})
+                preserve_local = any(
+                    (DEST / name).exists() and sha256(DEST / name) != digest
+                    for name, digest in original_files.items()
+                ) or any((DEST / name).exists() and name not in original_files for name in names)
+                prefix = "_incoming/" if preserve_local else ""
+                target_names = [prefix + name for name in names]
+                files_field = "incoming_files" if preserve_local else "files"
+                edited_field = "incoming_edited" if preserve_local else "edited"
+                old_files = previous.get(files_field, {})
+                incoming_changed = any(
                     (DEST / name).exists() and sha256(DEST / name) != digest
                     for name, digest in old_files.items()
-                )
-                unexpected_target = any((DEST / name).exists() and name not in old_files for name in names)
-                if locally_changed or unexpected_target:
+                ) or any((DEST / name).exists() and name not in old_files for name in target_names)
+                if incoming_changed:
                     counts["conflict"] += 1
-                    print(f"CONFLICT {title}: local file changed or destination occupied; skipped")
+                    print(f"CONFLICT {title}: incoming copy changed or destination occupied; skipped")
                     continue
-                same_source = edited and edited == previous.get("edited") and all(
+                same_source = edited and edited == previous.get(edited_field) and all(
                     (DEST / name).exists() for name in old_files
-                ) and all((DEST / name).exists() for name in names)
-                needs_assets = kind == "docx" and (DEST / names[0]).exists() and bool(
-                    MEDIA_RE.search((DEST / names[0]).read_text(encoding="utf-8")) or
-                    WHITEBOARD_RE.search((DEST / names[0]).read_text(encoding="utf-8"))
+                ) and all((DEST / name).exists() for name in target_names)
+                needs_assets = kind == "docx" and (DEST / target_names[0]).exists() and bool(
+                    MEDIA_RE.search((DEST / target_names[0]).read_text(encoding="utf-8")) or
+                    WHITEBOARD_RE.search((DEST / target_names[0]).read_text(encoding="utf-8"))
                 )
                 if same_source and not needs_assets:
                     counts["unchanged"] += 1
                     continue
-                outputs = ([DEST / name for name in names] if same_source else
+                outputs = ([DEST / name for name in target_names] if same_source else
                            [export(cli, url, kind, fmt, temporary) for fmt in FORMATS[kind]])
                 if kind == "docx":
                     markdown, assets = localize_markdown(
@@ -213,24 +221,27 @@ def sync(cli, items):
                         outputs[0] = staged_markdown
                 DEST.mkdir(exist_ok=True)
                 hashes = {}
-                for output, name in zip(outputs, names):
+                for output, name in zip(outputs, target_names):
                     target = DEST / name
+                    target.parent.mkdir(parents=True, exist_ok=True)
                     if not target.exists() or sha256(target) != sha256(output):
                         if output != target:
                             os.replace(output, target)
                     hashes[name] = sha256(target)
                 for name, output in assets.items() if kind == "docx" else ():
+                    name = prefix + name
                     target = DEST / name
                     target.parent.mkdir(parents=True, exist_ok=True)
                     os.replace(output, target)
                     hashes[name] = sha256(target)
-                manifest[key] = {"title": title, "url": url, "kind": kind, "edited": edited, "files": hashes}
+                manifest[key] = {**previous, "title": title, "url": url, "kind": kind,
+                                 edited_field: edited, files_field: hashes}
                 save_manifest(manifest)
                 for old_name in old_files:
                     if old_name not in hashes and (DEST / old_name).exists():
                         (DEST / old_name).unlink()
-                counts["updated"] += 1
-                print(f"SYNCED {title}")
+                counts["incoming" if preserve_local else "updated"] += 1
+                print(f"{'INCOMING' if preserve_local else 'SYNCED'} {title}")
             except Exception as exc:
                 counts["failed"] += 1
                 print(f"FAILED {item.get('title', '<untitled>')}: {exc}", file=sys.stderr)

@@ -1,3 +1,3 @@
 # 道具生成系统
 
-<whiteboard token="MouIwRZv9hEROsboAzZcJX9CnBg"></whiteboard>
+![画板](_assets/9b4acac0abee/whiteboard-MouIwRZv9hEROsboAzZcJX9CnBg.jpg)
