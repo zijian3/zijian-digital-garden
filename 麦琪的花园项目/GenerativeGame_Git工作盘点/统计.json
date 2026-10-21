@@ -9,6 +9,7 @@
   "merges": 40,
   "fileChanges": 26009,
   "binaryChanges": 18564,
+  "binaryWithSameCommitCompanion": 2276,
   "monthly": {
     "2025-10": 24,
     "2025-11": 76,
