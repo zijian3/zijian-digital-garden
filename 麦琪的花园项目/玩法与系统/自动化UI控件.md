@@ -1,8 +1,8 @@
 # 自动化UI控件
 
-[飞书原件](https://autogame.feishu.cn/wiki/CkgTwL0p5iYVjLkzO4jcIIotnxh) · [XLSX 备份](../原始导出/自动化UI控件--cd2bf7c1554c.xlsx)
+[飞书原件](https://autogame.feishu.cn/wiki/CkgTwL0p5iYVjLkzO4jcIIotnxh)
 
-> 按工作表和原始行序整理的文字版；公式结果、图片和版式请看 XLSX 备份。
+> 按工作表和原始行序整理的文字版；公式、图片和版式请看飞书原件。
 
 ## Sheet1
 

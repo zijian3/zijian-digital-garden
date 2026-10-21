@@ -1,8 +1,8 @@
 # equipment_design_total_v13
 
-[飞书原件](https://autogame.feishu.cn/sheets/OYdus3UEwhno0CttTEjc7UAQnQb) · [XLSX 备份](../原始导出/equipment_design_total_v13--761bfd759916.xlsx)
+[飞书原件](https://autogame.feishu.cn/sheets/OYdus3UEwhno0CttTEjc7UAQnQb)
 
-> 按工作表和原始行序整理的文字版；公式结果、图片和版式请看 XLSX 备份。
+> 按工作表和原始行序整理的文字版；公式、图片和版式请看飞书原件。
 
 ## Sheet1
 

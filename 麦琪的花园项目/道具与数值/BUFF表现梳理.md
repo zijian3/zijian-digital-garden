@@ -1,8 +1,8 @@
 # BUFF表现梳理
 
-[飞书原件](https://autogame.feishu.cn/wiki/ZxUqwdPVliguCokADYzcGmqXnlD) · [XLSX 备份](../原始导出/BUFF表现梳理--c973235f647a.xlsx)
+[飞书原件](https://autogame.feishu.cn/wiki/ZxUqwdPVliguCokADYzcGmqXnlD)
 
-> 按工作表和原始行序整理的文字版；公式结果、图片和版式请看 XLSX 备份。
+> 按工作表和原始行序整理的文字版；公式、图片和版式请看飞书原件。
 
 ## DEBUFF
 

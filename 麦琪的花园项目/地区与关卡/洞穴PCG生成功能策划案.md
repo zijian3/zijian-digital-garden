@@ -1,8 +1,8 @@
 # 洞穴PCG生成功能策划案
 
-[飞书原件](https://autogame.feishu.cn/wiki/HamqwRffoijX0zkvxttcXB2Anag) · [XLSX 备份](../原始导出/洞穴PCG生成功能策划案--741f891c61c2.xlsx)
+[飞书原件](https://autogame.feishu.cn/wiki/HamqwRffoijX0zkvxttcXB2Anag)
 
-> 按工作表和原始行序整理的文字版；公式结果、图片和版式请看 XLSX 备份。
+> 按工作表和原始行序整理的文字版；公式、图片和版式请看飞书原件。
 
 ## V1.0
 
@@ -49,4 +49,4 @@
 - 四、生态区域和重要性地块差异
 - ◆不同生态区域中，由于存在地形上的差异，会存在上述配置数据差异
 
-原始表格包含 5 个图片文件，图片位置请在 XLSX 中查看。
+飞书原表包含 5 张图片，图片位置请在飞书原件中查看。

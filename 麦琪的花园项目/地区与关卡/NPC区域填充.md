@@ -1,8 +1,8 @@
 # NPC区域填充
 
-[飞书原件](https://autogame.feishu.cn/wiki/AX7RwnE9DiXp97k2uuVcUfUpnof) · [XLSX 备份](../原始导出/NPC区域填充--f669f9a66bd2.xlsx)
+[飞书原件](https://autogame.feishu.cn/wiki/AX7RwnE9DiXp97k2uuVcUfUpnof)
 
-> 按工作表和原始行序整理的文字版；公式结果、图片和版式请看 XLSX 备份。
+> 按工作表和原始行序整理的文字版；公式、图片和版式请看飞书原件。
 
 ## Sheet1
 

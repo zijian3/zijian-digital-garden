@@ -1,6 +1,5 @@
-"""Keep Feishu exports intact while building a clean, categorized reading view."""
+"""Build categorized Markdown notes from temporary Feishu exports."""
 
-import argparse
 import hashlib
 import html
 import json
@@ -15,11 +14,7 @@ from render_feishu_spreadsheets import (
 
 ROOT = Path(__file__).resolve().parents[1]
 PROJECT = ROOT / "麦琪的花园项目"
-ARCHIVE = PROJECT / "原始导出"
-MANIFEST = ARCHIVE / ".sync-manifest.json"
-VIEW_MANIFEST = ARCHIVE / ".reading-view-manifest.json"
-OLD_MANIFEST = PROJECT / ".sync-manifest.json"
-ARCHIVE_DIRS = ("_assets", "_incoming", "_表格预览")
+VIEW_MANIFEST = PROJECT / ".reading-view-manifest.json"
 
 CATEGORIES = {
     "地区与关卡": {
@@ -95,17 +90,13 @@ def render_docx(source, title, display, url):
     body = markdown_body(source.read_text(encoding="utf-8"), title)
     if not body:
         return None
-    body = re.sub(r"(?<=\]\()_assets/", "../原始导出/_assets/", body)
-    raw_docx = source.with_suffix(".docx")
-    links = [f"[飞书原件]({url})"]
-    if raw_docx.exists():
-        links.append(f"[DOCX 备份](../原始导出/{raw_docx.name})")
-    return f"# {display}\n\n{' · '.join(links)}\n\n{body}\n"
+    body = re.sub(r"(?<=\]\()_assets/", "../_assets/", body)
+    return f"# {display}\n\n[飞书原件]({url})\n\n{body}\n"
 
 
 def render_sheet(source, display, url):
-    lines = [f"# {display}", "", f"[飞书原件]({url}) · [XLSX 备份](../原始导出/{source.name})",
-             "", "> 按工作表和原始行序整理的文字版；公式结果、图片和版式请看 XLSX 备份。", ""]
+    lines = [f"# {display}", "", f"[飞书原件]({url})",
+             "", "> 按工作表和原始行序整理的文字版；公式、图片和版式请看飞书原件。", ""]
     count = 0
     with ZipFile(source) as archive:
         strings = shared_strings(archive)
@@ -131,7 +122,7 @@ def render_sheet(source, display, url):
     if not count:
         return None
     if media:
-        lines.extend([f"原始表格包含 {media} 个图片文件，图片位置请在 XLSX 中查看。", ""])
+        lines.extend([f"飞书原表包含 {media} 张图片，图片位置请在飞书原件中查看。", ""])
     return "\n".join(lines)
 
 
@@ -174,7 +165,7 @@ def planned_notes(manifest, source_root):
 
 def index_note(notes, skipped):
     lines = ["# 麦琪的花园项目", "", "[[求职整理/README|求职整理与精选案例]] · [[我的项目工作记录]]", "",
-             "以下是飞书资料的阅读版，按主题归类，文件名不带导出编号。策划内容不等于已上线内容；需要核对完整表格、图片或公式时，打开笔记顶部的原件链接。", ""]
+             "以下是飞书资料的阅读版，按主题归类，文件名不带导出编号。策划内容不等于已上线内容；需要核对完整表格、图片或公式时，打开笔记顶部的飞书原件链接。", ""]
     for category in CATEGORIES:
         paths = sorted((path for path in notes if path.parts[0] == category), key=lambda path: path.stem)
         if not paths:
@@ -187,11 +178,9 @@ def index_note(notes, skipped):
         lines.extend(["## 待分类", ""])
         lines.extend(f"- [[麦琪的花园项目/{path.as_posix()}|{path.stem}]]" for path in other)
         lines.append("")
-    lines.extend(["## 备查", "", f"{len(skipped['empty'])} 份空白或只有标题的导出、"
+    lines.extend(["## 未收录", "", f"{len(skipped['empty'])} 份空白或只有标题的导出、"
                   f"{len(skipped['reference'])} 份测试/美术/维护资料及 "
-                  f"{len(skipped['snapshot'])} 份多维表格快照没有生成阅读版。"
-                  "这些原件统一留在 `原始导出/`，完整表格可从 "
-                  "[[麦琪的花园项目/原始导出/_表格预览/索引.md|原始表格索引]] 追溯。", ""])
+                  f"{len(skipped['snapshot'])} 份多维表格未生成阅读版；需要时从飞书查看。", ""])
     return "\n".join(lines)
 
 
@@ -229,45 +218,7 @@ def build_view(source_root, dry_run=False):
     print(f"Built {len(notes) - 1} reading notes")
 
 
-def migrate(dry_run=False):
-    if not OLD_MANIFEST.exists():
-        if MANIFEST.exists():
-            return
-        raise FileNotFoundError("No Feishu manifest found")
-    manifest = json.loads(OLD_MANIFEST.read_text(encoding="utf-8"))
-    root_files = {name for item in manifest.values() for name in item.get("files", {})
-                  if "/" not in name}
-    missing = sorted(name for name in root_files if not (PROJECT / name).exists())
-    root_files.difference_update(missing)
-    occupied = sorted(name for name in root_files if (ARCHIVE / name).exists())
-    if occupied:
-        raise ValueError(f"Cannot migrate: occupied={occupied}")
-    if missing:
-        print(f"Manifest references absent exports (preserved as-is): {missing}")
-    if dry_run:
-        print(f"Would move {len(root_files)} exports, {len(ARCHIVE_DIRS)} directories and the manifest")
-        return
-    ARCHIVE.mkdir(exist_ok=True)
-    for name in sorted(root_files):
-        (PROJECT / name).replace(ARCHIVE / name)
-    for name in ARCHIVE_DIRS:
-        source = PROJECT / name
-        if source.exists():
-            source.replace(ARCHIVE / name)
-    OLD_MANIFEST.replace(MANIFEST)
-    print(f"Moved {len(root_files)} exports to {ARCHIVE}")
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--migrate", action="store_true", help="Move existing exports into 原始导出")
-    parser.add_argument("--dry-run", action="store_true", help="Report changes without writing")
-    args = parser.parse_args()
-    source_root = PROJECT if args.migrate and OLD_MANIFEST.exists() else ARCHIVE
-    if args.migrate:
-        migrate(dry_run=args.dry_run)
-    build_view(source_root if args.dry_run else ARCHIVE, dry_run=args.dry_run)
 
 
-if __name__ == "__main__":
-    main()

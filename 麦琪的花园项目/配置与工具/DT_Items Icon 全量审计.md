@@ -1,6 +1,6 @@
 # DT_Items Icon 全量审计
 
-[飞书原件](https://autogame.feishu.cn/wiki/RP2twvIg3iyiWEkOqiccDNufnXc) · [DOCX 备份](../原始导出/DT_Items Icon 全量审计--6f7f408447f5.docx)
+[飞书原件](https://autogame.feishu.cn/wiki/RP2twvIg3iyiWEkOqiccDNufnXc)
 
 # **DT_Items 缺少正确 UI Icon 的物品**
 

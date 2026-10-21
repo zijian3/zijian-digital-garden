@@ -1,6 +1,6 @@
 # DT_Items Icon 命名对照表
 
-[飞书原件](https://autogame.feishu.cn/wiki/KVo6w7iv7iR8V0k8yCzcgd2snec) · [DOCX 备份](../原始导出/DT_Items Icon 命名对照表--c4e5fb066cf7.docx)
+[飞书原件](https://autogame.feishu.cn/wiki/KVo6w7iv7iR8V0k8yCzcgd2snec)
 
 数据来源：`Tool/Table/Items/DT_Items.json`。
 
