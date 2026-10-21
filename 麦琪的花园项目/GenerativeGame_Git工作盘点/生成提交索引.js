@@ -26,6 +26,34 @@ function parseNumstat(lines) {
   });
 }
 
+function evidenceFiles(files) {
+  const priority = (file) => {
+    if (/\.(cpp|h|lua|py|js|ts|tsx)$/.test(file)) return 0;
+    if (/^Tool\/Table\/.*\.json$/.test(file)) return 1;
+    if (/\.(smap|scene\.json)$/.test(file)) return 2;
+    if (/\.(uasset|umap)$/.test(file)) return 3;
+    return 4;
+  };
+  const chosen = [...files]
+    .sort((a, b) => priority(a.file) - priority(b.file) || a.file.localeCompare(b.file))
+    .map((item) => path.basename(item.file));
+  return [...new Set(chosen)].slice(0, 8).join('；');
+}
+
+const topicRules = [
+  ['关卡与场景', /^(Content\/(Maps|SceneJsonExports)\/|Tool\/SceneMapEditor\/|Plugins\/SceneMapEditor\/)/],
+  ['世界生成与生态', /^(Content\/(MapGen|Table\/BiomeMap)\/|Tool\/Table\/BiomeMap\/|Plugins\/BiomeGenerator\/)/],
+  ['道具与放置物', /^(Content\/Table\/(Items\/DT_Items|DT_PlaceableItem)|Tool\/Table\/(Items\/DT_Items|DT_PlaceableItem))/],
+  ['掉落与奖励', /(?:Drop|Reward|Rewards|掉落)/i],
+  ['合成与配方', /(?:Composite|Recipe|Synthesize)/i],
+  ['商店与价格', /(?:Store|PriceCalculator|ItemPrice)/i],
+  ['装备与数值', /(?:Equip|ItemValueCalculator|AttributeCurve)/i],
+  ['战斗与武器', /(?:AbilitySystem|CombatRule|Projectile|WeaponFramePivotFixer|Textures\/Weapon|Animations\/Weapon)/i],
+  ['任务与流程', /(?:Quest|GlobalCondition|BossSummon|CalamityRift)/i],
+  ['钓鱼与畜牧', /(?:Fishing|Livestock|Animals)/i],
+  ['资源链路与Wiki', /(?:ResourceFlowGraph|Wiki)/i],
+];
+
 const raw = git([
   'log', '--all', `--author=${author}`, '--no-ext-diff', '--no-renames',
   '--date=short', '--format=%x1e%H%x1f%ad%x1f%P%x1f%s', '--numstat',
@@ -52,8 +80,11 @@ const commits = raw.split('\x1e').filter(Boolean).map((record) => {
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
     .slice(0, 3).map(([directory, count]) => `${directory} (${count})`);
   const snapshot = /^(index on|untracked files on|Codex worktree snapshot|!!UGit)/i.test(subject);
+  const topics = topicRules.filter(([, expression]) => files.some((item) => expression.test(item.file)))
+    .map(([name]) => name);
   return {
-    hash, date, parents, subject, files, binary, topDirectories, snapshot,
+    hash, date, parents, subject, files, binary, topDirectories, snapshot, topics,
+    evidence: evidenceFiles(files),
     onMaster: master.has(hash),
     added: files.reduce((sum, item) => sum + (item.added || 0), 0),
     deleted: files.reduce((sum, item) => sum + (item.deleted || 0), 0),
@@ -72,9 +103,9 @@ function writeCsv(file, header, rows) {
 }
 
 writeCsv('提交总表.csv',
-  ['提交日期', '完整SHA', '原提交信息', '进入master', '快照类', '合并提交', '文件数', '二进制文件数', '文本新增行', '文本删除行', '主要目录'],
+  ['提交日期', '完整SHA', '原提交信息', '按路径推断的主题', '实际改动文件线索', '进入master', '快照类', '合并提交', '文件数', '二进制文件数', '文本新增行', '文本删除行', '主要目录'],
   commits.map((item) => [item.date, item.hash, item.subject,
-    item.onMaster ? '是' : '否', item.snapshot ? '是' : '否',
+    item.topics.join('；'), item.evidence, item.onMaster ? '是' : '否', item.snapshot ? '是' : '否',
     item.parents.length > 1 ? '是' : '否', item.files.length, item.binary,
     item.added, item.deleted, item.topDirectories.join('；')]));
 writeCsv('提交文件明细.csv',
@@ -85,9 +116,11 @@ writeCsv('提交文件明细.csv',
 
 const monthly = new Map();
 const touched = new Map();
+const topics = new Map();
 for (const commit of commits) {
   const month = commit.date.slice(0, 7);
   monthly.set(month, (monthly.get(month) || 0) + 1);
+  for (const topic of commit.topics) topics.set(topic, (topics.get(topic) || 0) + 1);
   for (const file of commit.files) {
     const root = file.file.split('/').slice(0, 3).join('/');
     touched.set(root, (touched.get(root) || 0) + 1);
@@ -105,6 +138,7 @@ const stats = {
   fileChanges: commits.reduce((sum, item) => sum + item.files.length, 0),
   binaryChanges: commits.reduce((sum, item) => sum + item.binary, 0),
   monthly: Object.fromEntries([...monthly].sort()),
+  topicCommitCounts: Object.fromEntries([...topics].sort((a, b) => b[1] - a[1])),
   topDirectories: [...touched.entries()].sort((a, b) => b[1] - a[1]).slice(0, 50),
 };
 fs.writeFileSync(path.join(output, '统计.json'), JSON.stringify(stats, null, 2) + '\n', 'utf8');
