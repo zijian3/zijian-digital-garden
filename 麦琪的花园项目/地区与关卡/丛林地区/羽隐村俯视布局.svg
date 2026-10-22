@@ -65,12 +65,12 @@
   <!-- Water from the old riverbed is kept at the cave edge. -->
   <path d="M 96 477 Q 179 458 220 480 Q 258 483 283 486" fill="none" stroke="#81b8c7" stroke-width="20" stroke-linecap="round"/>
   <path d="M 97 477 Q 181 459 280 487" fill="none" stroke="#388aa7" stroke-width="4" marker-end="url(#water-arrow)"/>
-  <text x="174" y="454" class="detail">旧河床来水</text>
+  <text x="174" y="454" class="detail">村庄公共蓄水</text>
   <ellipse cx="313" cy="491" rx="103" ry="64" fill="#c4dfe4" stroke="#70a8b5" stroke-width="4"/>
   <ellipse cx="313" cy="491" rx="72" ry="43" fill="#a8d1db" stroke="#78b7c5" stroke-width="2"/>
   <path d="M 241 493 Q 303 480 381 505" fill="none" stroke="#e6f4ee" stroke-width="3" opacity=".7"/>
   <text x="313" y="492" text-anchor="middle" class="zone">水窖</text>
-  <text x="313" y="520" text-anchor="middle" class="npc">米露 · 水脉记录</text>
+  <text x="313" y="520" text-anchor="middle" class="npc">米露 · 姓名记录</text>
 
   <!-- The open central square is the player orientation point. -->
   <ellipse cx="690" cy="611" rx="187" ry="122" fill="#f7eee0" stroke="#c7ab80" stroke-width="4"/>
@@ -125,5 +125,5 @@
 
   <text x="718" y="410" text-anchor="middle" fill="#1e6d69" font-size="18" font-weight="700">树洞抵达 / 返回地表</text>
   <line x1="65" y1="925" x2="1335" y2="925" stroke="#c8d2c9" stroke-width="2"/>
-  <text x="65" y="953" class="detail">地下各区以广场为中心；水渠与洞顶主根负责辨向，树洞是村庄的地表入口。</text>
+  <text x="65" y="953" class="detail">地下各区以广场为中心；集市与洞顶主根负责辨向，树洞是村庄的地表入口。</text>
 </svg>

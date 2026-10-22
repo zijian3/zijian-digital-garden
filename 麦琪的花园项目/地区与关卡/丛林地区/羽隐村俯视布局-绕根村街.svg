@@ -70,7 +70,7 @@
   <ellipse cx="254" cy="482" rx="93" ry="64" fill="#b7d8e1" stroke="#6ca5b4" stroke-width="4"/>
   <ellipse cx="254" cy="482" rx="67" ry="40" fill="#9fcdda"/>
   <text x="254" y="484" text-anchor="middle" class="name">水窖</text>
-  <text x="254" y="511" text-anchor="middle" class="small">米露 · 旧河床水脉</text>
+  <text x="254" y="511" text-anchor="middle" class="small">米露 · 姓名记录</text>
   <text x="135" y="429" class="small">来水</text>
 
   <!-- Village entrance is at the west tip, not at a central square. -->
@@ -128,7 +128,7 @@
   <text x="1120" y="857" text-anchor="middle" class="small">主根末端 · 巨鸟信仰</text>
 
   <!-- The colored street surfaces and local arrows show the circulation without covering services. -->
-  <text x="528" y="430" fill="#1f716e" class="route">水脉上街</text>
+  <text x="528" y="430" fill="#1f716e" class="route">工坊上街</text>
   <text x="508" y="801" fill="#9b6b3f" class="route">祭典下街</text>
 
   <line x1="65" y1="921" x2="1335" y2="921" stroke="#c7d2c8" stroke-width="2"/>
