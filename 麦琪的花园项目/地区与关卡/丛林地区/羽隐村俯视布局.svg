@@ -26,7 +26,6 @@
   <text x="65" y="86" class="detail">俯视布局草图 / 空间关系示意，非精确格位</text>
 
   <!-- The surface is a clue and entrance, not an above-ground village. -->
-  <text x="90" y="136" class="section">雨林地表</text>
   <path d="M 86 154 Q 119 115 276 121 Q 439 126 481 184 Q 477 259 352 282 Q 192 302 91 257 Q 59 209 86 154 Z" fill="#e4efe3" stroke="#a4ba9e" stroke-width="3"/>
   <path d="M 86 154 Q 119 115 276 121 Q 439 126 481 184 Q 477 259 352 282 Q 192 302 91 257 Q 59 209 86 154 Z" fill="url(#floor-grid)" opacity=".3"/>
   <circle cx="250" cy="204" r="79" fill="#729a6a" stroke="#466c50" stroke-width="5"/>
@@ -40,6 +39,7 @@
   <path d="M 150 213 q 13 -12 25 0 q -12 10 -25 0 Z" fill="none" stroke="#d4ae68" stroke-width="3"/>
   <path d="M 357 186 q 16 -18 27 -4 q -10 17 -27 4 Z" fill="#e59468"/>
   <path d="M 380 213 q 15 -16 24 -3 q -10 15 -24 3 Z" fill="#68aeb0"/>
+  <text x="90" y="139" class="section">雨林地表</text>
   <text x="390" y="245" text-anchor="middle" class="detail">落羽、半面具树纹</text>
   <text x="338" y="151" class="detail">隐藏树洞</text>
   <path d="M 487 206 Q 592 201 672 252 L 701 334" fill="none" stroke="#247d79" stroke-width="5" stroke-dasharray="10 8" marker-end="url(#entry-arrow)"/>
@@ -50,9 +50,8 @@
   <path d="M 83 516 Q 95 409 251 378 Q 430 332 613 361 L 783 361 Q 1002 329 1197 397 Q 1331 453 1303 621 Q 1321 780 1183 865 Q 999 920 824 882 Q 634 920 440 883 Q 272 912 140 807 Q 63 703 83 516 Z" fill="#dfe6df"/>
   <path d="M 109 523 Q 125 430 260 403 Q 427 362 606 388 L 785 388 Q 997 355 1186 425 Q 1296 478 1275 620 Q 1288 762 1169 837 Q 997 891 822 852 Q 633 890 444 852 Q 281 884 163 783 Q 86 685 109 523 Z" fill="#f4f6f2"/>
   <path d="M 109 523 Q 125 430 260 403 Q 427 362 606 388 L 785 388 Q 997 355 1186 425 Q 1296 478 1275 620 Q 1288 762 1169 837 Q 997 891 822 852 Q 633 890 444 852 Q 281 884 163 783 Q 86 685 109 523 Z" fill="url(#floor-grid)" opacity=".62"/>
-  <path d="M 83 516 Q 95 409 251 378 Q 430 332 613 361 M 783 361 Q 1002 329 1197 397 Q 1331 453 1303 621 Q 1321 780 1183 865 Q 999 920 824 882 Q 634 920 440 883 Q 272 912 140 807 Q 63 703 83 516 Z" fill="none" stroke="#596b62" stroke-width="16" stroke-linejoin="round"/>
-  <path d="M 109 523 Q 125 430 260 403 Q 427 362 606 388 M 785 388 Q 997 355 1186 425 Q 1296 478 1275 620 Q 1288 762 1169 837 Q 997 891 822 852 Q 633 890 444 852 Q 281 884 163 783 Q 86 685 109 523 Z" fill="none" stroke="#b6c4b9" stroke-width="3"/>
-  <text x="151" y="441" class="section">树下天然洞穴</text>
+  <path d="M 83 516 Q 95 409 251 378 Q 430 332 613 361 M 783 361 Q 1002 329 1197 397 Q 1331 453 1303 621 Q 1321 780 1183 865 Q 999 920 824 882 Q 634 920 440 883 Q 272 912 140 807 Q 63 703 83 516" fill="none" stroke="#596b62" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M 109 523 Q 125 430 260 403 Q 427 362 606 388 M 785 388 Q 997 355 1186 425 Q 1296 478 1275 620 Q 1288 762 1169 837 Q 997 891 822 852 Q 633 890 444 852 Q 281 884 163 783 Q 86 685 109 523" fill="none" stroke="#b6c4b9" stroke-width="3"/>
 
   <!-- Overhead roots orient the village but do not form a route gate. -->
   <path d="M 698 365 Q 695 432 695 496 Q 687 541 675 586 M 694 476 Q 593 484 517 527 M 695 515 Q 805 490 896 527 M 675 586 Q 764 708 914 777" fill="none" stroke="#8e7357" stroke-width="25" stroke-linecap="round" opacity=".38"/>
@@ -93,7 +92,8 @@
   <path d="M 273 798 Q 282 696 393 692 Q 500 700 506 799" fill="#e3d6c9" stroke="#88796e" stroke-width="4"/>
   <path d="M 291 792 Q 300 725 393 716 Q 479 725 488 792 M 316 788 Q 327 745 393 739 Q 455 746 465 788" fill="none" stroke="#9f8b7b" stroke-width="8"/>
   <path d="M 350 789 Q 390 775 432 789 L 438 821 Q 391 831 347 821 Z" fill="#7c6472" stroke="#594955" stroke-width="3"/>
-  <text x="392" y="760" text-anchor="middle" class="zone">影幕剧场</text>
+  <rect x="333" y="744" width="118" height="31" rx="3" fill="#e3d6c9"/>
+  <text x="392" y="768" text-anchor="middle" class="zone">影幕剧场</text>
   <text x="392" y="854" text-anchor="middle" class="npc">伊希 · 公开故事与暗场</text>
 
   <!-- Adjacent but separate mask and medicine workspaces. -->
@@ -101,14 +101,14 @@
   <rect x="958" y="482" width="99" height="18" rx="3" fill="#b58c69"/>
   <path d="M 970 513 q 13 -15 26 0 q -13 17 -26 0 Z M 1010 513 q 13 -15 26 0 q -13 17 -26 0 Z" fill="#f8eee0" stroke="#996b5f" stroke-width="3"/>
   <text x="1012" y="539" text-anchor="middle" class="zone">面具工坊</text>
-  <text x="1012" y="565" text-anchor="middle" class="npc">帕娜 · 有名面</text>
+  <text x="1012" y="582" text-anchor="middle" class="npc">帕娜 · 有名面</text>
 
   <path d="M 998 589 Q 1083 564 1182 599 L 1187 686 Q 1116 716 1006 680 Z" fill="#e4e8ce" stroke="#8d9e6b" stroke-width="4"/>
   <rect x="1019" y="607" width="35" height="51" rx="3" fill="#8ba46c"/>
   <rect x="1071" y="604" width="35" height="54" rx="3" fill="#a9b87f"/>
   <circle cx="1152" cy="629" r="15" fill="#bd7c75" stroke="#85605b" stroke-width="3"/>
   <text x="1097" y="680" text-anchor="middle" class="zone">药房</text>
-  <text x="1097" y="705" text-anchor="middle" class="npc">塔塔 · 驱毒药剂</text>
+  <text x="1097" y="729" text-anchor="middle" class="npc">塔塔 · 驱毒药剂</text>
 
   <!-- Compact homes show that the underground site is inhabited. -->
   <path d="M 1003 405 Q 1059 378 1105 411 L 1110 455 Q 1053 475 1008 453 Z" fill="#e0d9c8" stroke="#a09582" stroke-width="3"/>
@@ -119,7 +119,8 @@
   <ellipse cx="925" cy="783" rx="110" ry="66" fill="#e9dfcc" stroke="#9f8d6d" stroke-width="4"/>
   <ellipse cx="925" cy="783" rx="78" ry="43" fill="none" stroke="#bca475" stroke-width="5"/>
   <path d="M 915 781 q 13 -28 26 0 q -12 21 -26 0 Z" fill="#d18e68" stroke="#8f654c" stroke-width="3"/>
-  <text x="925" y="771" text-anchor="middle" class="zone">羽冠祭台</text>
+  <rect x="847" y="723" width="156" height="35" rx="3" fill="#e9dfcc"/>
+  <text x="925" y="749" text-anchor="middle" class="zone">羽冠祭台</text>
   <text x="925" y="826" text-anchor="middle" class="detail">巨鸟信仰线</text>
 
   <text x="718" y="410" text-anchor="middle" fill="#1e6d69" font-size="18" font-weight="700">树洞抵达 / 返回地表</text>
