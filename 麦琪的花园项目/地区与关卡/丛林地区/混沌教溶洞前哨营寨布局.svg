@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 1200 840" role="img" aria-labelledby="title desc">
+  <title id="title">混沌教溶洞前哨营寨俯视布局</title>
+  <desc id="desc">玩家从西南塌陷口进入。中央壮汉保护东北侧的祭祀与制毒台，北侧远程教徒压制主路。北侧可绕柱突进，南侧可绕过营寨前往深处。毒池及瘴囊虫位于东南，不阻断唯一通路。</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#d9ded8" stroke-width="1"/>
+    </pattern>
+    <pattern id="pool" width="36" height="36" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="11" r="3" fill="#597e3d" opacity=".33"/>
+      <circle cx="28" cy="28" r="5" fill="#e1ef9a" opacity=".65"/>
+    </pattern>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#187b79" stroke-width="2"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#a66b1e" stroke-width="2"/>
+    </marker>
+    <marker id="arrow-coral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#b3524b" stroke-width="2"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="840" fill="#f7f8f5"/>
+  <text x="60" y="57" fill="#202c2b" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="700">混沌教 · 溶洞前哨营寨</text>
+  <text x="60" y="85" fill="#68736f" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15">俯视布局草图 / 关系示意，非精确格位</text>
+
+  <path d="M 122 227 Q 147 159 256 141 L 481 129 Q 635 137 702 154 Q 792 135 898 165 Q 1033 183 1092 261 L 1114 361 L 1112 483 M 1115 591 Q 1095 659 984 701 Q 812 733 655 705 L 436 717 Q 300 711 226 666 M 132 589 Q 86 542 87 452 Q 84 330 122 227 Z" fill="#e5e9e5" stroke="#576660" stroke-width="17" stroke-linejoin="round"/>
+  <path d="M 147 237 Q 173 179 263 164 L 478 153 Q 617 154 692 179 Q 808 153 892 189 Q 1000 211 1067 272 L 1081 356 L 1080 490 M 1081 584 Q 1055 629 975 675 Q 806 703 658 677 L 432 687 Q 298 677 238 636 M 154 573 Q 114 531 113 448 Q 112 325 147 237 Z" fill="#f4f6f2" stroke="#b5beb8" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 147 237 Q 173 179 263 164 L 478 153 Q 617 154 692 179 Q 808 153 892 189 Q 1000 211 1067 272 L 1081 356 L 1080 490 M 1081 584 Q 1055 629 975 675 Q 806 703 658 677 L 432 687 Q 298 677 238 636 M 154 573 Q 114 531 113 448 Q 112 325 147 237 Z" fill="url(#grid)" opacity=".6"/>
+
+  <!-- The water source, processing table and outgoing route form the camp's reason to exist. -->
+  <path d="M 846 463 Q 930 432 1010 465 Q 1060 496 1053 554 Q 1025 624 937 631 Q 854 634 800 586 Q 771 533 846 463 Z" fill="#aaca78" stroke="#64844e" stroke-width="4"/>
+  <path d="M 846 463 Q 930 432 1010 465 Q 1060 496 1053 554 Q 1025 624 937 631 Q 854 634 800 586 Q 771 533 846 463 Z" fill="url(#pool)"/>
+  <text x="925" y="529" text-anchor="middle" fill="#263b22" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700">毒池</text>
+  <text x="925" y="557" text-anchor="middle" fill="#3d5835" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14">直接伤害</text>
+
+  <path d="M 951 455 Q 942 393 958 335" fill="none" stroke="#84a35d" stroke-width="15" stroke-linecap="round" opacity=".5"/>
+  <path d="M 951 455 Q 942 393 958 335" fill="none" stroke="#557744" stroke-width="2" stroke-dasharray="7 8"/>
+  <rect x="894" y="280" width="136" height="58" rx="4" fill="#c19e70" stroke="#765940" stroke-width="4"/>
+  <path d="M 916 294 h 30 m 13 0 h 51 m -85 12 h 71 m -71 13 h 50" stroke="#5c4638" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="914" cy="372" r="12" fill="#a36d45" stroke="#6c4931" stroke-width="3"/>
+  <circle cx="949" cy="376" r="12" fill="#a36d45" stroke="#6c4931" stroke-width="3"/>
+  <text x="962" y="267" text-anchor="middle" fill="#3d332c" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700">制毒台 / 样本</text>
+  <text x="968" y="412" text-anchor="middle" fill="#645548" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14">石槽连接毒池</text>
+
+  <!-- A small occupied rest area distinguishes a camp from a single combat room. -->
+  <path d="M 260 247 l 39 -51 39 51 Z" fill="#8d776c" stroke="#5b4c45" stroke-width="4"/>
+  <path d="M 352 223 l 33 -43 33 43 Z" fill="#8d776c" stroke="#5b4c45" stroke-width="4"/>
+  <rect x="270" y="283" width="39" height="26" rx="3" fill="#b39061" stroke="#73583d" stroke-width="3"/>
+  <rect x="319" y="285" width="32" height="22" rx="3" fill="#b39061" stroke="#73583d" stroke-width="3"/>
+  <text x="341" y="341" text-anchor="middle" fill="#584e47" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="600">轮值铺位 / 补给</text>
+
+  <!-- Columns break the ranged line of sight without sealing the flank. -->
+  <ellipse cx="435" cy="394" rx="33" ry="27" fill="#9da9a2" stroke="#64746b" stroke-width="5"/>
+  <ellipse cx="525" cy="484" rx="36" ry="29" fill="#9da9a2" stroke="#64746b" stroke-width="5"/>
+  <ellipse cx="702" cy="572" rx="30" ry="25" fill="#9da9a2" stroke="#64746b" stroke-width="5"/>
+  <text x="428" y="455" text-anchor="middle" fill="#56645d" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14">石柱遮挡</text>
+
+  <path d="M 555 268 Q 528 340 461 382" fill="none" stroke="#bf665a" stroke-width="3" stroke-dasharray="7 6" opacity=".8"/>
+  <path d="M 555 268 Q 549 376 626 426" fill="none" stroke="#bf665a" stroke-width="3" stroke-dasharray="7 6" opacity=".8"/>
+
+  <circle cx="558" cy="255" r="24" fill="#b3544c" stroke="#7d3531" stroke-width="4"/>
+  <path d="M 548 254 h 20 m -10 -10 v 20" stroke="#fff0e8" stroke-width="3"/>
+  <text x="558" y="213" text-anchor="middle" fill="#813b37" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700">远程教徒</text>
+
+  <circle cx="690" cy="425" r="41" fill="#95494a" stroke="#663438" stroke-width="5"/>
+  <path d="M 677 412 l 26 26 m 0 -26 l -26 26" stroke="#ffede7" stroke-width="5" stroke-linecap="round"/>
+  <text x="690" y="360" text-anchor="middle" fill="#74393d" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700">壮汉 · 正面拦截</text>
+
+  <circle cx="802" cy="285" r="27" fill="#796176" stroke="#4f4050" stroke-width="4"/>
+  <path d="M 802 270 v 30 m -15 -15 h 30" stroke="#f8f0f5" stroke-width="5" stroke-linecap="round"/>
+  <text x="802" y="237" text-anchor="middle" fill="#5b4b59" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700">祭祀 · 治疗 / 召唤</text>
+  <path d="M 787 309 Q 746 358 713 395" fill="none" stroke="#9b7795" stroke-width="5" stroke-dasharray="9 7"/>
+
+  <circle cx="796" cy="603" r="19" fill="#709657" stroke="#486c41" stroke-width="4"/>
+  <circle cx="791" cy="598" r="4" fill="#e3efb6"/>
+  <circle cx="802" cy="610" r="4" fill="#e3efb6"/>
+  <text x="736" y="645" text-anchor="middle" fill="#476143" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="600">瘴囊虫</text>
+
+  <!-- Paths express player choice; they are not hard gates. -->
+  <path d="M 178 596 Q 269 535 375 511 Q 481 469 611 444" fill="none" stroke="#187b79" stroke-width="6" stroke-linecap="round" marker-end="url(#arrow-teal)"/>
+  <path d="M 239 526 Q 266 399 357 352 Q 458 293 612 327 Q 692 332 751 310" fill="none" stroke="#187b79" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round" marker-end="url(#arrow-teal)"/>
+  <path d="M 264 609 Q 413 651 568 635 Q 678 626 765 667 Q 913 709 1074 576" fill="none" stroke="#a66b1e" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round" marker-end="url(#arrow-gold)"/>
+
+  <path d="M 85 599 L 169 598" fill="none" stroke="#187b79" stroke-width="7" marker-end="url(#arrow-teal)"/>
+  <text x="61" y="631" fill="#1b6666" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700">塌陷口入口</text>
+  <text x="339" y="567" fill="#1b6666" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700">正面推进</text>
+  <text x="339" y="376" fill="#1b6666" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700">绕柱侧袭</text>
+  <text x="443" y="671" fill="#945f1f" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="700">南侧绕行</text>
+  <text x="1065" y="540" text-anchor="end" fill="#945f1f" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700">通往深处</text>
+
+  <line x1="60" y1="758" x2="1140" y2="758" stroke="#c8d0ca" stroke-width="2"/>
+  <circle cx="79" cy="793" r="8" fill="#b3544c"/>
+  <text x="98" y="799" fill="#3b4945" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15">教团敌人</text>
+  <circle cx="245" cy="793" r="8" fill="#709657"/>
+  <text x="264" y="799" fill="#3b4945" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15">溶洞危险</text>
+  <line x1="415" y1="793" x2="457" y2="793" stroke="#187b79" stroke-width="5"/>
+  <text x="473" y="799" fill="#3b4945" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15">攻入路线</text>
+  <line x1="638" y1="793" x2="680" y2="793" stroke="#a66b1e" stroke-width="5" stroke-dasharray="8 6"/>
+  <text x="696" y="799" fill="#3b4945" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15">可绕行路线</text>
+  <text x="1140" y="799" text-anchor="end" fill="#68736f" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14">不含未定案的放置物</text>
+</svg>
