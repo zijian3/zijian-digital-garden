@@ -13,7 +13,7 @@ ORIGIN = (75, 320)
 COLORS = {
     'wall': '#34473f',
     'floor': '#e8eee8',
-    'route': '#e9d8a6',
+    'hidden_path': '#c7b6ce',
     'root': '#8a6a4a',
     'home': '#b5a18a',
     'entrance': '#317c73',
@@ -47,83 +47,73 @@ def paint(x1, y1, x2, y2, kind):
             grid[y][x] = kind
 
 
-# Three offset chambers are connected by narrow root passages, not a shared hall.
+# The inhabited cave opens into several short lanes; the ritual cave sits behind a root screen.
 floor_rows = {
-    4: [(7, 13)],
-    5: [(5, 16)],
-    6: [(4, 17)],
-    7: [(3, 17)],
-    8: [(3, 18)],
-    9: [(4, 18)],
-    10: [(4, 27)],
-    11: [(6, 30)],
-    12: [(8, 32)],
-    13: [(17, 33)],
-    14: [(18, 34)],
-    15: [(18, 34)],
-    16: [(19, 35)],
-    17: [(20, 35)],
-    18: [(21, 41)],
-    19: [(23, 44)],
-    20: [(31, 46)],
-    21: [(31, 48)],
-    22: [(32, 48)],
-    23: [(32, 48)],
-    24: [(33, 48)],
-    25: [(34, 48)],
-    26: [(35, 48)],
-    27: [(36, 48)],
-    28: [(38, 47)],
+    4: [(8, 16)],
+    5: [(6, 18)],
+    6: [(5, 19)],
+    7: [(5, 20)],
+    8: [(6, 29)],
+    9: [(7, 32)],
+    10: [(5, 34)],
+    11: [(4, 35)],
+    12: [(3, 19), (21, 35)],
+    13: [(3, 19), (21, 35)],
+    14: [(3, 35)],
+    15: [(4, 35)],
+    16: [(4, 35)],
+    17: [(5, 35)],
+    18: [(7, 21), (24, 38)],
+    19: [(9, 19), (33, 39)],
+    20: [(11, 17), (35, 44)],
+    21: [(37, 46)],
+    22: [(39, 48)],
+    23: [(39, 48)],
+    24: [(40, 48)],
+    25: [(40, 48)],
+    26: [(41, 48)],
+    27: [(42, 48)],
+    28: [(44, 47)],
 }
 for y, spans in floor_rows.items():
     for x1, x2 in spans:
         paint(x1, y, x2, y, 'floor')
 
 
-def route_between(a, b):
-    x, y = a
-    bx, by = b
-    while x != bx:
-        if grid[y][x] == 'floor':
-            grid[y][x] = 'route'
-        x += 1 if bx > x else -1
-    while y != by:
-        if grid[y][x] == 'floor':
-            grid[y][x] = 'route'
-        y += 1 if by > y else -1
-    if grid[y][x] == 'floor':
-        grid[y][x] = 'route'
+# Root curtains separate everyday corners and hide the southeast turn.
+paint(17, 5, 18, 7, 'root')
+paint(19, 11, 20, 14, 'root')
+paint(18, 18, 19, 19, 'root')
+paint(33, 12, 35, 15, 'root')
+paint(34, 16, 35, 18, 'root')
+paint(36, 18, 37, 19, 'root')
 
-
-waypoints = [
-    (8, 5), (9, 8), (15, 10), (19, 12), (21, 15),
-    (27, 16), (32, 18), (35, 21), (40, 23), (44, 25), (45, 27),
+hidden_path = [
+    (32, 17), (33, 17), (33, 18), (33, 19), (34, 19),
+    (35, 19), (35, 20), (36, 20), (37, 20), (37, 21),
+    (38, 21), (39, 21), (40, 22), (41, 22),
 ]
-for start, end in zip(waypoints, waypoints[1:]):
-    route_between(start, end)
+for x, y in hidden_path:
+    assert grid[y][x] == 'floor', (x, y)
+    grid[y][x] = 'hidden_path'
 
-# The banyan's hanging roots become partial screens with offset openings.
-paint(15, 6, 16, 8, 'root')
-paint(24, 11, 25, 13, 'root')
-paint(25, 18, 26, 19, 'root')
-paint(40, 20, 41, 22, 'root')
-paint(47, 26, 47, 27, 'root')
+paint(9, 5, 9, 5, 'entrance')
+paint(8, 8, 11, 9, 'water')
+paint(9, 14, 14, 16, 'market')
+paint(13, 6, 14, 7, 'home')
+paint(6, 16, 7, 17, 'home')
+paint(7, 12, 8, 13, 'home')
+paint(16, 16, 17, 17, 'home')
+paint(24, 9, 28, 10, 'medicine')
+paint(26, 15, 30, 16, 'mask')
+paint(30, 10, 31, 11, 'home')
+paint(22, 16, 23, 17, 'home')
+paint(30, 13, 31, 14, 'home')
+paint(40, 22, 43, 23, 'theater')
+paint(44, 23, 47, 25, 'festival')
+paint(44, 27, 47, 28, 'altar')
 
-paint(8, 5, 8, 5, 'entrance')
-paint(6, 8, 8, 9, 'water')
-paint(11, 8, 14, 9, 'market')
-paint(11, 5, 12, 6, 'home')
-paint(4, 10, 5, 11, 'home')
-paint(20, 13, 23, 14, 'mask')
-paint(28, 13, 31, 14, 'medicine')
-paint(20, 16, 21, 17, 'home')
-paint(28, 11, 29, 12, 'home')
-paint(34, 22, 38, 23, 'theater')
-paint(42, 22, 46, 25, 'festival')
-paint(43, 27, 46, 28, 'altar')
-paint(37, 26, 38, 27, 'home')
-
-reachable = {(8, 5)}
+reachable = {(9, 5)}
 queue = deque(reachable)
 while queue:
     x, y = queue.popleft()
@@ -132,14 +122,17 @@ while queue:
             if grid[ny][nx] not in ('wall', 'root'):
                 reachable.add((nx, ny))
                 queue.append((nx, ny))
-assert all(point in reachable for point in ((7, 8), (12, 8), (21, 13), (29, 13), (36, 22), (44, 23), (44, 27)))
+assert all(point in reachable for point in ((9, 8), (11, 15), (26, 9), (28, 15), (41, 22), (45, 24), (45, 27)))
+unreachable = [(x, y) for y, row in enumerate(grid) for x, kind in enumerate(row)
+               if kind not in ('wall', 'root') and (x, y) not in reachable]
+assert not unreachable, unreachable
 
 
 image = Image.new('RGB', (1400, 1150), '#f6f8f5')
 draw = ImageDraw.Draw(image)
 
-draw.text((75, 35), '羽隐村 · 榕根幕巷', fill='#26372e', font=font(35, True))
-draw.text((75, 85), '地表榕树入口 / 地下错位洞室 / 俯视格子布局', fill='#5a6b60', font=font(18))
+draw.text((75, 35), '羽隐村 · 榕根生活区与隐祭路', fill='#26372e', font=font(35, True))
+draw.text((75, 85), '地表榕树入口 / 地下生活巷院 / 根幕后祭典区', fill='#5a6b60', font=font(18))
 
 # A small separate surface grid makes the tree-to-cave descent explicit.
 sx, sy = 75, 132
@@ -157,10 +150,10 @@ for y, row in enumerate(surface):
         box = (sx + x * TILE, sy + y * TILE, sx + (x + 1) * TILE, sy + (y + 1) * TILE)
         draw.rectangle(box, fill=surface_colors[code], outline='#f4f7f1', width=1)
 draw.text((75, 289), '地表：榕树气根围住树洞', fill='#355148', font=font(18, True))
-draw.text((405, 132), '地下空间顺序', fill='#26372e', font=font(21, True))
-draw.text((405, 171), '01 村口根厅    02 根幕工坊    03 祭典洞室', fill='#37544b', font=font(21))
-draw.text((405, 210), '常用服务集中在前两段；深入祭典区时才走到深根处。', fill='#64766b', font=font(17))
-draw.text((405, 248), '浅根  →  生活  →  深根', fill='#a46d41', font=font(19, True))
+draw.text((405, 132), '布局目标', fill='#26372e', font=font(21, True))
+draw.text((405, 171), '生活区：水窖、集市、工坊和住处由短巷相连', fill='#37544b', font=font(20))
+draw.text((405, 210), '祭典区：从工坊侧后的榕根缝隙转入，才看见剧场与祭台', fill='#64766b', font=font(18))
+draw.text((405, 248), '回村补给在前段完成；追查村史才深入根后。', fill='#a46d41', font=font(18, True))
 
 for y, row in enumerate(grid):
     for x, kind in enumerate(row):
@@ -176,23 +169,26 @@ def tile_text(x1, y1, x2, y2, value, size=18):
               anchor='mm', fill='#26372e', font=font(size, True))
 
 
-tile_text(6, 8, 8, 9, '水窖')
-tile_text(11, 8, 14, 9, '集市')
-tile_text(20, 13, 23, 14, '面具匠')
-tile_text(28, 13, 31, 14, '药房')
-tile_text(34, 22, 38, 23, '影幕剧场')
-tile_text(42, 22, 46, 25, '羽冠祭坪')
-tile_text(43, 27, 46, 28, '祭台')
-for x1, y1, x2, y2 in [(11, 5, 12, 6), (4, 10, 5, 11), (20, 16, 21, 17), (28, 11, 29, 12), (37, 26, 38, 27)]:
+tile_text(8, 8, 11, 9, '水窖')
+tile_text(9, 14, 14, 16, '集市')
+tile_text(24, 9, 28, 10, '药房')
+tile_text(26, 15, 30, 16, '面具匠')
+tile_text(40, 22, 43, 23, '影幕剧场', 16)
+tile_text(44, 23, 47, 25, '羽冠祭坪', 16)
+tile_text(44, 27, 47, 28, '祭台')
+for x1, y1, x2, y2 in [(13, 6, 14, 7), (6, 16, 7, 17), (7, 12, 8, 13),
+                       (16, 16, 17, 17), (30, 10, 31, 11), (22, 16, 23, 17),
+                       (30, 13, 31, 14)]:
     tile_text(x1, y1, x2, y2, '住', 17)
 
-draw.text((ORIGIN[0] + 5 * TILE, ORIGIN[1] + 2 * TILE), '01 村口根厅', fill='#f7f9f3', font=font(22, True))
-draw.text((ORIGIN[0] + 19 * TILE, ORIGIN[1] + 8 * TILE), '02 根幕工坊', fill='#f7f9f3', font=font(22, True))
-draw.text((ORIGIN[0] + 37 * TILE, ORIGIN[1] + 16 * TILE), '03 祭典洞室', fill='#f7f9f3', font=font(22, True))
+draw.text((ORIGIN[0] + 5 * TILE, ORIGIN[1] + 2 * TILE), '榕根生活区', fill='#f7f9f3', font=font(22, True))
+draw.text((ORIGIN[0] + 23 * TILE, ORIGIN[1] + 6 * TILE), '面具与药房', fill='#f7f9f3', font=font(22, True))
+draw.text((ORIGIN[0] + 23 * TILE, ORIGIN[1] + 21 * TILE), '根幕偏路 →', fill='#f7f9f3', font=font(19, True))
+draw.text((ORIGIN[0] + 39 * TILE, ORIGIN[1] + 18 * TILE), '祭典区', fill='#f7f9f3', font=font(22, True))
 draw.text((ORIGIN[0] + 7 * TILE, ORIGIN[1] + 3 * TILE), '↓ 树洞入口', fill='#f7f9f3', font=font(17, True))
 
 legend = [
-    ('wall', '洞壁'), ('floor', '可走'), ('route', '主路'), ('root', '榕根'),
+    ('wall', '洞壁'), ('floor', '可走'), ('hidden_path', '根后小路'), ('root', '榕根'),
     ('home', '民居'), ('water', '水窖'), ('market', '集市'), ('mask', '面具'),
     ('medicine', '药房'), ('theater', '剧场'), ('festival', '祭坪'), ('altar', '祭台'),
 ]
