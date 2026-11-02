@@ -56,6 +56,12 @@ REFERENCE_ONLY = {
     "词条测试统计", "事件点测试统计", "配方合成测试", "缺失Icon",
     "合并Logs", "奈斯拆解", "知识问答", "迭代十查漏补缺",
     "DT_ItemPoints", "EquipmentAffixConnected_Readable_2026-10-21",
+    # These whiteboards are embedded in their canonical topic notes instead of
+    # being maintained as one-image wrapper pages.
+    "关卡拆分", "裂隙探测器UI", "内容梳理", "平原地区玩法流程设计",
+    "雪原&沙漠地区玩法流程", "终局玩法思考", "流派职业思考", "玩法思考",
+    "种植玩法思维导图", "自动化", "自动化机关&谜题房间随想",
+    "道具生成系统（画板）", "祭坛系统迭代",
 }
 
 NAME_OVERRIDES = {
@@ -91,12 +97,11 @@ def render_docx(source, title, display, url):
     if not body:
         return None
     body = re.sub(r"(?<=\]\()_assets/", "../_assets/", body)
-    return f"# {display}\n\n[飞书原件]({url})\n\n{body}\n"
+    return f"# {display}\n\n{body}\n"
 
 
 def render_sheet(source, display, url):
-    lines = [f"# {display}", "", f"[飞书原件]({url})",
-             "", "> 按工作表和原始行序整理的文字版；公式、图片和版式请看飞书原件。", ""]
+    lines = [f"# {display}", ""]
     count = 0
     with ZipFile(source) as archive:
         strings = shared_strings(archive)
@@ -109,7 +114,7 @@ def render_sheet(source, display, url):
                 for cell in row.findall(f"{{{SHEET_NS}}}c"):
                     value = cell_text(cell, strings).strip()
                     target = hyperlinks.get(cell.get("r", ""))
-                    if target and target not in value:
+                    if target and "feishu" not in target and "larksuite" not in target and target not in value:
                         value += f"\n链接：{target}"
                     if value:
                         values.append(html.escape(value, quote=False).replace("\n", "<br>").replace("|", "\\|"))
@@ -118,11 +123,8 @@ def render_sheet(source, display, url):
                     sheet_lines.append("- " + "；".join(values))
             if sheet_lines:
                 lines.extend([f"## {sheet_name}", "", *sheet_lines, ""])
-        media = sum(name.startswith("xl/media/") for name in archive.namelist())
     if not count:
         return None
-    if media:
-        lines.extend([f"飞书原表包含 {media} 张图片，图片位置请在飞书原件中查看。", ""])
     return "\n".join(lines)
 
 
@@ -187,9 +189,8 @@ def index_note(notes, skipped):
 def build_view(source_root, dry_run=False):
     manifest = json.loads((source_root / ".sync-manifest.json").read_text(encoding="utf-8"))
     notes, skipped = planned_notes(manifest, source_root)
-    notes[Path("README.md")] = index_note(notes, skipped)
     if dry_run:
-        print(f"Would build {len(notes) - 1} reading notes: " + ", ".join(
+        print(f"Would build {len(notes)} reading notes: " + ", ".join(
             f"{category}={sum(path.parts[0] == category for path in notes if len(path.parts) > 1)}"
             for category in (*CATEGORIES, "待分类")))
         print("Skipped: " + json.dumps(skipped, ensure_ascii=False))
@@ -210,12 +211,14 @@ def build_view(source_root, dry_run=False):
             target.write_bytes(data)
         current[name] = digest(data)
     for name, old_hash in previous.items():
+        if name == "README.md":
+            continue
         if name not in current:
             target = PROJECT / name
             if target.exists() and digest(target.read_bytes()) == old_hash:
                 target.unlink()
     VIEW_MANIFEST.write_text(json.dumps(current, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Built {len(notes) - 1} reading notes")
+    print(f"Built {len(notes)} reading notes")
 
 
 

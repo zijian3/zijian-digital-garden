@@ -1,9 +1,4 @@
 # NPC区域填充
-
-[飞书原件](https://autogame.feishu.cn/wiki/AX7RwnE9DiXp97k2uuVcUfUpnof)
-
-> 按工作表和原始行序整理的文字版；公式、图片和版式请看飞书原件。
-
 ## Sheet1
 
 - 生态；地块；区域特点；预期；填充数量；可以填充的内容的一些想法；备注

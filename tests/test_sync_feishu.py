@@ -81,6 +81,8 @@ class FeishuSyncTests(unittest.TestCase):
                 self.assertEqual(sync_feishu.sync("fake-cli", [{"title": "Test"}]), 0)
                 note = project / "待分类" / "Test.md"
                 self.assertIn("../_assets/", note.read_text(encoding="utf-8"))
+                self.assertNotIn("飞书原件", note.read_text(encoding="utf-8"))
+                self.assertNotIn(url, note.read_text(encoding="utf-8"))
                 self.assertTrue((project / "_assets" / sync_feishu.filename("Test", url, "md").split("--")[1][:12]
                                  / "media-Image123.png").exists())
                 self.assertFalse(list(project.rglob("*.docx")))

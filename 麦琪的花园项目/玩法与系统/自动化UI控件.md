@@ -1,9 +1,4 @@
 # 自动化UI控件
-
-[飞书原件](https://autogame.feishu.cn/wiki/CkgTwL0p5iYVjLkzO4jcIIotnxh)
-
-> 按工作表和原始行序整理的文字版；公式、图片和版式请看飞书原件。
-
 ## Sheet1
 
 - 名称；一句话解释；资源名；图示

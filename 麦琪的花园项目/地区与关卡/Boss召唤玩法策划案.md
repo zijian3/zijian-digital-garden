@@ -1,9 +1,4 @@
 # Boss召唤玩法策划案
-
-[飞书原件](https://autogame.feishu.cn/wiki/OSQQwmH6miZSz8kDjrTcRkNXnrc)
-
-> 按工作表和原始行序整理的文字版；公式、图片和版式请看飞书原件。
-
 ## BOSS召唤玩法策划案
 
 - BOSS召唤玩法策划案
