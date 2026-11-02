@@ -62,6 +62,7 @@ REFERENCE_ONLY = {
     "雪原&沙漠地区玩法流程", "终局玩法思考", "流派职业思考", "玩法思考",
     "种植玩法思维导图", "自动化", "自动化机关&谜题房间随想",
     "道具生成系统（画板）", "祭坛系统迭代",
+    "预制地图程序填充功能策划案", "预制地图蔓延填充功能策划案",
 }
 
 NAME_OVERRIDES = {
@@ -134,17 +135,17 @@ def planned_notes(manifest, source_root):
     for key, item in manifest.items():
         kind = item.get("kind")
         title = item.get("title", "未命名")
+        display = NAME_OVERRIDES.get(key[:12], title)
         if kind not in ("docx", "sheet"):
             skipped["snapshot"].append(title)
             continue
-        if title in REFERENCE_ONLY:
+        if title in REFERENCE_ONLY or display in REFERENCE_ONLY:
             skipped["reference"].append(title)
             continue
         extension = ".md" if kind == "docx" else ".xlsx"
         sources = [source_root / name for name in item.get("files", {}) if name.endswith(extension)]
         if len(sources) != 1 or not sources[0].exists():
             raise ValueError(f"Missing or ambiguous export for {title}: {sources}")
-        display = NAME_OVERRIDES.get(key[:12], title)
         category = category_for(title)
         target = Path(category) / (safe_name(display) + ".md")
         if target in notes:
@@ -163,27 +164,6 @@ def planned_notes(manifest, source_root):
             continue
         notes[target] = content
     return notes, skipped
-
-
-def index_note(notes, skipped):
-    lines = ["# 麦琪的花园项目", "", "[[求职整理/README|求职整理与精选案例]] · [[我的项目工作记录]]", "",
-             "以下是飞书资料的阅读版，按主题归类，文件名不带导出编号。策划内容不等于已上线内容；需要核对完整表格、图片或公式时，打开笔记顶部的飞书原件链接。", ""]
-    for category in CATEGORIES:
-        paths = sorted((path for path in notes if path.parts[0] == category), key=lambda path: path.stem)
-        if not paths:
-            continue
-        lines.extend([f"## {category}", ""])
-        lines.extend(f"- [[麦琪的花园项目/{path.as_posix()}|{path.stem}]]" for path in paths)
-        lines.append("")
-    other = sorted((path for path in notes if path.parts[0] == "待分类"), key=lambda path: path.stem)
-    if other:
-        lines.extend(["## 待分类", ""])
-        lines.extend(f"- [[麦琪的花园项目/{path.as_posix()}|{path.stem}]]" for path in other)
-        lines.append("")
-    lines.extend(["## 未收录", "", f"{len(skipped['empty'])} 份空白或只有标题的导出、"
-                  f"{len(skipped['reference'])} 份测试/美术/维护资料及 "
-                  f"{len(skipped['snapshot'])} 份多维表格未生成阅读版；需要时从飞书查看。", ""])
-    return "\n".join(lines)
 
 
 def build_view(source_root, dry_run=False):
