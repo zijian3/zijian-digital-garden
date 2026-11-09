@@ -57,28 +57,24 @@ def paint(grid, x1, y1, x2, y2, kind):
 surface = make_grid("forest")
 underground = make_grid("wall")
 
-# Surface: a small but inhabited village wrapped around the same central trunk.
-paint(surface, 2, 7, 48, 9, "path")
-paint(surface, 7, 4, 14, 10, "path")
-paint(surface, 18, 3, 36, 11, "path")
-paint(surface, 39, 5, 51, 11, "path")
+# Surface: a deliberately small front village wrapped around the same central trunk.
+paint(surface, 8, 7, 42, 9, "path")
+paint(surface, 10, 4, 16, 10, "path")
+paint(surface, 17, 4, 36, 11, "path")
+paint(surface, 34, 5, 43, 10, "path")
 paint(surface, 24, 1, 29, 13, "root")
 paint(surface, 22, 5, 31, 10, "root")
 paint(surface, 18, 11, 23, 14, "path")
-paint(surface, 30, 11, 39, 14, "path")
-paint(surface, 18, 14, 39, 14, "path")
-paint(surface, 2, 6, 5, 7, "watch")
-paint(surface, 8, 4, 12, 5, "home")
-paint(surface, 7, 9, 11, 10, "home")
-paint(surface, 14, 6, 19, 8, "market")
-paint(surface, 17, 9, 20, 10, "home")
-paint(surface, 34, 4, 38, 6, "water")
-paint(surface, 39, 6, 44, 8, "medicine")
-paint(surface, 46, 7, 51, 10, "prep")
-paint(surface, 21, 11, 24, 13, "home")
-paint(surface, 30, 10, 33, 12, "home")
+paint(surface, 30, 11, 36, 14, "path")
+paint(surface, 18, 14, 36, 14, "path")
+paint(surface, 8, 6, 10, 8, "watch")
+paint(surface, 11, 4, 15, 5, "home")
+paint(surface, 11, 9, 15, 10, "home")
+paint(surface, 16, 6, 20, 8, "market")
+paint(surface, 32, 4, 35, 6, "water")
+paint(surface, 36, 6, 41, 8, "medicine")
 paint(surface, 20, 6, 22, 8, "stairs")
-paint(surface, 34, 7, 36, 9, "ramp")
+paint(surface, 32, 7, 34, 9, "ramp")
 
 # Underground: a broader root city with an asymmetric loop and two return routes.
 for y, spans in {
@@ -103,7 +99,7 @@ paint(underground, 18, 12, 23, 14, "path")
 paint(underground, 30, 12, 36, 14, "path")
 paint(underground, 18, 14, 36, 14, "path")
 paint(underground, 20, 2, 22, 4, "stairs")
-paint(underground, 34, 2, 36, 4, "ramp")
+paint(underground, 32, 2, 34, 4, "ramp")
 paint(underground, 6, 4, 10, 6, "home")
 paint(underground, 5, 8, 9, 10, "home")
 paint(underground, 12, 3, 16, 5, "storage")
@@ -134,15 +130,15 @@ def assert_connected(grid, starts, blocked):
     assert walkable <= reachable, sorted(walkable - reachable)
 
 
-assert_connected(surface, [(2, 7)], {"forest", "root"})
-assert_connected(underground, [(20, 2), (34, 2)], {"wall", "root"})
+assert_connected(surface, [(8, 7)], {"forest", "root"})
+assert_connected(underground, [(20, 2), (32, 2)], {"wall", "root"})
 
 image = Image.new("RGB", (1480, 1140), "#f5f7f2")
 draw = ImageDraw.Draw(image)
 draw.text((92, 36), "羽隐村 · 地表前村与地下根城", fill="#24372f", font=font(36, True))
 draw.text(
     (92, 88),
-    "小型遮蔽聚落在上，更广的生活根城在下；同一主榕对齐，两条日常路线形成上下回环",
+    "很小的地表前村在上，主要生活根城在下；同一主榕对齐，两条日常路线形成上下回环",
     fill="#52685c",
     font=font(19),
 )
@@ -182,22 +178,21 @@ def tile_text(origin, x1, y1, x2, y2, value, size=16, light=False):
     )
 
 
-draw_grid(surface, SURFACE_ORIGIN, "地表前村", "住屋、补给、巡守和祭典准备都在地上发生")
+draw_grid(surface, SURFACE_ORIGIN, "地表前村", "只保留守望、两组住屋、小补给摊、水窖与药圃")
 draw_grid(underground, UNDERGROUND_ORIGIN, "地下根城", "住屋、储藏、面具工坊、姓名档案与祭典共同构成内村")
 
-tile_text(SURFACE_ORIGIN, 2, 6, 5, 7, "守望")
-tile_text(SURFACE_ORIGIN, 8, 4, 12, 5, "住屋")
-tile_text(SURFACE_ORIGIN, 7, 9, 11, 10, "住屋")
-tile_text(SURFACE_ORIGIN, 14, 6, 19, 8, "集市")
-tile_text(SURFACE_ORIGIN, 34, 4, 38, 6, "水窖")
-tile_text(SURFACE_ORIGIN, 39, 6, 44, 8, "药圃")
-tile_text(SURFACE_ORIGIN, 46, 7, 51, 10, "祭典\n准备", 15)
+tile_text(SURFACE_ORIGIN, 8, 6, 10, 8, "守望", 14)
+tile_text(SURFACE_ORIGIN, 11, 4, 15, 5, "住屋")
+tile_text(SURFACE_ORIGIN, 11, 9, 15, 10, "住屋")
+tile_text(SURFACE_ORIGIN, 16, 6, 20, 8, "补给摊", 15)
+tile_text(SURFACE_ORIGIN, 32, 4, 35, 6, "水窖", 15)
+tile_text(SURFACE_ORIGIN, 36, 6, 41, 8, "药圃")
 tile_text(SURFACE_ORIGIN, 20, 6, 22, 8, "树心梯", 14)
-tile_text(SURFACE_ORIGIN, 34, 7, 36, 9, "缓坡", 14)
+tile_text(SURFACE_ORIGIN, 32, 7, 34, 9, "缓坡", 14)
 tile_text(SURFACE_ORIGIN, 24, 1, 29, 13, "主榕", 20, True)
 
 tile_text(UNDERGROUND_ORIGIN, 20, 2, 22, 4, "树心梯", 14)
-tile_text(UNDERGROUND_ORIGIN, 34, 2, 36, 4, "缓坡", 14)
+tile_text(UNDERGROUND_ORIGIN, 32, 2, 34, 4, "缓坡", 14)
 tile_text(UNDERGROUND_ORIGIN, 6, 4, 10, 6, "住屋")
 tile_text(UNDERGROUND_ORIGIN, 5, 8, 9, 10, "住屋")
 tile_text(UNDERGROUND_ORIGIN, 12, 3, 16, 5, "储藏")
@@ -210,7 +205,7 @@ tile_text(UNDERGROUND_ORIGIN, 45, 11, 49, 12, "祭台", 15)
 tile_text(UNDERGROUND_ORIGIN, 24, 1, 29, 13, "地下主根", 19, True)
 
 # Vertical relationship markers align the two everyday connections without crossing the layer title.
-for x, color in ((21.5, "#4d817a"), (35.0, "#7c8f63")):
+for x, color in ((21.5, "#4d817a"), (33.0, "#7c8f63")):
     px = SURFACE_ORIGIN[0] + x * TILE
     y1 = SURFACE_ORIGIN[1] + ROWS * TILE + 8
     y2 = UNDERGROUND_ORIGIN[1] - 12
@@ -223,7 +218,7 @@ legend = [
     ("path", "可走生活路"),
     ("root", "同一主榕 / 主根"),
     ("home", "住屋"),
-    ("market", "集市"),
+    ("market", "补给摊"),
     ("water", "水窖"),
     ("medicine", "药圃"),
     ("mask", "面具工坊"),
