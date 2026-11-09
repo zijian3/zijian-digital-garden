@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980" role="img" aria-labelledby="title desc">
+  <title id="title">羽隐村地表入口与地下聚落俯视布局</title>
+  <desc id="desc">雨林地表只有巨树和隐蔽树洞。树干内通道通往地下羽冠广场。广场周围分布水窖、羽饰集市、影幕剧场、面具工坊、药房、居住洞室和羽冠祭台，所有区域可从广场返回树洞。</desc>
+  <defs>
+    <pattern id="floor-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 H 0 V 40" fill="none" stroke="#dce2dc" stroke-width="1"/>
+    </pattern>
+    <marker id="entry-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#247d79" stroke-width="2"/>
+    </marker>
+    <marker id="water-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#388aa7" stroke-width="2"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+    .heading { fill: #25312f; font-size: 30px; font-weight: 700; }
+    .section { fill: #40544e; font-size: 19px; font-weight: 700; }
+    .zone { fill: #293632; font-size: 21px; font-weight: 700; }
+    .detail { fill: #64716a; font-size: 15px; }
+    .npc { fill: #6b6259; font-size: 15px; }
+  </style>
+
+  <rect width="1400" height="980" fill="#f7f8f5"/>
+  <text x="65" y="57" class="heading">羽隐村 · 巨树下的洞穴聚落</text>
+  <text x="65" y="86" class="detail">俯视布局草图 / 空间关系示意，非精确格位</text>
+
+  <!-- The surface is a clue and entrance, not an above-ground village. -->
+  <path d="M 86 154 Q 119 115 276 121 Q 439 126 481 184 Q 477 259 352 282 Q 192 302 91 257 Q 59 209 86 154 Z" fill="#e4efe3" stroke="#a4ba9e" stroke-width="3"/>
+  <path d="M 86 154 Q 119 115 276 121 Q 439 126 481 184 Q 477 259 352 282 Q 192 302 91 257 Q 59 209 86 154 Z" fill="url(#floor-grid)" opacity=".3"/>
+  <circle cx="250" cy="204" r="79" fill="#729a6a" stroke="#466c50" stroke-width="5"/>
+  <circle cx="215" cy="181" r="34" fill="#8bad77" opacity=".9"/>
+  <circle cx="282" cy="165" r="39" fill="#93af73" opacity=".9"/>
+  <circle cx="286" cy="231" r="40" fill="#6d986b" opacity=".9"/>
+  <path d="M 202 244 Q 171 262 135 255 M 229 265 Q 214 280 184 285 M 289 255 Q 334 279 377 258" fill="none" stroke="#776449" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="250" cy="204" r="37" fill="#826b4c" stroke="#5d4d3c" stroke-width="4"/>
+  <ellipse cx="275" cy="220" rx="17" ry="22" fill="#273d35"/>
+  <path d="M 275 206 Q 268 225 276 237" fill="none" stroke="#c7b587" stroke-width="3" opacity=".75"/>
+  <path d="M 150 213 q 13 -12 25 0 q -12 10 -25 0 Z" fill="none" stroke="#d4ae68" stroke-width="3"/>
+  <path d="M 357 186 q 16 -18 27 -4 q -10 17 -27 4 Z" fill="#e59468"/>
+  <path d="M 380 213 q 15 -16 24 -3 q -10 15 -24 3 Z" fill="#68aeb0"/>
+  <text x="90" y="139" class="section">雨林地表</text>
+  <text x="390" y="245" text-anchor="middle" class="detail">落羽、半面具树纹</text>
+  <text x="338" y="151" class="detail">隐藏树洞</text>
+  <path d="M 487 206 Q 592 201 672 252 L 701 334" fill="none" stroke="#247d79" stroke-width="5" stroke-dasharray="10 8" marker-end="url(#entry-arrow)"/>
+  <text x="571" y="178" class="section">树干内向下</text>
+  <text x="571" y="205" class="detail">地表看不到村屋和祭台</text>
+
+  <!-- One continuous cave with a single surface connection. -->
+  <path d="M 83 516 Q 95 409 251 378 Q 430 332 613 361 L 783 361 Q 1002 329 1197 397 Q 1331 453 1303 621 Q 1321 780 1183 865 Q 999 920 824 882 Q 634 920 440 883 Q 272 912 140 807 Q 63 703 83 516 Z" fill="#dfe6df"/>
+  <path d="M 109 523 Q 125 430 260 403 Q 427 362 606 388 L 785 388 Q 997 355 1186 425 Q 1296 478 1275 620 Q 1288 762 1169 837 Q 997 891 822 852 Q 633 890 444 852 Q 281 884 163 783 Q 86 685 109 523 Z" fill="#f4f6f2"/>
+  <path d="M 109 523 Q 125 430 260 403 Q 427 362 606 388 L 785 388 Q 997 355 1186 425 Q 1296 478 1275 620 Q 1288 762 1169 837 Q 997 891 822 852 Q 633 890 444 852 Q 281 884 163 783 Q 86 685 109 523 Z" fill="url(#floor-grid)" opacity=".62"/>
+  <path d="M 83 516 Q 95 409 251 378 Q 430 332 613 361 M 783 361 Q 1002 329 1197 397 Q 1331 453 1303 621 Q 1321 780 1183 865 Q 999 920 824 882 Q 634 920 440 883 Q 272 912 140 807 Q 63 703 83 516" fill="none" stroke="#596b62" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M 109 523 Q 125 430 260 403 Q 427 362 606 388 M 785 388 Q 997 355 1186 425 Q 1296 478 1275 620 Q 1288 762 1169 837 Q 997 891 822 852 Q 633 890 444 852 Q 281 884 163 783 Q 86 685 109 523" fill="none" stroke="#b6c4b9" stroke-width="3"/>
+
+  <!-- Overhead roots orient the village but do not form a route gate. -->
+  <path d="M 698 365 Q 695 432 695 496 Q 687 541 675 586 M 694 476 Q 593 484 517 527 M 695 515 Q 805 490 896 527 M 675 586 Q 764 708 914 777" fill="none" stroke="#8e7357" stroke-width="25" stroke-linecap="round" opacity=".38"/>
+  <path d="M 698 365 Q 695 432 695 496 Q 687 541 675 586 M 694 476 Q 593 484 517 527 M 695 515 Q 805 490 896 527 M 675 586 Q 764 708 914 777" fill="none" stroke="#775e49" stroke-width="4" stroke-dasharray="6 8" opacity=".55"/>
+  <text x="750" y="435" class="detail">洞顶巨根</text>
+
+  <!-- Short corridors return every service area to the central square. -->
+  <path d="M 694 426 L 694 507 M 550 594 L 422 597 M 549 640 Q 457 685 400 735 M 816 568 Q 909 526 941 515 M 834 636 Q 956 624 1002 627 M 801 685 Q 856 759 903 773 M 551 558 Q 437 508 375 490" fill="none" stroke="#7dafa5" stroke-width="23" stroke-linecap="round" opacity=".35"/>
+  <path d="M 694 426 L 694 507" fill="none" stroke="#247d79" stroke-width="5" marker-end="url(#entry-arrow)"/>
+
+  <!-- Water from the old riverbed is kept at the cave edge. -->
+  <path d="M 96 477 Q 179 458 220 480 Q 258 483 283 486" fill="none" stroke="#81b8c7" stroke-width="20" stroke-linecap="round"/>
+  <path d="M 97 477 Q 181 459 280 487" fill="none" stroke="#388aa7" stroke-width="4" marker-end="url(#water-arrow)"/>
+  <text x="174" y="454" class="detail">村庄公共蓄水</text>
+  <ellipse cx="313" cy="491" rx="103" ry="64" fill="#c4dfe4" stroke="#70a8b5" stroke-width="4"/>
+  <ellipse cx="313" cy="491" rx="72" ry="43" fill="#a8d1db" stroke="#78b7c5" stroke-width="2"/>
+  <path d="M 241 493 Q 303 480 381 505" fill="none" stroke="#e6f4ee" stroke-width="3" opacity=".7"/>
+  <text x="313" y="492" text-anchor="middle" class="zone">水窖</text>
+  <text x="313" y="520" text-anchor="middle" class="npc">米露 · 姓名记录</text>
+
+  <!-- The open central square is the player orientation point. -->
+  <ellipse cx="690" cy="611" rx="187" ry="122" fill="#f7eee0" stroke="#c7ab80" stroke-width="4"/>
+  <path d="M 593 535 Q 692 500 793 542 M 561 613 Q 688 649 815 612 M 604 687 Q 689 709 769 680" fill="none" stroke="#d9c59d" stroke-width="5" opacity=".8"/>
+  <circle cx="691" cy="594" r="35" fill="#ad735d" stroke="#815742" stroke-width="4"/>
+  <path d="M 665 595 q 15 -22 27 0 q 13 -22 26 0" fill="none" stroke="#f0d593" stroke-width="4"/>
+  <text x="691" y="644" text-anchor="middle" class="zone">羽冠广场</text>
+  <text x="691" y="670" text-anchor="middle" class="npc">阿露 · 泽卡 / 任务与集会</text>
+
+  <!-- Market stalls along the west wing. -->
+  <path d="M 256 564 Q 329 544 424 575 L 430 661 Q 339 690 259 660 Z" fill="#efe0c3" stroke="#a8835f" stroke-width="4"/>
+  <rect x="275" y="578" width="46" height="24" rx="3" fill="#ca8f72" stroke="#8b6550" stroke-width="2"/>
+  <rect x="350" y="576" width="48" height="25" rx="3" fill="#d3b479" stroke="#8e744c" stroke-width="2"/>
+  <rect x="286" y="624" width="39" height="22" rx="3" fill="#b7aa79" stroke="#726a4d" stroke-width="2"/>
+  <text x="341" y="629" text-anchor="middle" class="zone">羽饰集市</text>
+  <text x="341" y="655" text-anchor="middle" class="detail">食物 · 药剂 · 材料</text>
+
+  <!-- Semicircular seating makes the theater read at top-down scale. -->
+  <path d="M 273 798 Q 282 696 393 692 Q 500 700 506 799" fill="#e3d6c9" stroke="#88796e" stroke-width="4"/>
+  <path d="M 291 792 Q 300 725 393 716 Q 479 725 488 792 M 316 788 Q 327 745 393 739 Q 455 746 465 788" fill="none" stroke="#9f8b7b" stroke-width="8"/>
+  <path d="M 350 789 Q 390 775 432 789 L 438 821 Q 391 831 347 821 Z" fill="#7c6472" stroke="#594955" stroke-width="3"/>
+  <rect x="333" y="744" width="118" height="31" rx="3" fill="#e3d6c9"/>
+  <text x="392" y="768" text-anchor="middle" class="zone">影幕剧场</text>
+  <text x="392" y="854" text-anchor="middle" class="npc">伊希 · 公开故事与暗场</text>
+
+  <!-- Adjacent but separate mask and medicine workspaces. -->
+  <path d="M 936 468 Q 991 444 1083 466 L 1091 552 Q 1006 576 933 549 Z" fill="#eadccb" stroke="#a88970" stroke-width="4"/>
+  <rect x="958" y="482" width="99" height="18" rx="3" fill="#b58c69"/>
+  <path d="M 970 513 q 13 -15 26 0 q -13 17 -26 0 Z M 1010 513 q 13 -15 26 0 q -13 17 -26 0 Z" fill="#f8eee0" stroke="#996b5f" stroke-width="3"/>
+  <text x="1012" y="539" text-anchor="middle" class="zone">面具工坊</text>
+  <text x="1012" y="582" text-anchor="middle" class="npc">帕娜 · 有名面</text>
+
+  <path d="M 998 589 Q 1083 564 1182 599 L 1187 686 Q 1116 716 1006 680 Z" fill="#e4e8ce" stroke="#8d9e6b" stroke-width="4"/>
+  <rect x="1019" y="607" width="35" height="51" rx="3" fill="#8ba46c"/>
+  <rect x="1071" y="604" width="35" height="54" rx="3" fill="#a9b87f"/>
+  <circle cx="1152" cy="629" r="15" fill="#bd7c75" stroke="#85605b" stroke-width="3"/>
+  <text x="1097" y="680" text-anchor="middle" class="zone">药房</text>
+  <text x="1097" y="729" text-anchor="middle" class="npc">塔塔 · 驱毒药剂</text>
+
+  <!-- Compact homes show that the underground site is inhabited. -->
+  <path d="M 1003 405 Q 1059 378 1105 411 L 1110 455 Q 1053 475 1008 453 Z" fill="#e0d9c8" stroke="#a09582" stroke-width="3"/>
+  <path d="M 1132 423 Q 1189 399 1233 435 L 1227 486 Q 1169 495 1135 471 Z" fill="#e0d9c8" stroke="#a09582" stroke-width="3"/>
+  <text x="1120" y="396" text-anchor="middle" class="detail">居住洞室</text>
+
+  <!-- The ceremonial space sits where the main root reaches the cave floor. -->
+  <ellipse cx="925" cy="783" rx="110" ry="66" fill="#e9dfcc" stroke="#9f8d6d" stroke-width="4"/>
+  <ellipse cx="925" cy="783" rx="78" ry="43" fill="none" stroke="#bca475" stroke-width="5"/>
+  <path d="M 915 781 q 13 -28 26 0 q -12 21 -26 0 Z" fill="#d18e68" stroke="#8f654c" stroke-width="3"/>
+  <rect x="847" y="723" width="156" height="35" rx="3" fill="#e9dfcc"/>
+  <text x="925" y="749" text-anchor="middle" class="zone">羽冠祭台</text>
+  <text x="925" y="826" text-anchor="middle" class="detail">巨鸟信仰线</text>
+
+  <text x="718" y="410" text-anchor="middle" fill="#1e6d69" font-size="18" font-weight="700">树洞抵达 / 返回地表</text>
+  <line x1="65" y1="925" x2="1335" y2="925" stroke="#c8d2c9" stroke-width="2"/>
+  <text x="65" y="953" class="detail">地下各区以广场为中心；集市与洞顶主根负责辨向，树洞是村庄的地表入口。</text>
+</svg>

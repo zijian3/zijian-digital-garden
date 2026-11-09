@@ -1,9 +1,4 @@
 # BUFF表现梳理
-
-[飞书原件](https://autogame.feishu.cn/wiki/ZxUqwdPVliguCokADYzcGmqXnlD)
-
-> 按工作表和原始行序整理的文字版；公式、图片和版式请看飞书原件。
-
 ## DEBUFF
 
 - 序号；名称；描述；Icon；特效；备注

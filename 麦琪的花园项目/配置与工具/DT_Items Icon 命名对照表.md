@@ -1,26 +1,13 @@
 # DT_Items Icon 命名对照表
-
-[飞书原件](https://autogame.feishu.cn/wiki/KVo6w7iv7iR8V0k8yCzcgd2snec)
-
 数据来源：`Tool/Table/Items/DT_Items.json`。
-
-
 
 **筛选：** `Icon` 非空且非 `None`，且整条路径中不包含子串 `icon`（忽略大小写）。
 
-
-
 **当前范围：** 仅保留「产出途径」不为 `无` 的条目。
-
-
 
 **候选：** `Content/` 下与当前引用「同主干 + `_icon`」命名的 `.uasset`（文件名不含扩展名，多个时用顿号 `、` 连接）。若无匹配则列为 `—`。
 
-
-
 **产出途径：** 根据导出表交叉检查（不写任务/合成等非表内来源）：
-
-
 
 - **掉落表**：`Tool/Table/Items/DT_ItemDropData.json` 中 `ItemDropEntries` 出现该 `ItemID`；
 - **商店购买**：仅 `Tool/Table/Store/DT_Store.json` 的 `ItemID`（上架可买）。`DT_ItemPrice` 为玩家向商店**售卖**回收价，不计入本列；
@@ -113,10 +100,6 @@
 | 4010289 | 白色花朵 |  |  | 有（可拆除返还自身 |  |
 | 4010290 | 绿色花朵 |  |  | 有（可拆除返还自身 |  |
 
-
-
 *共 127 条*
-
-
 
 *更新时间：2026-06-1 11:47（UTC+8）。*

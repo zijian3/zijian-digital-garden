@@ -56,6 +56,13 @@ REFERENCE_ONLY = {
     "词条测试统计", "事件点测试统计", "配方合成测试", "缺失Icon",
     "合并Logs", "奈斯拆解", "知识问答", "迭代十查漏补缺",
     "DT_ItemPoints", "EquipmentAffixConnected_Readable_2026-10-21",
+    # These whiteboards are embedded in their canonical topic notes instead of
+    # being maintained as one-image wrapper pages.
+    "关卡拆分", "裂隙探测器UI", "内容梳理", "平原地区玩法流程设计",
+    "雪原&沙漠地区玩法流程", "终局玩法思考", "流派职业思考", "玩法思考",
+    "种植玩法思维导图", "自动化", "自动化机关&谜题房间随想",
+    "道具生成系统（画板）", "祭坛系统迭代",
+    "预制地图程序填充功能策划案", "预制地图蔓延填充功能策划案",
 }
 
 NAME_OVERRIDES = {
@@ -91,12 +98,11 @@ def render_docx(source, title, display, url):
     if not body:
         return None
     body = re.sub(r"(?<=\]\()_assets/", "../_assets/", body)
-    return f"# {display}\n\n[飞书原件]({url})\n\n{body}\n"
+    return f"# {display}\n\n{body}\n"
 
 
 def render_sheet(source, display, url):
-    lines = [f"# {display}", "", f"[飞书原件]({url})",
-             "", "> 按工作表和原始行序整理的文字版；公式、图片和版式请看飞书原件。", ""]
+    lines = [f"# {display}", ""]
     count = 0
     with ZipFile(source) as archive:
         strings = shared_strings(archive)
@@ -109,7 +115,7 @@ def render_sheet(source, display, url):
                 for cell in row.findall(f"{{{SHEET_NS}}}c"):
                     value = cell_text(cell, strings).strip()
                     target = hyperlinks.get(cell.get("r", ""))
-                    if target and target not in value:
+                    if target and "feishu" not in target and "larksuite" not in target and target not in value:
                         value += f"\n链接：{target}"
                     if value:
                         values.append(html.escape(value, quote=False).replace("\n", "<br>").replace("|", "\\|"))
@@ -118,11 +124,8 @@ def render_sheet(source, display, url):
                     sheet_lines.append("- " + "；".join(values))
             if sheet_lines:
                 lines.extend([f"## {sheet_name}", "", *sheet_lines, ""])
-        media = sum(name.startswith("xl/media/") for name in archive.namelist())
     if not count:
         return None
-    if media:
-        lines.extend([f"飞书原表包含 {media} 张图片，图片位置请在飞书原件中查看。", ""])
     return "\n".join(lines)
 
 
@@ -132,17 +135,17 @@ def planned_notes(manifest, source_root):
     for key, item in manifest.items():
         kind = item.get("kind")
         title = item.get("title", "未命名")
+        display = NAME_OVERRIDES.get(key[:12], title)
         if kind not in ("docx", "sheet"):
             skipped["snapshot"].append(title)
             continue
-        if title in REFERENCE_ONLY:
+        if title in REFERENCE_ONLY or display in REFERENCE_ONLY:
             skipped["reference"].append(title)
             continue
         extension = ".md" if kind == "docx" else ".xlsx"
         sources = [source_root / name for name in item.get("files", {}) if name.endswith(extension)]
         if len(sources) != 1 or not sources[0].exists():
             raise ValueError(f"Missing or ambiguous export for {title}: {sources}")
-        display = NAME_OVERRIDES.get(key[:12], title)
         category = category_for(title)
         target = Path(category) / (safe_name(display) + ".md")
         if target in notes:
@@ -163,33 +166,11 @@ def planned_notes(manifest, source_root):
     return notes, skipped
 
 
-def index_note(notes, skipped):
-    lines = ["# 麦琪的花园项目", "", "[[求职整理/README|求职整理与精选案例]] · [[我的项目工作记录]]", "",
-             "以下是飞书资料的阅读版，按主题归类，文件名不带导出编号。策划内容不等于已上线内容；需要核对完整表格、图片或公式时，打开笔记顶部的飞书原件链接。", ""]
-    for category in CATEGORIES:
-        paths = sorted((path for path in notes if path.parts[0] == category), key=lambda path: path.stem)
-        if not paths:
-            continue
-        lines.extend([f"## {category}", ""])
-        lines.extend(f"- [[麦琪的花园项目/{path.as_posix()}|{path.stem}]]" for path in paths)
-        lines.append("")
-    other = sorted((path for path in notes if path.parts[0] == "待分类"), key=lambda path: path.stem)
-    if other:
-        lines.extend(["## 待分类", ""])
-        lines.extend(f"- [[麦琪的花园项目/{path.as_posix()}|{path.stem}]]" for path in other)
-        lines.append("")
-    lines.extend(["## 未收录", "", f"{len(skipped['empty'])} 份空白或只有标题的导出、"
-                  f"{len(skipped['reference'])} 份测试/美术/维护资料及 "
-                  f"{len(skipped['snapshot'])} 份多维表格未生成阅读版；需要时从飞书查看。", ""])
-    return "\n".join(lines)
-
-
 def build_view(source_root, dry_run=False):
     manifest = json.loads((source_root / ".sync-manifest.json").read_text(encoding="utf-8"))
     notes, skipped = planned_notes(manifest, source_root)
-    notes[Path("README.md")] = index_note(notes, skipped)
     if dry_run:
-        print(f"Would build {len(notes) - 1} reading notes: " + ", ".join(
+        print(f"Would build {len(notes)} reading notes: " + ", ".join(
             f"{category}={sum(path.parts[0] == category for path in notes if len(path.parts) > 1)}"
             for category in (*CATEGORIES, "待分类")))
         print("Skipped: " + json.dumps(skipped, ensure_ascii=False))
@@ -210,12 +191,14 @@ def build_view(source_root, dry_run=False):
             target.write_bytes(data)
         current[name] = digest(data)
     for name, old_hash in previous.items():
+        if name == "README.md":
+            continue
         if name not in current:
             target = PROJECT / name
             if target.exists() and digest(target.read_bytes()) == old_hash:
                 target.unlink()
     VIEW_MANIFEST.write_text(json.dumps(current, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Built {len(notes) - 1} reading notes")
+    print(f"Built {len(notes)} reading notes")
 
 
 

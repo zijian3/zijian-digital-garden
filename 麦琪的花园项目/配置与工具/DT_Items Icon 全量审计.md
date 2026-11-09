@@ -1,10 +1,5 @@
 # DT_Items Icon 全量审计
-
-[飞书原件](https://autogame.feishu.cn/wiki/RP2twvIg3iyiWEkOqiccDNufnXc)
-
 # **DT_Items 缺少正确 UI Icon 的物品**
-
-
 
 | ItemID | 物品 | 备注 |
 |-|-|-|
