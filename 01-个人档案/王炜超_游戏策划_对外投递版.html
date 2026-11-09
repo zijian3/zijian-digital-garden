@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>王炜超｜关卡策划</title>
+  <style>
+    @page { size: A4; margin: 7mm; }
+    :root { --ink:#203039; --muted:#5b6b73; --divider:#9fb4ba; --accent:#0a6572; --deep:#173944; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:#edf2f3; color:var(--ink); font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif; font-size:9.8pt; line-height:1.48; }
+    .page { width:210mm; min-height:297mm; margin:18px auto; padding:11mm 13mm; background:#fff; box-shadow:0 5px 24px rgba(23,45,55,.12); }
+    header { display:flex; justify-content:space-between; gap:18px; padding-bottom:10px; border-bottom:2px solid var(--deep); }
+    .name-lockup { display:flex; align-items:flex-end; gap:6px; }
+    h1 { margin:0; color:var(--deep); font-size:25pt; line-height:1.08; }
+    .name-character { display:block; width:35px; height:35px; object-fit:contain; transform:translateY(2px); }
+    .role { margin-top:5px; color:var(--accent); font-size:11pt; font-weight:700; }
+    .contact { align-self:end; color:var(--muted); text-align:right; font-size:8.4pt; line-height:1.65; white-space:nowrap; }
+    .layout { display:grid; grid-template-columns:minmax(0,1fr) 49mm; gap:15px; margin-top:9px; }
+    main { min-width:0; } aside { padding-left:12px; border-left:1px solid var(--divider); font-size:9.2pt; line-height:1.42; }
+    h2 { display:flex; align-items:center; gap:6px; margin:12px 0 5px; color:var(--deep); font-size:11.5pt; line-height:1.2; }
+    h2:before { content:""; width:4px; height:14px; background:var(--accent); flex:none; }
+    h3 { margin:8px 0 2px; color:var(--deep); font-size:10pt; line-height:1.28; }
+    p { margin:3px 0 6px; } ul { margin:3px 0 6px; padding-left:16px; } li { margin:2px 0; }
+    .summary-list { margin:1px 0 3px; padding-left:16px; line-height:1.45; }
+    .summary-list li { margin:1px 0; }
+    .entry { break-inside:avoid; margin-top:7px; } .entry-head { display:flex; justify-content:space-between; gap:8px; align-items:baseline; }
+    .entry-head h3 { margin:0; } .date,.project-name { color:var(--muted); font-size:8.5pt; }
+    .date { white-space:nowrap; } .project-name { margin-top:2px; }
+    .compact { margin:4px 0 0; }
+    .side-block { margin-bottom:10px; break-inside:avoid; } .side-block h2 { margin-top:12px; padding-bottom:5px; border-bottom:1px solid var(--divider); }
+    .side-block p { margin:3px 0 5px; } .side-block strong { color:var(--deep); }
+    .tech { line-height:1.65; } .game-title { white-space:nowrap; }
+    @media print { body{background:#fff;} .page{width:auto;min-height:auto;margin:0;padding:0;box-shadow:none;} }
+    @media screen and (max-width:800px) { .page{width:auto;margin:0;padding:20px;overflow-wrap:anywhere;} .layout{grid-template-columns:minmax(0,1fr) 42mm;gap:12px;} .entry-head{display:block;} .entry-head .date{display:block;margin-top:2px;} }
+    @media screen and (max-width:560px) { header,.layout{display:block;} .contact{margin-top:10px;text-align:left;} aside{margin-top:14px;padding:0;border-left:0;border-top:1px solid var(--divider);} }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header>
+      <div><div class="name-lockup"><h1>王炜超</h1><img class="name-character" src="王炜超_姓名旁角色.png" alt=""></div><div class="role">关卡策划</div></div>
+      <div class="contact">17624551338<br>ss17624551338@163.com</div>
+    </header>
+
+    <div class="layout">
+      <main>
+        <section><h2>个人简介</h2><ul class="summary-list">
+          <li>擅长从玩家体验出发，设计主题、玩法机制与叙事表达相结合的关卡，打磨关卡的流程、节奏与空间结构。</li>
+          <li>对以沉浸式关卡见长的 3A 游戏有广泛而深入的游玩经验，能把游玩中的感受和思考转化为自己的设计判断，用于关卡设计与迭代。</li>
+          <li>具备编程和工具开发能力，能将设计方案拆解为规则、配置与验证步骤，与程序沟通实现方案并协作解决问题。</li>
+          <li>能够使用 AI 进行游戏内容的设计和产出，实现策划工具，搭建覆盖项目知识、工具调用与结果校验的游戏开发 Harness。</li>
+        </ul></section>
+
+        <section>
+          <h2>工作经历</h2>
+          <div class="entry"><div class="entry-head"><h3>AutoGame｜游戏策划（关卡玩法向）</h3><span class="date">2025.09—至今</span></div><div class="project-name">《麦琪的花园》｜AI原生开放世界沙盒 RPG</div><ul>
+            <li>负责整个游戏世界的结构与区域关系，完成不同地区主城的结构搭建；规划兴趣点类型、视觉识别、探索动线与投放密度，协同美术完善场景引导，与程序对接随机生成和投放规则。</li>
+            <li>主导从前期教学、区域探索和地图推进到后期持续挑战的整体玩法设计；操刀前期体验调优，调整教学时长、任务密度和系统解锁节奏，明确何时交还玩家自由探索。</li>
+            <li>负责各地区的关卡体验，将剧情目标融入探索路线、环境叙事、谜题、交互与战斗；与剧情、美术及程序协作，把玩家行动和情绪推进落实到场景与玩法中。</li>
+            <li>主要负责武器类型、使用方式与战斗定位设计；设计装备词条、附魔、重铸及后期重复挑战，让资源获取、战斗和装备构筑形成持续成长循环。</li>
+            <li>主导游戏玩法的跨模块设计与联动，覆盖任务、NPC、营地、生产、掉落、装备、战斗数值与经济，统筹资源产出、消耗和解锁节奏；与程序、美术协作推进版本落地。</li>
+            <li>建立 AI 道具生成规则，将文本输入转化为游戏内可用的道具，覆盖类型、标签、属性、能力与数值。</li>
+            <li>借助 AI 独立实现并迭代场景编辑、配方管理、价格计算和掉落分析工具；参与搭建游戏开发 Harness，整理道具、场景与玩法规则等项目知识，参与工具调用、内容生成与结果校验流程建设。</li>
+          </ul></div>
+
+          <div class="entry"><div class="entry-head"><h3>北京亿迅科技｜关卡策划</h3><span class="date">2024.09—2025.05</span></div><div class="project-name">《远星》｜3D 科幻开放世界沙盒（MMO + SOC）</div><ul>
+            <li>使用原型与白盒设计开放世界探索、单人及多人副本，规划大世界动态事件链，持续调整空间结构、交互节奏与战斗遭遇。</li>
+            <li>根据剧情需求设计主支线剧情副本的流程、空间和演出，设计解谜副本的机关玩法、难度与关卡尺度。</li>
+            <li>参与怪物技能、行为树、可交互物及多人战场的设计配置，协同程序、美术推进制作与测试调整。</li>
+          </ul></div>
+
+          <div class="entry"><div class="entry-head"><h3>杭州之幻网络｜战斗关卡策划（实习）</h3><span class="date">2024.04—2024.07</span></div><div class="project-name">《九畿·岐风之旅》｜3D 开放世界卡牌游戏</div><ul>
+            <li>负责“秘境”主题关卡的空间规划、交互元素与战斗配置，包括碰撞体、怪物布局、AI 巡逻和遇敌；协同程序、美术完成内容制作与测试调整。</li>
+          </ul></div>
+        </section>
+
+        <section><h2>其他项目</h2><p class="compact"><strong>《白键上的协奏曲·卡宏往事》｜独立游戏 · 已上线</strong><br>设计不同风格和难度的音乐谱面，并制作关卡演出事件。</p></section>
+        <section><h2>教育背景</h2><p class="compact">郑州经贸学院｜数字媒体技术｜本科｜2020.09—2024.07<br>导演微电影获省级二等奖。</p></section>
+      </main>
+
+      <aside>
+        <div class="side-block"><h2>AI 与技术</h2><p><strong>AI 开发与验证</strong><br>具有游戏开发 Harness 的项目知识整理、工具调用与结果校验经验；借助 AI 开发和迭代策划工具，通过配置检查与版本验证控制产出质量。</p><p class="tech"><strong>技术基础</strong><br>Unreal Engine · Unity<br>原型与白盒工具<br>C++ · Lua · Python · C# 基础</p></div>
+        <div class="side-block"><h2>兴趣与积累</h2><p>持续体验游戏、观看电影，并阅读社会学与哲学作品；关注玩家学习、关卡节奏与叙事表达。</p></div>
+        <div class="side-block"><h2>游戏经历</h2><p>十余年持续游玩 PC、主机与移动端游戏，涉猎约 300 款作品，覆盖开放世界、动作、RPG、独立游戏与 MMO。</p><p><strong>开放世界与探索</strong><br>《塞尔达传说》系列多部作品通关；《原神》《鸣潮》开服玩家；《动物井》《空洞骑士》《奥日》系列等。</p><p><strong>动作与战斗</strong><br>《黑暗之魂》《只狼》《艾尔登法环》多周目全成就；《怪物猎人》系列累计 800 小时以上、多部作品毕业；《战神》《尼尔》系列等。</p><p><strong>RPG 与叙事</strong><br>《真女神转生》《女神异闻录》系列多部作品多周目通关；《八方旅人》系列全作通关；<span class="game-title">《赛博朋克2077》</span>《极乐迪斯科》《如龙》系列等。</p><p><strong>策略与构筑</strong><br>《宝可梦剑／盾》S15 赛季曾获瞬时世界第一；《杀戮尖塔》《哈迪斯》《吸血鬼幸存者》等。</p><p><strong>多人在线</strong><br>《魔兽世界》《最终幻想 14》《燕云十六声》《幻塔》《逆水寒手游》等。</p></div>
+      </aside>
+    </div>
+  </article>
+</body>
+</html>
