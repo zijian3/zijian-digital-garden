@@ -1,0 +1,1072 @@
+[
+  {
+    "case_id": 1,
+    "name": "旧卫铁剑",
+    "desc": "一柄没有附魔的制式单手剑，配重稳妥、刃口耐用，适合连续劈砍与格挡，威力朴素但十分可靠。",
+    "item_type": "剑",
+    "keywords": ["锋利感知", "坚实防御"],
+    "elements": ["金属"],
+    "tier": 2,
+    "action_name": "横扫一次",
+    "missile_names": [],
+    "combat_rules": [
+      {
+        "behavior_name": "装备变更时（无冷却）",
+        "judge_names": ["装备变化事件：当前武器是剑"],
+        "result_names": ["自身获得常驻小幅双防提升"]
+      },
+      {
+        "behavior_name": "格挡成功时（冷却 1 秒）",
+        "judge_names": [],
+        "result_names": ["自身获得一次性下次命中强化"]
+      }
+    ]
+  },
+  {
+    "case_id": 2,
+    "name": "烬脉长剑",
+    "desc": "剑身内部流动着暗红火纹，挥击会灼热伤口，蓄势后可释放沿地面蔓延的烈焰，并点燃附近易燃物。",
+    "item_type": "剑",
+    "keywords": ["灼烧触发", "灼烧持久", "广域波及"],
+    "elements": ["火"],
+    "tier": 4,
+    "action_name": "横扫并追加一枚投射物",
+    "missile_names": ["留痕火球"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 1.5 秒）",
+        "judge_names": ["事件：火元素伤害", "事件：66% 概率"],
+        "result_names": ["对目标施加标准灼烧", "在目标播放固定火焰命中 Cue"]
+      }
+    ]
+  },
+  {
+    "case_id": 3,
+    "name": "潮返弯剑",
+    "desc": "由深海银铸成的弯剑，斩击能卷起推涌水流，把近处敌人带离原位，也能为持有者卸去部分冲击。",
+    "item_type": "剑",
+    "keywords": ["伤痕减免", "击退增幅"],
+    "elements": ["水", "金属"],
+    "tier": 4,
+    "action_name": "周身横扫后向四周发射",
+    "missile_names": ["扇形水流"],
+    "combat_rules": [
+      {
+        "behavior_name": "造成位移时（冷却 1 秒）",
+        "judge_names": ["目标：与自身敌对"],
+        "result_names": ["对目标施加标准打湿", "自身获得短时小幅总减伤"]
+      },
+      {
+        "behavior_name": "受击时（冷却 5 秒）",
+        "judge_names": [],
+        "result_names": ["自身获得固定小型护盾"]
+      }
+    ]
+  },
+  {
+    "case_id": 4,
+    "name": "霜誓重剑",
+    "desc": "宽阔沉重的双手剑，每次命中都会让寒霜在目标身上加深，最终将其短暂冻结；砸地时还能形成阻碍通行的冰棱。",
+    "item_type": "剑",
+    "keywords": ["出手缓慢", "冰冻触发", "步履维艰"],
+    "elements": ["冰"],
+    "tier": 8,
+    "action_name": "横扫并追加一枚投射物",
+    "missile_names": ["连锁冰刺"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 0.5 秒）",
+        "judge_names": ["事件：冰元素伤害"],
+        "result_names": ["对目标施加标准冰冻累积"]
+      },
+      {
+        "behavior_name": "命中时（冷却 4 秒）",
+        "judge_names": ["目标：拥有标准冰冻累积 Buff", "目标：不是 Boss", "事件：25% 概率"],
+        "result_names": ["对目标施加标准冰冻"]
+      }
+    ]
+  },
+  {
+    "case_id": 5,
+    "name": "王陨之锋",
+    "desc": "传说曾终结古代暴君的黑金巨剑，挥动缓慢却具有压倒性的破坏力，完全蓄势的斩击足以撕开重甲并留下深长裂痕。",
+    "item_type": "剑",
+    "keywords": ["极致锋利", "极致破坏", "出手缓慢"],
+    "elements": ["金属"],
+    "tier": 9,
+    "action_name": "横扫一次",
+    "missile_names": [],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 4 秒）",
+        "judge_names": ["事件：剑类伤害", "目标：生命比例 >= 50%"],
+        "result_names": ["对目标施加标准破甲", "对目标施加标准流血"]
+      },
+      {
+        "behavior_name": "命中时（冷却 10 秒）",
+        "judge_names": ["事件：剑类伤害", "目标：是 Boss"],
+        "result_names": ["对目标施加标准破甲", "自身获得短时中幅物理伤害提升"]
+      }
+    ]
+  },
+  {
+    "case_id": 6,
+    "name": "巷鼠短匕",
+    "desc": "廉价而轻巧的钢匕首，正面威胁有限，却便于快速连刺、贴身防卫和从破绽处发动精准攻击。",
+    "item_type": "匕首",
+    "keywords": ["攻击轻快", "专注力", "坚实防御"],
+    "elements": ["金属"],
+    "tier": 2,
+    "action_name": "向前刺击一次",
+    "missile_names": [],
+    "combat_rules": [
+      {
+        "behavior_name": "装备变更时（无冷却）",
+        "judge_names": ["装备变化事件：当前武器是匕首"],
+        "result_names": ["自身获得常驻小幅攻击速度提升"]
+      },
+      {
+        "behavior_name": "暴击命中时（冷却 1.5 秒）",
+        "judge_names": ["事件：匕首类伤害"],
+        "result_names": ["自身获得一次性下次命中强化"]
+      }
+    ]
+  },
+  {
+    "case_id": 7,
+    "name": "静默獠牙",
+    "desc": "吸收周围声响的灰色匕首，刺中后会让目标难以发声和施法，持有者短暂潜伏时也更不容易被察觉。",
+    "item_type": "匕首",
+    "keywords": ["法力抑制"],
+    "elements": ["暗影"],
+    "tier": 6,
+    "action_name": "向前刺击一次",
+    "missile_names": [],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 1.5 秒）",
+        "judge_names": ["事件：暗影元素伤害", "事件：66% 概率"],
+        "result_names": ["对目标施加标准蚀法", "在目标播放固定暗影命中 Cue"]
+      },
+      {
+        "behavior_name": "命中时（冷却 3 秒）",
+        "judge_names": ["目标：拥有标准蚀法 Buff"],
+        "result_names": ["对目标施加标准虚弱"]
+      }
+    ]
+  },
+  {
+    "case_id": 8,
+    "name": "雷隙双匕",
+    "desc": "成对使用的导雷匕首，两刃先后命中同一目标时会激起跃动电弧，电流还能牵连站位密集的其他敌人。",
+    "item_type": "匕首",
+    "keywords": ["麻痹触发", "广域波及"],
+    "elements": ["雷"],
+    "tier": 6,
+    "action_name": "刺击时向左右各发射一枚投射物",
+    "missile_names": ["曲线电弧"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 1.5 秒）",
+        "judge_names": ["事件：雷元素伤害", "目标周围 200 范围内的敌军", "事件：50% 概率"],
+        "result_names": ["对目标施加标准失衡", "在目标播放固定雷电命中 Cue"]
+      }
+    ]
+  },
+  {
+    "case_id": 9,
+    "name": "镜步刺刃",
+    "desc": "刃面如镜的细长匕首，刺出时会将持有者拉向目标身侧，并在原处留下稍纵即逝的迷惑残影。",
+    "item_type": "匕首",
+    "keywords": ["健步如飞", "幻影步法"],
+    "elements": ["风", "暗影"],
+    "tier": 6,
+    "action_name": "短距离前进后刺击",
+    "missile_names": [],
+    "combat_rules": [
+      {
+        "behavior_name": "主动位移时（冷却 0.5 秒）",
+        "judge_names": [],
+        "result_names": ["自身获得短时小幅移动速度提升", "自身获得短时小幅闪避提升"]
+      },
+      {
+        "behavior_name": "闪避成功时（冷却 1 秒）",
+        "judge_names": [],
+        "result_names": ["自身获得一次性下次命中强化", "自身获得短时小幅移动速度提升"]
+      }
+    ]
+  },
+  {
+    "case_id": 10,
+    "name": "慈悲采血刀",
+    "desc": "刻有医者铭文的仪式匕首，可从敌人伤口中汲取温暖生命力，再将其传给附近最虚弱的同伴。",
+    "item_type": "匕首",
+    "keywords": ["伤口愈合"],
+    "elements": ["光"],
+    "tier": 6,
+    "action_name": "向前刺击一次",
+    "missile_names": [],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 5 秒）",
+        "judge_names": ["事件：匕首类伤害", "自身周围 200 范围内的友军", "事件：50% 概率"],
+        "result_names": ["目标恢复固定小型生命"]
+      },
+      {
+        "behavior_name": "击杀目标时（冷却 5 秒）",
+        "judge_names": ["自身：生命比例 <= 70%"],
+        "result_names": ["自身恢复固定中型生命"]
+      }
+    ]
+  },
+  {
+    "case_id": 11,
+    "name": "樵夫月斧",
+    "desc": "厚背宽刃的普通伐木斧，攻击节奏直接，擅长破坏木盾、藤蔓与轻型障碍，对灵巧目标则略显笨重。",
+    "item_type": "斧",
+    "keywords": ["锋利感知", "力量微涌", "出手缓慢"],
+    "elements": ["金属"],
+    "tier": 2,
+    "action_name": "横扫一次",
+    "missile_names": [],
+    "combat_rules": [
+      {
+        "behavior_name": "装备变更时（无冷却）",
+        "judge_names": ["装备变化事件：当前武器是斧"],
+        "result_names": ["自身获得常驻小幅物理伤害提升"]
+      },
+      {
+        "behavior_name": "命中时（冷却 3 秒）",
+        "judge_names": ["事件：斧类伤害", "事件：25% 概率"],
+        "result_names": ["对目标施加标准破甲"]
+      }
+    ]
+  },
+  {
+    "case_id": 12,
+    "name": "裂岩战斧",
+    "desc": "斧刃嵌着粗糙地晶，重劈会震裂脚下岩土，掀起碎石并使近处敌人失去平衡，尤其适合突破坚固防线。",
+    "item_type": "斧",
+    "keywords": ["狂暴打击", "重击震荡", "身形晃动"],
+    "elements": ["土"],
+    "tier": 5,
+    "action_name": "横扫并追加一枚投射物",
+    "missile_names": ["击退震荡波"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 1.5 秒）",
+        "judge_names": ["事件：土元素伤害", "事件：66% 概率"],
+        "result_names": ["对目标施加标准失衡", "在自身播放固定地震爆发 Cue"]
+      },
+      {
+        "behavior_name": "命中时（冷却 5 秒）",
+        "judge_names": ["目标：拥有标准失衡 Buff"],
+        "result_names": ["自身获得一次性下次命中强化"]
+      }
+    ]
+  },
+  {
+    "case_id": 13,
+    "name": "北风钩斧",
+    "desc": "带有弯钩的寒铁长斧，横扫会卷起强风，把轻小敌人拖向斧锋或甩到一旁，也可勾住盾牌破坏防守姿态。",
+    "item_type": "斧",
+    "keywords": ["长兵优势", "击退增幅"],
+    "elements": ["风", "金属"],
+    "tier": 5,
+    "action_name": "周身横扫后向四周发射",
+    "missile_names": ["回旋风弹"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 3 秒）",
+        "judge_names": ["事件：风元素伤害", "目标：不是 Boss"],
+        "result_names": ["将目标沿远离自身的方向中距离击退", "在自身播放固定风压爆发 Cue"]
+      },
+      {
+        "behavior_name": "造成位移时（冷却 1 秒）",
+        "judge_names": [],
+        "result_names": ["对目标施加标准失衡"]
+      }
+    ]
+  },
+  {
+    "case_id": 14,
+    "name": "血林呼唤者",
+    "desc": "缠绕活藤的赤木战斧，沾染鲜血后会唤出凶猛林狼追逐受伤者，狼群消散时留下可供盟友恢复精神的嫩芽。",
+    "item_type": "斧",
+    "keywords": ["法力回补"],
+    "elements": ["植物"],
+    "tier": 7,
+    "action_name": "绕身旋转攻击一周",
+    "missile_names": [],
+    "combat_rules": [
+      {
+        "behavior_name": "击杀目标时（冷却 5 秒）",
+        "judge_names": [],
+        "result_names": ["自身恢复固定中型法力", "把目标脚下格切换为固定植物地皮"]
+      },
+      {
+        "behavior_name": "命中时（冷却 3 秒）",
+        "judge_names": ["目标：拥有标准流血 Buff"],
+        "result_names": ["对目标施加标准缠绕"]
+      }
+    ]
+  },
+  {
+    "case_id": 15,
+    "name": "日蚀断首斧",
+    "desc": "刃缘仿佛吞噬光线的巨斧，对已经衰弱的敌人展现出极端威势，但每次全力挥动都会让持有者暴露在反击之下。",
+    "item_type": "斧",
+    "keywords": ["绝命一击", "出手缓慢", "防御松动"],
+    "elements": ["暗影"],
+    "tier": 9,
+    "action_name": "横扫一次",
+    "missile_names": [],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 10 秒）",
+        "judge_names": ["事件：斧类伤害", "目标：生命比例 <= 30%"],
+        "result_names": ["对目标施加标准流血", "自身获得短时中幅物理伤害提升", "在目标播放固定暗影命中 Cue"]
+      }
+    ]
+  },
+  {
+    "case_id": 16,
+    "name": "矿镇方锤",
+    "desc": "矿工常用的结实方头锤，攻击范围短且威力适中，可以敲碎脆弱矿石、骨甲和简单机关，是一件低调实用的武器。",
+    "item_type": "锤",
+    "keywords": ["力量微涌"],
+    "elements": ["金属"],
+    "tier": 2,
+    "action_name": "横扫一次",
+    "missile_names": [],
+    "combat_rules": [
+      {
+        "behavior_name": "装备变更时（无冷却）",
+        "judge_names": ["装备变化事件：当前武器是锤"],
+        "result_names": ["自身获得常驻小幅物理伤害提升"]
+      },
+      {
+        "behavior_name": "命中时（冷却 3 秒）",
+        "judge_names": ["事件：锤类伤害", "事件：33% 概率"],
+        "result_names": ["对目标施加标准失衡"]
+      }
+    ]
+  },
+  {
+    "case_id": 17,
+    "name": "鸣雷攻城锤",
+    "desc": "锤头储存着沉闷雷声，砸中地面时会爆发环形震波，将周围敌人击退并打断其正在进行的猛烈攻势。",
+    "item_type": "锤",
+    "keywords": ["广域波及", "击退增幅"],
+    "elements": ["雷"],
+    "tier": 6,
+    "action_name": "周身横扫后向四周发射",
+    "missile_names": ["击退震荡波"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 4 秒）",
+        "judge_names": ["事件：雷元素伤害", "目标周围 200 范围内的敌军", "目标：不是 Boss"],
+        "result_names": ["将目标沿远离自身的方向中距离击退", "对目标施加标准失衡", "在目标播放固定雷电命中 Cue"]
+      }
+    ]
+  },
+  {
+    "case_id": 18,
+    "name": "引星重锤",
+    "desc": "覆盖星铁纹路的沉重战锤，挥舞时会扭曲附近重力，把敌人吸向落点；锤头落下后又以强烈斥力将其抛开。",
+    "item_type": "锤",
+    "keywords": ["出手缓慢", "极致冲击"],
+    "elements": ["雷", "金属"],
+    "tier": 13,
+    "action_name": "横扫并追加一枚投射物",
+    "missile_names": ["牵引震荡波"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 5 秒）",
+        "judge_names": ["事件：锤类伤害", "目标：不是 Boss"],
+        "result_names": ["将目标沿远离自身的方向长距离击退", "对目标施加标准失衡", "在自身播放固定地震爆发 Cue"]
+      },
+      {
+        "behavior_name": "造成位移时（冷却 5 秒）",
+        "judge_names": [],
+        "result_names": ["自身获得一次性下次命中强化"]
+      }
+    ]
+  },
+  {
+    "case_id": 19,
+    "name": "炉心守护锤",
+    "desc": "温暖如炉火的锻造锤，敲击盟友的护甲可暂时修补裂损并赋予抗寒暖意，敲击敌人则留下持续灼烧的火星。",
+    "item_type": "锤",
+    "keywords": ["坚实防御", "抗寒体质", "灼烧触发", "灼烧持久"],
+    "elements": ["火", "金属"],
+    "tier": 6,
+    "action_name": "横扫并追加一枚投射物",
+    "missile_names": ["直线火焰弹"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 1.5 秒）",
+        "judge_names": ["事件：火元素伤害"],
+        "result_names": ["对目标施加标准灼烧", "在目标播放固定火焰命中 Cue"]
+      },
+      {
+        "behavior_name": "释放技能时（冷却 5 秒）",
+        "judge_names": ["自身周围 200 范围内的友军"],
+        "result_names": ["目标获得短时小幅双防提升", "目标获得固定小型护盾"]
+      }
+    ]
+  },
+  {
+    "case_id": 20,
+    "name": "山神裁槌",
+    "desc": "只有非凡力量才能驾驭的石质巨槌，落地时如小型山崩般摧毁大片区域，却因过度沉重而需要漫长时间重新举起。",
+    "item_type": "锤",
+    "keywords": ["极致破坏", "广域波及", "极致冲击", "出手缓慢"],
+    "elements": ["土"],
+    "tier": 12,
+    "action_name": "周身横扫后向四周发射",
+    "missile_names": ["爆炸岩弹"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 10 秒）",
+        "judge_names": ["事件：锤类伤害", "目标周围 400 范围内的敌军", "目标：不是 Boss"],
+        "result_names": ["将目标沿远离自身的方向长距离击退", "对目标施加标准失衡", "在自身播放固定地震爆发 Cue"]
+      }
+    ]
+  },
+  {
+    "case_id": 21,
+    "name": "谷仓链枷",
+    "desc": "由农具改造成的木柄链枷，铁头摆动轨迹宽阔，能绕过简单格挡，但控制困难且伤害有限。",
+    "item_type": "链锤",
+    "keywords": ["范围延伸", "打击无力"],
+    "elements": ["金属"],
+    "tier": 1,
+    "action_name": "绕身旋转攻击一周",
+    "missile_names": [],
+    "combat_rules": [
+      {
+        "behavior_name": "装备变更时（无冷却）",
+        "judge_names": ["装备变化事件：当前武器是链锤"],
+        "result_names": ["自身获得常驻小幅攻击速度提升"]
+      }
+    ]
+  },
+  {
+    "case_id": 22,
+    "name": "缚霜链锤",
+    "desc": "锁链上凝着不会融化的冰晶，旋转时散播寒雾，锤头命中后可让冰链缠住目标双腿，限制其移动。",
+    "item_type": "链锤",
+    "keywords": ["冰冻触发", "步履维艰", "范围延伸"],
+    "elements": ["冰", "金属"],
+    "tier": 7,
+    "action_name": "周身横扫后向四周发射",
+    "missile_names": ["直线冰晶"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 1.5 秒）",
+        "judge_names": ["事件：冰元素伤害", "事件：66% 概率"],
+        "result_names": ["对目标施加标准冰冻累积", "对目标施加标准沉重"]
+      },
+      {
+        "behavior_name": "命中时（冷却 4 秒）",
+        "judge_names": ["目标：拥有标准冰冻累积 Buff", "目标：不是 Boss", "事件：25% 概率"],
+        "result_names": ["对目标施加标准冰冻"]
+      }
+    ]
+  },
+  {
+    "case_id": 23,
+    "name": "熔狱流星",
+    "desc": "炽热球锤拖着熔岩般的锁链高速旋转，撞击会溅出火花并留下灼热地带，对聚集的敌人尤其危险。",
+    "item_type": "链锤",
+    "keywords": ["迅捷如风", "灼烧触发", "灼烧持久", "广域波及"],
+    "elements": ["火"],
+    "tier": 10,
+    "action_name": "横扫并追加一枚投射物",
+    "missile_names": ["灼烧陨石"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 0.5 秒）",
+        "judge_names": ["事件：火元素伤害"],
+        "result_names": ["对目标施加标准灼烧", "在目标播放固定火焰命中 Cue"]
+      },
+      {
+        "behavior_name": "命中时（冷却 5 秒）",
+        "judge_names": ["目标：拥有标准灼烧 Buff", "目标周围 200 范围内的敌军", "事件：33% 概率"],
+        "result_names": ["把目标脚下格切换为固定火焰地皮"]
+      }
+    ]
+  },
+  {
+    "case_id": 24,
+    "name": "摆渡人魂链",
+    "desc": "苍白链锤会勾住游离灵魂，击倒敌人后有机会唤出短暂服从的幽影，由幽影袭扰附近目标并保护持有者。",
+    "item_type": "链锤",
+    "keywords": ["坚实防御"],
+    "elements": ["暗影"],
+    "tier": 11,
+    "action_name": "绕身旋转攻击一周",
+    "missile_names": [],
+    "combat_rules": [
+      {
+        "behavior_name": "击杀目标时（冷却 10 秒）",
+        "judge_names": ["目标周围 200 范围内的敌军", "事件：50% 概率"],
+        "result_names": ["对目标施加标准失明", "自身获得固定中型护盾", "自身获得短时小幅总减伤"]
+      }
+    ]
+  },
+  {
+    "case_id": 25,
+    "name": "逆潮锚链",
+    "desc": "以小型船锚作为锤头的粗重链兵，命中后可将敌人猛然拉近，钉入地面时也能让持有者抵抗强风与击退。",
+    "item_type": "链锤",
+    "keywords": ["出手缓慢", "稳如泰山"],
+    "elements": ["水", "金属", "土"],
+    "tier": 5,
+    "action_name": "绕身旋转攻击一周",
+    "missile_names": [],
+    "combat_rules": [
+      {
+        "behavior_name": "装备变更时（无冷却）",
+        "judge_names": ["装备变化事件：当前武器是链锤"],
+        "result_names": ["自身获得常驻小幅总减伤"]
+      },
+      {
+        "behavior_name": "受到强制位移时（冷却 1 秒）",
+        "judge_names": [],
+        "result_names": ["自身获得固定小型护盾", "自身获得短时小幅总减伤"]
+      }
+    ]
+  },
+  {
+    "case_id": 26,
+    "name": "边军短枪",
+    "desc": "没有神秘力量的白蜡杆短枪，兼具快速直刺与保持距离的能力，适合应对骑兽和狭窄通道中的敌人。",
+    "item_type": "矛",
+    "keywords": ["攻击轻快", "近战延伸"],
+    "elements": ["金属"],
+    "tier": 2,
+    "action_name": "向前刺击一次",
+    "missile_names": [],
+    "combat_rules": [
+      {
+        "behavior_name": "装备变更时（无冷却）",
+        "judge_names": ["装备变化事件：当前武器是枪矛"],
+        "result_names": ["自身获得常驻小幅攻击速度提升"]
+      },
+      {
+        "behavior_name": "命中时（冷却 3 秒）",
+        "judge_names": ["事件：枪矛类伤害", "事件：25% 概率"],
+        "result_names": ["对目标施加标准失衡"]
+      }
+    ]
+  },
+  {
+    "case_id": 27,
+    "name": "逐电长矛",
+    "desc": "矛尖会追随雷光校正方向，突刺命中后在目标身上留下电荷，再次接近时会迸发麻痹性的闪电。",
+    "item_type": "矛",
+    "keywords": ["极致精准", "麻痹触发"],
+    "elements": ["雷"],
+    "tier": 7,
+    "action_name": "刺击后追加一枚投射物",
+    "missile_names": ["追踪电弧"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 1.5 秒）",
+        "judge_names": ["事件：雷元素伤害", "事件：75% 概率"],
+        "result_names": ["对目标施加标准失衡", "在目标播放固定雷电命中 Cue"]
+      },
+      {
+        "behavior_name": "命中时（冷却 4 秒）",
+        "judge_names": ["目标：拥有标准失衡 Buff"],
+        "result_names": ["自身获得短时小幅暴击率提升"]
+      }
+    ]
+  },
+  {
+    "case_id": 28,
+    "name": "芦潮三叉枪",
+    "desc": "水蓝三叉枪能牵引水流，横扫时制造将敌人推开的浪潮，插入地面后则涌出清泉，为附近同伴缓解灼伤与疲惫。",
+    "item_type": "矛",
+    "keywords": ["击退增幅", "伤口愈合", "能量充足"],
+    "elements": ["水"],
+    "tier": 6,
+    "action_name": "横扫并追加一枚投射物",
+    "missile_names": ["推进水瀑"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 1 秒）",
+        "judge_names": ["事件：水元素伤害", "目标：与自身敌对"],
+        "result_names": ["对目标施加标准打湿", "将目标沿远离自身的方向短距离击退"]
+      },
+      {
+        "behavior_name": "释放技能时（冷却 5 秒）",
+        "judge_names": ["自身周围 200 范围内的友军"],
+        "result_names": ["目标恢复固定小型生命"]
+      }
+    ]
+  },
+  {
+    "case_id": 29,
+    "name": "荆棘巡猎矛",
+    "desc": "活木矛刺中地面会迅速生出带刺藤蔓，束缚越过它们的敌人；刺中野兽时还会召来林鸟持续标记其行踪。",
+    "item_type": "矛",
+    "keywords": ["鹰眼之魂", "步履维艰"],
+    "elements": ["植物"],
+    "tier": 6,
+    "action_name": "沿前方三个固定位置依次生成投射物",
+    "missile_names": ["定点藤蔓爆发", "定点藤蔓爆发", "定点藤蔓爆发"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 3 秒）",
+        "judge_names": ["事件：植物元素伤害", "目标：与自身敌对"],
+        "result_names": ["对目标施加标准缠绕", "把目标脚下格切换为固定植物地皮"]
+      }
+    ]
+  },
+  {
+    "case_id": 30,
+    "name": "破界龙枪",
+    "desc": "修长枪身积蓄着惊人的贯穿力量，持有者可随突刺跨越一段距离并穿过成列敌人，但冲锋结束后难以及时转向。",
+    "item_type": "矛",
+    "keywords": ["极致锋利", "健步如飞", "长兵优势", "反应迟钝"],
+    "elements": ["风", "金属"],
+    "tier": 10,
+    "action_name": "长距离前进后刺击",
+    "missile_names": [],
+    "combat_rules": [
+      {
+        "behavior_name": "主动位移时（冷却 5 秒）",
+        "judge_names": [],
+        "result_names": ["自身获得短时中幅移动速度提升", "自身获得一次性下次命中强化"]
+      },
+      {
+        "behavior_name": "命中时（冷却 3 秒）",
+        "judge_names": ["事件：枪矛类伤害", "目标周围 200 范围内的敌军"],
+        "result_names": ["对目标施加标准破甲", "对目标施加标准流血"]
+      }
+    ]
+  },
+  {
+    "case_id": 31,
+    "name": "猎户榆木弓",
+    "desc": "以老榆木制成的普通猎弓，射击稳定、维护简单，适合持续远程压制，却缺少对厚重护甲的有效手段。",
+    "item_type": "弓",
+    "keywords": ["远程校准", "打击无力"],
+    "elements": ["植物"],
+    "tier": 2,
+    "action_name": "射箭并发射一枚投射物",
+    "missile_names": ["直线箭矢"],
+    "combat_rules": [
+      {
+        "behavior_name": "装备变更时（无冷却）",
+        "judge_names": ["装备变化事件：当前武器是弓"],
+        "result_names": ["自身获得常驻小幅物理伤害提升"]
+      }
+    ]
+  },
+  {
+    "case_id": 32,
+    "name": "余烬角弓",
+    "desc": "弓弦拉满时凝聚燃烧箭矢，箭落之处会散开余火，既能点燃单个目标，也能封锁狭小区域。",
+    "item_type": "弓",
+    "keywords": ["灼烧触发", "灼烧持久", "广域波及"],
+    "elements": ["火"],
+    "tier": 5,
+    "action_name": "射箭并发射一枚投射物",
+    "missile_names": ["爆炸火焰箭"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 1.5 秒）",
+        "judge_names": ["事件：火元素伤害", "事件：75% 概率"],
+        "result_names": ["对目标施加标准灼烧", "把目标脚下格切换为固定火焰地皮", "在目标播放固定火焰命中 Cue"]
+      }
+    ]
+  },
+  {
+    "case_id": 33,
+    "name": "冬眠者之弓",
+    "desc": "苍白弓臂散发安静寒意，箭矢逐渐削弱目标的动作，反复命中可使其陷入短暂沉睡，受到重击后才会惊醒。",
+    "item_type": "弓",
+    "keywords": ["反应迟钝"],
+    "elements": ["冰", "暗影"],
+    "tier": 7,
+    "action_name": "射箭并连续发射两枚投射物",
+    "missile_names": ["追踪寒冰箭"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 1.5 秒）",
+        "judge_names": ["事件：冰元素伤害"],
+        "result_names": ["对目标施加标准冰冻累积", "对目标施加标准沉重"]
+      },
+      {
+        "behavior_name": "命中时（冷却 4 秒）",
+        "judge_names": ["目标：拥有标准冰冻累积 Buff", "目标：不是 Boss", "事件：25% 概率"],
+        "result_names": ["对目标施加标准冰冻"]
+      }
+    ]
+  },
+  {
+    "case_id": 34,
+    "name": "风桥长弓",
+    "desc": "箭矢飞行时会留下短暂凝实的气流轨迹，盟友踏上后可加速越过沟壑；射中敌人则会用上升气流将其托离地面。",
+    "item_type": "弓",
+    "keywords": ["健步如飞", "击退增幅"],
+    "elements": ["风"],
+    "tier": 8,
+    "action_name": "射箭并发射一枚投射物",
+    "missile_names": ["留痕风刃"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 4 秒）",
+        "judge_names": ["事件：风元素伤害", "目标：不是 Boss"],
+        "result_names": ["将目标沿远离自身的方向中距离击退", "自身获得短时小幅移动速度提升", "在自身播放固定风压爆发 Cue"]
+      },
+      {
+        "behavior_name": "释放技能时（冷却 5 秒）",
+        "judge_names": ["自身周围 200 范围内的友军"],
+        "result_names": ["目标获得短时小幅移动速度提升"]
+      }
+    ]
+  },
+  {
+    "case_id": 35,
+    "name": "群星猎场",
+    "desc": "银黑长弓能在高处召来密集星矢覆盖广阔地带，具有改变战局的威力，但需要持有者长时间专注瞄准并保持不动。",
+    "item_type": "弓",
+    "keywords": ["极致破坏", "全域打击", "出手缓慢", "步履维艰"],
+    "elements": ["光"],
+    "tier": 12,
+    "action_name": "射箭并连续四轮扇形发射五枚投射物",
+    "missile_names": ["贯穿光弹"],
+    "combat_rules": [
+      {
+        "behavior_name": "释放技能时（冷却 10 秒）",
+        "judge_names": ["事件：攻击技能", "事件：远程技能"],
+        "result_names": ["自身获得短时中幅物理伤害提升", "自身获得短时小幅暴击率提升"]
+      },
+      {
+        "behavior_name": "命中时（冷却 5 秒）",
+        "judge_names": ["事件：光元素伤害", "目标周围 600 范围内的敌军"],
+        "result_names": ["对目标施加标准失明"]
+      }
+    ]
+  },
+  {
+    "case_id": 36,
+    "name": "铜叶回旋刃",
+    "desc": "形似宽大铜叶的回旋武器，掷出后沿弧线飞回，锋利度不高，却能可靠地骚扰远处敌人并割断细绳。",
+    "item_type": "回旋镖",
+    "keywords": ["钝化迹象", "远程校准"],
+    "elements": ["金属"],
+    "tier": 1,
+    "action_name": "投出一枚实体",
+    "missile_names": ["回旋旋转飞刃"],
+    "combat_rules": [
+      {
+        "behavior_name": "装备变更时（无冷却）",
+        "judge_names": ["装备变化事件：当前武器是回旋刃"],
+        "result_names": ["自身获得常驻小幅攻击速度提升"]
+      }
+    ]
+  },
+  {
+    "case_id": 37,
+    "name": "焰环飞刃",
+    "desc": "高速旋转时燃起橙红火焰的环刃，飞行路径会留下短暂火带，返回途中还能再次灼伤先前掠过的目标。",
+    "item_type": "回旋镖",
+    "keywords": ["迅捷如风", "灼烧触发", "灼烧持久"],
+    "elements": ["火"],
+    "tier": 5,
+    "action_name": "投出一枚实体",
+    "missile_names": ["回旋火焰弹"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 0.5 秒）",
+        "judge_names": ["事件：火元素伤害"],
+        "result_names": ["对目标施加标准灼烧", "在目标播放固定火焰命中 Cue"]
+      },
+      {
+        "behavior_name": "命中时（冷却 5 秒）",
+        "judge_names": ["目标：拥有标准灼烧 Buff", "事件：33% 概率"],
+        "result_names": ["把目标脚下格切换为固定火焰地皮"]
+      }
+    ]
+  },
+  {
+    "case_id": 38,
+    "name": "霜月双翼",
+    "desc": "两片新月形冰刃会从不同方向夹击指定区域，擦过敌人便附着寒霜，相互交汇时爆发冻结性的冰雾。",
+    "item_type": "回旋镖",
+    "keywords": ["冰冻触发", "范围延伸"],
+    "elements": ["冰"],
+    "tier": 6,
+    "action_name": "从两个固定发射点平行投出两枚实体",
+    "missile_names": ["曲线冰晶"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 1.5 秒）",
+        "judge_names": ["事件：冰元素伤害", "目标周围 200 范围内的敌军"],
+        "result_names": ["对目标施加标准冰冻累积", "在目标播放固定寒冰命中 Cue"]
+      },
+      {
+        "behavior_name": "命中时（冷却 4 秒）",
+        "judge_names": ["目标：拥有标准冰冻累积 Buff", "目标：不是 Boss", "事件：25% 概率"],
+        "result_names": ["对目标施加标准冰冻"]
+      }
+    ]
+  },
+  {
+    "case_id": 39,
+    "name": "牵风轮",
+    "desc": "刻满风纹的回旋刃会拖拽沿途的轻小物体和敌人，持有者还可在它返航时借助牵引迅速滑向其当前位置。",
+    "item_type": "回旋镖",
+    "keywords": ["健步如飞"],
+    "elements": ["风"],
+    "tier": 6,
+    "action_name": "投出一枚实体",
+    "missile_names": ["回旋龙卷风"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 3 秒）",
+        "judge_names": ["事件：风元素伤害", "目标：不是 Boss"],
+        "result_names": ["将目标沿远离自身的方向短距离击退", "对目标施加标准失衡"]
+      },
+      {
+        "behavior_name": "主动位移时（冷却 1 秒）",
+        "judge_names": [],
+        "result_names": ["自身获得短时中幅移动速度提升"]
+      }
+    ]
+  },
+  {
+    "case_id": 40,
+    "name": "蜂后金轮",
+    "desc": "中空金轮飞出后会释放一群灵能蜂影，它们追逐被刃口割伤的敌人，也会围绕受威胁的盟友形成扰乱视线的屏障。",
+    "item_type": "回旋镖",
+    "keywords": ["坚实防御", "致盲触发"],
+    "elements": ["金属", "暗影"],
+    "tier": 7,
+    "action_name": "投出一枚实体",
+    "missile_names": ["弹射返航旋转飞刃"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 1.5 秒）",
+        "judge_names": ["事件：暗影元素伤害", "事件：66% 概率"],
+        "result_names": ["对目标施加标准失明", "在目标播放固定暗影命中 Cue"]
+      },
+      {
+        "behavior_name": "受击时（冷却 5 秒）",
+        "judge_names": [],
+        "result_names": ["自身获得短时小幅闪避提升", "自身获得固定小型护盾"]
+      }
+    ]
+  },
+  {
+    "case_id": 41,
+    "name": "学徒橡木杖",
+    "desc": "顶端嵌着微光石的基础法杖，只能发出温和的奥术冲击与照明光芒，力量微弱但消耗很低。",
+    "item_type": "法杖",
+    "keywords": ["打击无力", "微光照明"],
+    "elements": ["光"],
+    "tier": 4,
+    "action_name": "使用道具并发射一枚投射物",
+    "missile_names": ["直线魔力弹"],
+    "combat_rules": [
+      {
+        "behavior_name": "装备变更时（无冷却）",
+        "judge_names": ["装备变化事件：当前武器是法杖"],
+        "result_names": ["自身获得常驻小幅魔法伤害提升"]
+      },
+      {
+        "behavior_name": "释放技能时（冷却 3 秒）",
+        "judge_names": ["事件：远程技能"],
+        "result_names": ["自身恢复固定小型法力"]
+      }
+    ]
+  },
+  {
+    "case_id": 42,
+    "name": "四季枝杖",
+    "desc": "杖身会随意念开花、结霜、生叶或枯黄，可释放火热花粉、冰冷露珠、缠绕根须与削弱生机的秋风。",
+    "item_type": "法杖",
+    "keywords": ["灼烧触发", "冰冻触发", "步履维艰", "生命微损"],
+    "elements": ["火", "冰", "植物"],
+    "tier": 6,
+    "action_name": "使用道具并在目标区域随机生成三枚投射物",
+    "missile_names": ["定点冰刺"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 1.5 秒）",
+        "judge_names": ["事件：火元素伤害", "事件：50% 概率"],
+        "result_names": ["对目标施加标准灼烧"]
+      },
+      {
+        "behavior_name": "命中时（冷却 4 秒）",
+        "judge_names": ["事件：植物元素伤害", "目标：不是 Boss"],
+        "result_names": ["对目标施加标准缠绕", "把目标脚下格切换为固定植物地皮"]
+      }
+    ]
+  },
+  {
+    "case_id": 43,
+    "name": "牧云法杖",
+    "desc": "杖首漂浮着一团柔软白云，能够召来小型云灵降雨疗愈同伴、浇灭火焰，也能化为雷云追击敌人。",
+    "item_type": "法杖",
+    "keywords": ["伤口愈合", "麻痹触发"],
+    "elements": ["水", "雷"],
+    "tier": 6,
+    "action_name": "使用道具并在目标位置生成一枚定点投射物",
+    "missile_names": ["链式雷击"],
+    "combat_rules": [
+      {
+        "behavior_name": "释放技能时（冷却 5 秒）",
+        "judge_names": ["自身周围 200 范围内的友军"],
+        "result_names": ["目标恢复固定小型生命"]
+      },
+      {
+        "behavior_name": "命中时（冷却 1.5 秒）",
+        "judge_names": ["事件：雷元素伤害", "事件：66% 概率"],
+        "result_names": ["对目标施加标准失衡", "在目标播放固定雷电命中 Cue"]
+      }
+    ]
+  },
+  {
+    "case_id": 44,
+    "name": "门扉行者",
+    "desc": "杖尖敲击不同位置会留下彼此呼应的光门，持有者与盟友可在光门之间迅速转移，敌人穿过时则会迷失方向。",
+    "item_type": "法杖",
+    "keywords": ["极致移速", "心神不宁"],
+    "elements": ["光", "风"],
+    "tier": 9,
+    "action_name": "使用道具并向固定方向生成一道光束",
+    "missile_names": ["贯穿光刃"],
+    "combat_rules": [
+      {
+        "behavior_name": "主动位移时（冷却 5 秒）",
+        "judge_names": [],
+        "result_names": ["自身获得短时中幅移动速度提升", "自身获得短时小幅闪避提升"]
+      },
+      {
+        "behavior_name": "命中时（冷却 4 秒）",
+        "judge_names": ["事件：光元素伤害", "目标：不是 Boss"],
+        "result_names": ["对目标施加标准失明"]
+      }
+    ]
+  },
+  {
+    "case_id": 45,
+    "name": "虚空合唱杖",
+    "desc": "黑曜石法杖能召集遥远星空中的低语，持续引导后降下吞噬性的虚空风暴，威力惊人，却会让施法者暂时变得脆弱。",
+    "item_type": "法杖",
+    "keywords": ["极致破坏", "广域波及", "出手缓慢", "防御松动"],
+    "elements": ["暗影"],
+    "tier": 17,
+    "action_name": "使用道具并在目标区域随机生成三枚投射物",
+    "missile_names": ["暗影球领域"],
+    "combat_rules": [
+      {
+        "behavior_name": "释放技能时（冷却 10 秒）",
+        "judge_names": ["事件：攻击技能"],
+        "result_names": ["自身获得短时中幅魔法伤害提升"]
+      },
+      {
+        "behavior_name": "命中时（冷却 5 秒）",
+        "judge_names": ["事件：暗影元素伤害", "目标周围 400 范围内的敌军"],
+        "result_names": ["对目标施加标准虚弱", "对目标施加标准蚀法", "在目标播放固定暗影命中 Cue"]
+      }
+    ]
+  },
+  {
+    "case_id": 46,
+    "name": "守夜人的砖",
+    "desc": "一块用布带缠好的沉重旧砖，可以直接掷向敌人造成钝击并令其踉跄，捡回后还能继续使用，简单得近乎可笑。",
+    "item_type": "投射物",
+    "keywords": ["重击震荡", "身形晃动"],
+    "elements": ["土"],
+    "tier": 1,
+    "action_name": "投出一枚实体",
+    "missile_names": ["直线岩弹"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 1.5 秒）",
+        "judge_names": ["事件：土元素伤害", "事件：50% 概率"],
+        "result_names": ["对目标施加标准失衡", "在自身播放固定地震爆发 Cue"]
+      }
+    ]
+  },
+  {
+    "case_id": 47,
+    "name": "雷鸣磁石",
+    "desc": "带有蓝色矿纹的投掷石，落地后释放电击并吸引附近金属物品，使持有金属武器或穿着重甲的敌人难以脱身。",
+    "item_type": "投射物",
+    "keywords": ["麻痹触发", "步履维艰"],
+    "elements": ["雷", "土"],
+    "tier": 7,
+    "action_name": "投出一枚实体",
+    "missile_names": ["爆炸雷球"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 4 秒）",
+        "judge_names": ["事件：雷元素伤害", "目标周围 200 范围内的敌军", "目标：不是 Boss"],
+        "result_names": ["对目标施加标准沉重", "对目标施加标准失衡", "在目标播放固定雷电命中 Cue"]
+      }
+    ]
+  },
+  {
+    "case_id": 48,
+    "name": "冻土捕兽球",
+    "desc": "外壳布满折叠铁齿的寒冷圆球，投出后会弹开并咬住最近目标，随后扩散坚冰把猎物固定在原地。",
+    "item_type": "投射物",
+    "keywords": ["冰冻触发", "步履维艰"],
+    "elements": ["冰", "金属"],
+    "tier": 7,
+    "action_name": "投出一枚实体",
+    "missile_names": ["追踪冰晶"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 4 秒）",
+        "judge_names": ["事件：冰元素伤害", "目标：不是 Boss", "事件：50% 概率"],
+        "result_names": ["对目标施加标准冰冻", "对目标施加标准沉重", "在目标播放固定寒冰命中 Cue"]
+      }
+    ]
+  },
+  {
+    "case_id": 49,
+    "name": "芽生陶偶",
+    "desc": "装有泥土与种子的可投掷陶偶，碎裂后长出会行走的藤蔓小卫士，它们优先保护受伤同伴并用根须绊住追兵。",
+    "item_type": "投射物",
+    "keywords": ["坚实防御", "步履维艰", "身形晃动"],
+    "elements": ["土", "植物"],
+    "tier": 6,
+    "action_name": "使用道具并在目标周围召唤固定怪物",
+    "missile_names": [],
+    "combat_rules": [
+      {
+        "behavior_name": "释放技能时（冷却 10 秒）",
+        "judge_names": ["自身周围 200 范围内的友军"],
+        "result_names": ["目标获得固定小型护盾", "目标获得短时小幅双防提升"]
+      }
+    ]
+  },
+  {
+    "case_id": 50,
+    "name": "坠日金核",
+    "desc": "仿佛握住一颗微缩太阳的金属球，掷出后释放毁灭性的光热冲击并震飞周围一切，但其灼热力量需要很久才能再次凝聚。",
+    "item_type": "投射物",
+    "keywords": ["极致破坏", "极致光明", "灼烧触发", "全域打击", "极致冲击", "出手缓慢"],
+    "elements": ["火", "光", "金属"],
+    "tier": 14,
+    "action_name": "投出一枚实体",
+    "missile_names": ["爆裂陨石"],
+    "combat_rules": [
+      {
+        "behavior_name": "命中时（冷却 10 秒）",
+        "judge_names": ["事件：火元素伤害", "目标周围 600 范围内的敌军", "目标：不是 Boss"],
+        "result_names": ["对目标施加标准灼烧", "将目标沿远离自身的方向长距离击退", "在目标播放固定火焰命中 Cue"]
+      }
+    ]
+  }
+]
