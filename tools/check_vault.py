@@ -15,6 +15,10 @@ REFERENCE_DIRS = {
     "80-配置与目录",
     "80-配置明细",
     "80-完整方案",
+    "20-目录",
+    "20-配置与明细",
+    "30-本地化",
+    "40-测试记录",
     "90-证据与审计",
     "90-审计与对照",
     "90-测试记录",
@@ -35,10 +39,7 @@ def is_reference(relative: Path) -> bool:
     return (
         any(part in REFERENCE_DIRS for part in relative.parts)
         or relative.name.endswith("-完整方案.md")
-        or (
-            relative.parent.name == "10-策划案与目录"
-            and relative.name.endswith("目录.md")
-        )
+        or relative.parent.name == "20-目录"
     )
 
 
