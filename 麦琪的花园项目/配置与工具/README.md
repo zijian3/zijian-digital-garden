@@ -10,5 +10,5 @@
 
 ## 配置快照
 
-- [[20-配置快照/Langfuse提示词（中文）/README|Langfuse 提示词（中文）]]：2026-11-11 从 `Magis_garden_dev` 归档的 42 条中文主提示词。
+- [[麦琪的花园项目/配置与工具/20-配置快照/提示词/README|Langfuse 提示词（中文）]]：2026-11-11 从 `Magis_garden_dev` 归档的 42 条中文主提示词。
 
