@@ -41,7 +41,7 @@
 | [[角色-立绘标注与身份推断]] | `IMAGE_UNDERSTANDING` | v33 | chat | 2026/10/15 18:56:58 |
 | [[角色对话-伙伴剧情台词重写]] | `NPC_DIALOGUE_REWRITE_PROMPT` | v18 | chat | 2026/10/13 11:18:27 |
 | [[任务-大纲戏剧冲突评分]] | `QUEST_OUTLINE_QUALITY_SCORE_PROMPT` | v8 | chat | 2026/9/17 16:57:54 |
-| [[角色-立绘生成提示词生成]] | `CHARACTER_IMAGERY_GENERATION` | v8 | chat | 2026/9/17 16:57:54 |
+| [[角色-立绘英文提示词生成]] | `CHARACTER_IMAGERY_GENERATION` | v8 | chat | 2026/9/17 16:57:54 |
 | [[工具-输出语言校验]] | `TOOL_VALIDATE_OUTPUT_LANGUAGE` | v6 | chat | 2026/9/11 13:18:50 |
 | [[工具-文本翻译]] | `TOOL_TRANSLATION` | v6 | chat | 2026/9/11 13:18:50 |
 | [[角色记忆-短期对话记忆总结]] | `NPC_SUMMARY_SHORT_MEMORY_PROMPT` | v9 | chat | 2026/9/11 13:18:50 |
