@@ -16,4 +16,5 @@ Thumbs.db
 .lark-sync.log*
 __pycache__/
 *.pyc
+.pytest_cache/
 tmp/

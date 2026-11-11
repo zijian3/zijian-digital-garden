@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 IGNORED_PARTS = {".git", ".obsidian", ".lark-sync-tmp-assets", "tmp"}
 REFERENCE_DIRS = {
     "80-参考目录",
+    "80-完整表格",
     "80-配置与目录",
     "80-配置明细",
     "80-完整方案",
@@ -28,6 +29,10 @@ MARKDOWN_LINK = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
 
 def is_ignored(path: Path) -> bool:
     return any(part in IGNORED_PARTS for part in path.relative_to(ROOT).parts)
+
+
+def is_reference(relative: Path) -> bool:
+    return any(part in REFERENCE_DIRS for part in relative.parts)
 
 
 def markdown_files() -> list[Path]:
@@ -84,10 +89,31 @@ def main() -> int:
         if "模板" not in relative.parts and first_content and not first_content.startswith(("# ", "---")):
             warnings.append(f"NO_H1 {relative}")
 
+        if not is_reference(relative) and path.name not in RAW_NOTE_NAMES:
+            blank_run = 0
+            for line_number, line in enumerate(text.splitlines(), start=1):
+                if not line.strip():
+                    blank_run += 1
+                    if blank_run == 3:
+                        warnings.append(f"EXCESSIVE_BLANKS {relative}:{line_number - 2}")
+                    continue
+
+                blank_run = 0
+                if not line.lstrip().startswith("|") and len(line) > 500:
+                    warnings.append(
+                        f"LONG_PARAGRAPH {relative}:{line_number} ({len(line)} chars)"
+                    )
+                if not line.lstrip().startswith("|") and line.count("<br>") >= 3:
+                    warnings.append(
+                        f"HTML_BREAK_CHAIN {relative}:{line_number} ({line.count('<br>')} breaks)"
+                    )
+                if re.match(r"^## Sheet\d*\s*$", line):
+                    warnings.append(f"SHEET_EXPORT_IN_BODY {relative}:{line_number}")
+
         if (
             path.stat().st_size > 50 * 1024
-            and not any(part in REFERENCE_DIRS for part in relative.parts)
-            and "04-原始记录" not in relative.parts
+            and not is_reference(relative)
+            and "90-个人记录" not in relative.parts
             and path.name not in RAW_NOTE_NAMES
         ):
             warnings.append(f"LARGE_HUMAN_NOTE {relative} ({path.stat().st_size // 1024} KB)")
