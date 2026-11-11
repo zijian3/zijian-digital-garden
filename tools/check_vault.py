@@ -32,7 +32,14 @@ def is_ignored(path: Path) -> bool:
 
 
 def is_reference(relative: Path) -> bool:
-    return any(part in REFERENCE_DIRS for part in relative.parts)
+    return (
+        any(part in REFERENCE_DIRS for part in relative.parts)
+        or relative.name.endswith("-完整方案.md")
+        or (
+            relative.parent.name == "10-策划案与目录"
+            and relative.name.endswith("目录.md")
+        )
+    )
 
 
 def markdown_files() -> list[Path]:
@@ -113,7 +120,6 @@ def main() -> int:
         if (
             path.stat().st_size > 50 * 1024
             and not is_reference(relative)
-            and "90-个人记录" not in relative.parts
             and path.name not in RAW_NOTE_NAMES
         ):
             warnings.append(f"LARGE_HUMAN_NOTE {relative} ({path.stat().st_size // 1024} KB)")
