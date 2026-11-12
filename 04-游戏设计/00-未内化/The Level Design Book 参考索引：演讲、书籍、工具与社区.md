@@ -83,7 +83,7 @@
 
 ## 工具：按练习问题选择
 
-- **现有 Unreal 项目**：继续使用 Unreal 的 Modeling Mode、CubeGrid、Blueprint 和项目内真实资产，适合迁移到《麦琪的花园》。
+- **独立 Unreal 沙盒**：使用 Modeling Mode、CubeGrid、Blueprint 和占位资产建立与现有项目隔离的小练习，避免项目既有内容替练习预先作答。
 - **隔离关卡基础练习**：书推荐 Doom 或 Quake，因为现成的移动、武器、怪物和社区让练习集中在空间与遭遇；Quake 可使用 TrenchBroom。
 - **2D 关卡**：书推荐 Tiled，也列出 LDtk。
 - **3D 美术**：书推荐 Blender；但制作关卡时仍需评估在 DCC 中搭完整关卡是否损害快速实玩迭代。
