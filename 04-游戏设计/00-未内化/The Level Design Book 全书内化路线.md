@@ -1,0 +1,193 @@
+# The Level Design Book 全书内化路线
+
+> 状态：长期学习主线。来源：[The Level Design Book](https://book.leveldesignbook.com/)。
+
+## 目标与边界
+
+目标不是把全书翻译或压缩成摘要，而是逐步把其中值得保留的知识转化为子健能够复述、辨析、用于分析游戏并投入设计实践的能力。
+
+根据 2026-11-12 的官方 `llms.txt` 索引，网站共有 94 个入口，其中 21 个入口明确位于 `stub` 或 `unfinished` 路径。网站仍在持续更新，因此这里记录的是当前快照，不假装存在一个永远不变的“读完版本”。
+
+不同内容采用不同完成标准：
+
+- **核心方法**：理解来源主张，能用自己的话复述，能分析一个反例，并完成至少一次案例或设计练习。
+- **案例研究**：能说明案例解决了什么设计问题、用了什么方法、受什么项目条件限制，以及能否迁移。
+- **文化与历史**：能把概念放回行业、技术和文化语境，不把历史形成的惯例当成自然定律。
+- **项目练习**：实际完成产物并复盘，而不是只阅读步骤。
+- **工具、资产和文件格式**：达到“知道它解决什么问题、需要时能准确找到”的参考级掌握，不要求背诵。
+- **未完成页面**：只记录现有增量和缺口，等待内容更新；不能被算作已经获得完整知识。
+
+## 怎样确认内化
+
+一个核心主题按以下顺序推进：
+
+```text
+助手核对原文并提炼 -> 子健阅读和追问 -> 子健用自己的话复述
+-> 对照游戏案例 -> 完成小型分析或设计练习 -> 复盘结果
+-> 把形成的个人判断迁移到方法、拆解或项目
+```
+
+下面的复选框只有在子健完成至少“复述 + 案例或练习”后才勾选。“已有提炼”只表示助手已经建立未内化笔记，不等于子健已经掌握。
+
+## 当前产物
+
+- [[从体验目标到可玩空间：关卡设计的工作对象|从体验目标到可玩空间：关卡设计的工作对象]]：导论、总流程、前期制作、范围与研究。
+- [[战斗空间是关系设计：敌人、遭遇、掩体与公平性|战斗空间是关系设计：敌人、遭遇、掩体与公平性]]：战斗系统、敌人角色与技能、遭遇顺序、掩体和公平性。
+- [[布局不是平面图：流动、循环与空间结构|布局不是平面图：流动、循环与空间结构]]：布局、移动体验、空间连接、垂直关系、关键路径、空间类型与门。
+- [[空间在说话：遮挡、视角、可供性与问题顺序|空间在说话]]：Develop Digital 一线案例，补充信息暴露、可行动承诺、空间词汇与问题—解法顺序。
+- [[白盒不是灰色成品：尺度、体块、构图与空间验证|白盒不是灰色成品：尺度、体块、构图与空间验证]]：白盒、体块、景观、空间构图、尺度、模块化套件及 Doom / Quake 参数参考。
+- [[测试不是验收：观察证据与玩家画像|测试不是验收：观察证据与玩家画像]]：测试问题、参与者、观察、口述、遥测、证据链与玩家画像边界。
+- [[脚本把空间变成状态：目标、触发、门与AI导航|脚本把空间变成状态：目标、触发、门与 AI 导航]]：关卡脚本、目标、触发器、门槛、门状态机、导航表示、steering 与异常恢复。
+- [[关卡节奏不是强度曲线|关卡节奏不是强度曲线]]：节奏、节拍、信息、强度与恢复。
+- [[引导不是操控：寻路信息与玩家自主性|引导不是操控：寻路信息与玩家自主性]]：布局、垂直结构、心理地图与寻路信息。
+- [[灯光不是装饰：可见性、引导、空间塑形与情绪|灯光不是装饰]]：灯光的可见性、空间层级、玩法信息、情绪、四轮工作流和黑暗设计。
+- [[环境不是贴皮：世界构建、可读性、叙事与交付|环境不是贴皮]]：最小世界构建、环境可读性、材质、环境叙事、编舞、优化与交付证据。
+- [[关卡设计不是永恒规范：工具、分工与社区文化|关卡设计不是永恒规范]]：关卡设计的工具史、劳动分工、社区文化和职业边界。
+- [[案例不是答案：怎样研究关卡与迁移结论|案例不是答案]]：案例研究方法，以及 Undead Burg、Assassins、Chill Out 和 Disneyland 的迁移条件。
+- [[学习不是读完：练习、批评与作品证据|学习不是读完]]：四级内化标准、十二个训练单元、批评方法和 Classic Combat 完整闭环。
+- [[The Level Design Book 参考索引：演讲、书籍、工具与社区|参考索引]]：书中推荐的 GDC 演讲、书籍、工具、资产、社区和参考级格式入口。
+- [[The Level Design Book 学习记录/01-工作对象与范围：地下空祭殿|学习记录 01]]：当前正在等待子健复述、反例判断和第一次练习。
+- [[The Level Design Book 学习记录/02-关卡节奏：地下空祭殿|学习记录 02]]：已准备 Museum Flashback 外部案例与四分钟节拍假设，待单元 1 通过后解锁。
+
+截至 2026-11-12，官方索引中的完整页面已经有主题提炼去处，工具与格式页面达到参考级收录，未完成页面也保留了明确缺口。这叫“源资料覆盖完成”，不叫“子健已经内化”；下面的学习复选框仍保持未勾选。
+
+## 全书地图
+
+### 0. 入口与总流程
+
+- [ ] [The Level Design Book](https://book.leveldesignbook.com/)：全书入口与使用说明。（已建立路线，待按单元学习）
+- [ ] [What is level design](https://book.leveldesignbook.com/introduction)。（已有提炼，待学习）
+- [ ] [How to make a level](https://book.leveldesignbook.com/process/overview)。（已有提炼，待学习）
+
+### 1. 前期制作与体验目标
+
+- [ ] [Pre-production](https://book.leveldesignbook.com/process/preproduction)。（已有提炼，待学习）
+- [ ] [Pacing](https://book.leveldesignbook.com/process/preproduction/pacing)。（已有提炼，待学习）
+- [ ] [Research](https://book.leveldesignbook.com/process/preproduction/research)。（已有提炼，待学习）
+- [ ] [Worldbuilding](https://book.leveldesignbook.com/process/preproduction/worldbuilding)。（已有提炼，待学习）
+- [ ] [Scope](https://book.leveldesignbook.com/process/preproduction/scope)。（已有提炼，待学习）
+
+### 2. 战斗、敌人与遭遇
+
+- [ ] [Combat](https://book.leveldesignbook.com/process/combat)。（已有提炼，待学习）
+- [ ] [Enemy design](https://book.leveldesignbook.com/process/combat/enemy)。（已有提炼，待学习）
+- [ ] [Encounter](https://book.leveldesignbook.com/process/combat/encounter)。（已有提炼，待学习）
+- [ ] [Cover](https://book.leveldesignbook.com/process/combat/cover)。（已有提炼，待学习）
+- [ ] [Map balance](https://book.leveldesignbook.com/process/combat/balance)。（已有提炼，待学习）
+
+### 3. 布局与空间结构
+
+- [ ] [Layout](https://book.leveldesignbook.com/process/layout)。（已有提炼，待学习）
+- [ ] [Flow](https://book.leveldesignbook.com/process/layout/flow)。（已有提炼，待学习）
+- [ ] [Circulation](https://book.leveldesignbook.com/process/layout/flow/circulation)。（已有提炼，待学习）
+- [ ] [Verticality](https://book.leveldesignbook.com/process/layout/flow/verticality)。（已有提炼，待学习）
+- [ ] [Critical path](https://book.leveldesignbook.com/process/layout/criticalpath)。（已有提炼，待学习）
+- [ ] [Parti](https://book.leveldesignbook.com/process/layout/parti)。（已有提炼，待学习）
+- [ ] [Typology](https://book.leveldesignbook.com/process/layout/typology)。（已有提炼，待学习）
+- [ ] [Gates](https://book.leveldesignbook.com/process/layout/typology/gates)。（已有提炼，待学习）
+
+### 4. 白盒、尺度、引导与测试
+
+- [ ] [Blockout](https://book.leveldesignbook.com/process/blockout)。（已有提炼，待学习）
+- [ ] [Massing](https://book.leveldesignbook.com/process/blockout/massing)。（已有提炼，待学习；页面含 TODO）
+- [ ] [Landscape](https://book.leveldesignbook.com/process/blockout/massing/landscape)。（已有提炼，待学习；页面含 TODO）
+- [ ] [Composition](https://book.leveldesignbook.com/process/blockout/massing/composition)。（已有提炼，待学习；页面含 TODO）
+- [ ] [Prospect-refuge](https://book.leveldesignbook.com/process/blockout/massing/prospect-refuge)。（已有提炼，待学习；页面含 TODO）
+- [ ] [Metrics](https://book.leveldesignbook.com/process/blockout/metrics)。（已有提炼，待学习）
+- [ ] [Modular kit design](https://book.leveldesignbook.com/process/blockout/metrics/modular)。（已有提炼，待学习；页面含 TODO）
+- [ ] [Doom metrics](https://book.leveldesignbook.com/process/blockout/metrics/doom)。（已有提炼，参考级掌握）
+- [ ] [Quake metrics](https://book.leveldesignbook.com/process/blockout/metrics/quake)。（已有提炼，参考级掌握）
+- [ ] [Wayfinding](https://book.leveldesignbook.com/process/blockout/wayfinding)。（已有提炼，待学习）
+- [ ] [Playtesting](https://book.leveldesignbook.com/process/blockout/playtesting)。（已有提炼，待学习）
+- [ ] [Player persona](https://book.leveldesignbook.com/process/blockout/playtesting/persona)。（已有提炼，待学习；页面明确待扩写）
+
+### 5. 脚本与导航
+
+- [ ] [Scripting](https://book.leveldesignbook.com/process/scripting)。（已有提炼，待学习；页面含未完成段落）
+- [ ] [(stub) Navigation](https://book.leveldesignbook.com/process/scripting/nav)。（已有外部增量，待学习；原页仍为未完成页面）
+- [ ] [Doors](https://book.leveldesignbook.com/process/scripting/doors)。（已有提炼，待学习）
+
+### 6. 灯光
+
+- [ ] [Lighting](https://book.leveldesignbook.com/process/lighting)。（已有提炼，待学习）
+- [ ] [Three point lighting](https://book.leveldesignbook.com/process/lighting/three-point)。（已有提炼，待学习）
+- [ ] [D6 lighting](https://book.leveldesignbook.com/process/lighting/d6-lighting)。（已有提炼，待学习；原页不完整）
+- [ ] [Lighting for darkness](https://book.leveldesignbook.com/process/lighting/darkness)。（已有提炼，待学习）
+
+### 7. 环境美术、叙事与交付
+
+- [ ] [Environment Art](https://book.leveldesignbook.com/process/env-art)。（已有提炼，待学习）
+- [ ] [Shape and color psychology](https://book.leveldesignbook.com/process/env-art/psychology)。（已有提炼，待学习）
+- [ ] [Texturing](https://book.leveldesignbook.com/process/env-art/texturing)。（已有提炼，待学习；原页含未完成段落）
+- [ ] [Storytelling](https://book.leveldesignbook.com/process/env-art/storytelling)。（已有提炼，待学习；原页不完整）
+- [ ] [Optimization](https://book.leveldesignbook.com/process/env-art/optimization)。（已有提炼，待学习；具体预算需重新核对）
+- [ ] [Release](https://book.leveldesignbook.com/process/release)。（已有提炼，待学习；平台与招聘建议有时效性）
+
+### 8. 关卡设计的文化与历史
+
+- [ ] [Level design as culture](https://book.leveldesignbook.com/culture/overview)。（已有提炼，待学习）
+- [ ] [History of the level designer](https://book.leveldesignbook.com/culture/history-level-designer)。（已有提炼，待辨析作者史观）
+- [ ] [Zero player level design](https://book.leveldesignbook.com/culture/zero-player)。（已有提炼，待学习）
+- [ ] [(unfinished pages)](https://book.leveldesignbook.com/culture/unfinished-pages)。（未完成页面索引）
+- [ ] [History of architecture](https://book.leveldesignbook.com/culture/unfinished-pages/history-of-architecture)。（未完成页面）
+- [ ] [Structural engineering primer](https://book.leveldesignbook.com/culture/unfinished-pages/structural-engineering-primer)。（未完成页面）
+- [ ] [History of environment art](https://book.leveldesignbook.com/culture/unfinished-pages/history-of-environment-art)。（未完成页面）
+- [ ] [History of furniture](https://book.leveldesignbook.com/culture/unfinished-pages/history-of-furniture)。（未完成页面）
+- [ ] [History of encounter design](https://book.leveldesignbook.com/culture/unfinished-pages/history-encounter-design)。（未完成页面）
+
+### 9. 案例研究
+
+- [ ] [How to study a level](https://book.leveldesignbook.com/studies/overview)。（已有提炼，待学习）
+- [ ] [Single player studies](https://book.leveldesignbook.com/studies/sp)。（已有提炼，索引页）
+- [ ] [Undead Burg - Dark Souls 1](https://book.leveldesignbook.com/studies/sp/undead-burg)。（已有提炼，待学习；原页明确未完成）
+- [ ] [Assassins - Thief 1](https://book.leveldesignbook.com/studies/sp/assassins)。（已有提炼，待学习）
+- [ ] [(stub) The Cradle - Thief 3](https://book.leveldesignbook.com/studies/sp/cradle)。（未完成页面）
+- [ ] [(stub) Sapienza - Hitman](https://book.leveldesignbook.com/studies/sp/sapienza)。（未完成页面）
+- [ ] [(stub) Silent Cartographer - Halo 1](https://book.leveldesignbook.com/studies/sp/silent-cartographer)。（未完成页面）
+- [ ] [Multiplayer studies](https://book.leveldesignbook.com/studies/mp)。（已有提炼，索引页）
+- [ ] [Chill Out - Halo 1](https://book.leveldesignbook.com/studies/mp/chill-out)。（已有提炼，待学习）
+- [ ] [(stub) de_dust2 - Counter-Strike](https://book.leveldesignbook.com/studies/mp/de_dust2)。（未完成页面）
+- [ ] [Real world studies](https://book.leveldesignbook.com/studies/irl)。（已有提炼，索引页）
+- [ ] [Disneyland - California](https://book.leveldesignbook.com/studies/irl/disneyland)。（已有提炼，待学习）
+- [ ] [(stub) Las Vegas - Nevada](https://book.leveldesignbook.com/studies/irl/stub-las-vegas-nevada-usa)。（未完成页面）
+
+### 10. 练习、项目与作品集
+
+- [ ] [Notes for educators](https://book.leveldesignbook.com/learning/notes)。（已有提炼，待转成个人训练）
+- [ ] [Project plans](https://book.leveldesignbook.com/learning/projects)。（已有提炼，索引页）
+- [ ] [Classic Combat](https://book.leveldesignbook.com/learning/projects/classic-combat)。（已有提炼，待实际完成）
+- [ ] [(unfinished WIP pages)](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages)。（未完成页面索引）
+- [ ] [Modern Combat](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages/modern-combat)。（未完成页面）
+- [ ] [Modern Stealth](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages/modern-stealth)。（未完成页面）
+- [ ] [Exercise: Direct Lighting](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages/exercise-direct-lighting)。（未完成页面）
+- [ ] [Exercise: Whiteboard 2D](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages/exercise-whiteboard-2d)。（未完成页面）
+- [ ] [Level Design Portfolio](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages/level-design-portfolio)。（未完成页面）
+- [ ] [Design Test: Adaptation](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages/adaptation)。（未完成页面）
+- [ ] [Exercise: Layout](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages/exercise-floorplan)。（未完成页面）
+- [ ] [Exercise: Verticality](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages/verticality)。（未完成页面）
+
+### 11. 工具与参考资料
+
+- [ ] [Tools](https://book.leveldesignbook.com/appendix/tools)。（已有参考索引，按需核原文）
+- [ ] [TrenchBroom](https://book.leveldesignbook.com/appendix/tools/trenchbroom)。（参考入口，实际使用时学习）
+- [ ] [Assets & Resources](https://book.leveldesignbook.com/appendix/resources)。（已有参考索引，许可需逐项核对）
+- [ ] [Recommended talks](https://book.leveldesignbook.com/appendix/resources/talks)。（已有参考索引，待逐项研读）
+- [ ] [Recommended books](https://book.leveldesignbook.com/appendix/resources/books)。（已有参考索引，待逐本研读）
+- [ ] [Quake resources](https://book.leveldesignbook.com/appendix/resources/quake)。（参考入口，开始 Quake 练习时使用）
+- [ ] [How to package a Quake map/mod](https://book.leveldesignbook.com/appendix/resources/quake/how-to-package)。（参考入口，发布时使用）
+- [ ] [File formats](https://book.leveldesignbook.com/appendix/resources/formats)。（参考级掌握）
+- [ ] [FGD file format](https://book.leveldesignbook.com/appendix/resources/formats/fgd)。（参考级掌握）
+- [ ] [MAP file format](https://book.leveldesignbook.com/appendix/resources/formats/map)。（参考级掌握）
+- [ ] [MDL file format](https://book.leveldesignbook.com/appendix/resources/formats/mdl)。（参考级掌握）
+- [ ] [Communities](https://book.leveldesignbook.com/appendix/communities)。（已有参考索引，活跃度需重新核对）
+- [ ] [About this book / authors](https://book.leveldesignbook.com/appendix/about)。（已核对作者与项目边界）
+- [ ] [License / copyright](https://book.leveldesignbook.com/appendix/license)。（参考入口，引用、翻译或再发布时核对）
+
+## 当前下一步
+
+1. 完成 [[The Level Design Book 学习记录/01-工作对象与范围：地下空祭殿|第 1 单元学习记录]] 中的三道个人复述题与反例题；当前助手假设只是待推翻的起点。
+2. 后续单元尽量复用同一个空间，依次验证布局、白盒、引导、战斗、怪物、脚本、测试、灯光和环境；每次只测试一个最大未知。
+3. 每个核心单元至少完成“自己的复述 + 一个反例 + 一个产物 + 一次外部反馈 + 一次修改”，然后才勾选对应章节。
+4. 根据练习结果决定哪些个人判断可以迁移到方法论、商业作品拆解或项目复盘；来源摘要本身继续留在未内化作为依据。
+5. 助手按单元补充一线项目演讲和专业书籍，并明确哪些材料已核原文、哪些只是本书推荐入口。
+
