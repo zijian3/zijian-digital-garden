@@ -32,7 +32,7 @@
 
 ### 战斗、遭遇与数值调试
 
-- Michael Barclay、Pete Ellis、Sam Howels，[Creating Conflict: Combat Design for AAA Action Games](https://gdcvault.com/play/1023860/Creating-Conflict-Combat-Design-for)，GDC 2016。战斗节奏、遭遇和开放世界战斗。
+- Michael Barclay、Pete Ellis、Sam Howels，[Creating Conflict: Combat Design for AAA Action Games](https://gdcvault.com/play/1023791/Creating-Conflict-Combat-Design-for)，GDC Europe 2016。已核对官方讲稿式幻灯片；覆盖战斗叙事、环境难度和开放世界遭遇。
 - Shawn Snelling、Sal Garozzo，[Community Level Design for Competitive CS:GO](https://www.youtube.com/watch?v=ocqmuBq4Ts4)，GDC 2015。PvP 视线与可读性。
 - Jaime Griesemer，[Design in Detail: Changing the Time Between Shots for the Sniper Rifle from 0.5 to 0.7 Seconds for Halo 3](https://www.youtube.com/watch?v=8YJ53skc-k4)，GDC 2010。书中特别标记的调参与验证案例。
 
