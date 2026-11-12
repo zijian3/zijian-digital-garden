@@ -51,8 +51,10 @@
 - [[The Level Design Book 逐章学习记录/13-流动：移动感受、欲望路径与路线结构|逐章学习 13：流动]]：直接学习 Flow；区分移动感受与心理学心流，学习速度、方向、寻路、尺度、verticality、desire line、critical path 与 circulation，并通过原书案例辨析高效路线和有目的阻力。
 - [[The Level Design Book 逐章学习记录/14-循环结构：空间层级、叙事可信度与多人路线|逐章学习 14：循环结构]]：直接学习 Circulation；区分建筑中的主次 / 公私 / 水平垂直与游戏中的 diegetic / formal circulation，分析单线、三线、次级连接和 rotation，并用 *Gone Home* GDC 案例辨析拓扑、可用状态与非线性感受。
 - [[The Level Design Book 逐章学习记录/15-垂直结构：重力、楼层平面与上下行成本|逐章学习 15：垂直结构]]：直接学习 Verticality；分析重力与镜头前提、floor planes、上下行不对称、单向落差、Q3DM17 与手柄输入约束，并用 CS:GO GDC 案例辨析情境性高度交换。
+- [[The Level Design Book 逐章学习记录/16-关键路径：理想流程、范围取舍与空间人工感|逐章学习 16：关键路径]]：直接学习 Critical path；区分必经状态、理想主路、玩家轨迹与速通路线，用路径沟通节奏和范围，并通过 GoldenEye、Deathloop 与 Evan Hill 案例辨析侧区价值和空间人工感。
+- [[The Level Design Book 逐章学习记录/17-Parti：核心空间命题与缩略图探索|逐章学习 17：Parti]]：直接学习 Parti 与 Layout 的 parti thumbnails；用一句话和简图压缩核心结构，区分体验目标、parti、typology、bubble diagram 与详细布局，并用 *Gone Home* GDC 案例检查核心关系怎样支持体验。
 
-第二至第十五课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
+第二至第十七课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
 
 ## 历史备课参考，不计入学习进度
 
@@ -108,8 +110,8 @@
 - [ ] [Flow](https://book.leveldesignbook.com/process/layout/flow)。（逐章学习材料已准备，待第十二课完成后学习）
 - [ ] [Circulation](https://book.leveldesignbook.com/process/layout/flow/circulation)。（逐章学习材料已准备，待第十三课完成后学习）
 - [ ] [Verticality](https://book.leveldesignbook.com/process/layout/flow/verticality)。（逐章学习材料已准备，待第十四课完成后学习；原页含多处 TODO）
-- [ ] [Critical path](https://book.leveldesignbook.com/process/layout/criticalpath)。（已有提炼，待学习）
-- [ ] [Parti](https://book.leveldesignbook.com/process/layout/parti)。（已有提炼，待学习）
+- [ ] [Critical path](https://book.leveldesignbook.com/process/layout/criticalpath)。（逐章学习材料已准备，待第十五课完成后学习）
+- [ ] [Parti](https://book.leveldesignbook.com/process/layout/parti)。（逐章学习材料已准备，待第十六课完成后学习；专页正文很短）
 - [ ] [Typology](https://book.leveldesignbook.com/process/layout/typology)。（已有提炼，待学习）
 - [ ] [Gates](https://book.leveldesignbook.com/process/layout/typology/gates)。（已有提炼，待学习）
 
