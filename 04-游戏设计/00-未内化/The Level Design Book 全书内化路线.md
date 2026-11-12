@@ -44,8 +44,10 @@
 - [[The Level Design Book 逐章学习记录/06-范围：可行性、管线与原型问题|逐章学习 06：范围]]：直接学习 Scope；区分项目规模、可行性、工具 / 劳动力 / 管线约束、聚焦原型与 vertical slice，并回到 Houde–Hill 原论文核对三维模型。
 - [[The Level Design Book 逐章学习记录/07-战斗：系统前提、战斗重心与关卡依赖|逐章学习 07：战斗]]：直接学习 Combat；区分 PvP / PvE 契约、机制 / 武器 / 经济、三种战斗重心和后续战斗关卡概念的依赖顺序，并保留原页 TODO 缺口。
 - [[The Level Design Book 逐章学习记录/08-敌人设计：阵容角色、可读行为与原型调试|逐章学习 08：敌人设计]]：直接学习 Enemy design；区分阵容角色、轮廓 / 前摇可读性、差异 / 层级 / 寿命 / 涌现 / 智能 / 一致性和五步敌人原型流程，并保留 Boss 段落缺口。
+- [[The Level Design Book 逐章学习记录/09-遭遇设计：战斗故事、立足点与策略空间|逐章学习 09：遭遇设计]]：直接学习 Encounter；区分 sequence / systemic / variety / tactics、战斗故事、三种立足点、敌人调色板和玩家策略，并保留 Puzzles 与 Arena design 缺口。
+- [[The Level Design Book 逐章学习记录/10-掩体：移动、视线、暴露与空间语义|逐章学习 10：掩体]]：直接学习 Cover；区分绕 / 贴 / 穿掩体的移动关系、八组形状变量、尺度与 AI 标记、摆放 / 角度、少掩体 / 无掩体和空间语义。
 
-第二至第八课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
+第二至第十课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
 
 ## 历史备课参考，不计入学习进度
 
@@ -91,8 +93,8 @@
 
 - [ ] [Combat](https://book.leveldesignbook.com/process/combat)。（逐章学习材料已准备，待第六课完成后学习）
 - [ ] [Enemy design](https://book.leveldesignbook.com/process/combat/enemy)。（逐章学习材料已准备，待第七课完成后学习）
-- [ ] [Encounter](https://book.leveldesignbook.com/process/combat/encounter)。（已有提炼，待学习）
-- [ ] [Cover](https://book.leveldesignbook.com/process/combat/cover)。（已有提炼，待学习）
+- [ ] [Encounter](https://book.leveldesignbook.com/process/combat/encounter)。（逐章学习材料已准备，待第八课完成后学习）
+- [ ] [Cover](https://book.leveldesignbook.com/process/combat/cover)。（逐章学习材料已准备，待第九课完成后学习）
 - [ ] [Map balance](https://book.leveldesignbook.com/process/combat/balance)。（已有提炼，待学习）
 
 ### 3. 布局与空间结构
