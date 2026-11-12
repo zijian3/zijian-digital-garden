@@ -63,8 +63,10 @@
 - [[The Level Design Book 逐章学习记录/25-尺度指标：玩家物理、感知参照与参数化边界|逐章学习 25：尺度指标]]：直接学习 Metrics；区分引擎可测的玩家物理和为体验服务的建筑准则，用 metrics zoo、同源动作预览、模块传播与感知对照建立可版本化的尺度契约，并限制 RLD 的数字解释力。
 - [[The Level Design Book 逐章学习记录/26-模块化套件：接口系统、压力测试与重复成本|逐章学习 26：模块化套件]]：直接学习 Modular kit design；根据复用量与生产结构决定是否制 kit，建立 footprint / pivot / connector 等接口契约，通过 loopback / stack / gap / runtime / replacement 测试，再分析美术重复和实例传播。
 - [[The Level Design Book 逐章学习记录/27-Doom 与 Quake 参数参考：关系表、历史约束与不可照抄的数值|逐章学习 27：Doom 与 Quake 参数参考]]：直接学习 Doom metrics 与 Quake metrics；区分硬实现、测量值、社区常规和设计建议，把玩家、空间、武器、敌人与资源接成版本化关系表，并用全新 Combat Metrics Lab 测试参数传播。
+- [[The Level Design Book 逐章学习记录/28-寻路：定位、路线信息、心理地图与玩家自主性|逐章学习 28：寻路]]：直接学习 Wayfinding；区分 orientation / navigation 与操控式 guidance，用心理地图、路线 / 整体知识、地标与信息链分析玩家判断，再以反寻路、恢复测试和外部研究限制“万能引导技巧”。
+- [[The Level Design Book 逐章学习记录/29-玩家测试：问题、协议、证据链与复测|逐章学习 29：玩家测试]]：直接学习 Playtesting；按问题选择自测、同行、受众与盲测，建立版本、招募、简报、干预和同意协议，区分多类证据，再用竞争解释、最小改动与复测形成闭环。
 
-第二至第二十七课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
+第二至第二十九课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
 
 ## 历史备课参考，不计入学习进度
 
@@ -86,7 +88,7 @@
 - [[学习不是读完：练习、批评与作品证据|学习不是读完]]：逐章理解后的可选能力练习，包含四级内化标准、批评方法和 Classic Combat 完整闭环；不再作为当前学习顺序。
 - [[The Level Design Book 参考索引：演讲、书籍、工具与社区|参考索引]]：书中推荐的 GDC 演讲、书籍、工具、资产、社区和参考级格式入口。
 
-此前以“地下空祭殿 / 地下圣所”为连续对象的 1–8 单元已停用。它们保留为一次错误绑定现有项目的历史草案，不计入全书进度，也不再继续扩写。
+此前错误绑定现有项目的 1–8 单元已隔离到 `99-停用历史-The Level Design Book 项目绑定错误草案`。它们只保留为历史记录，不属于本书学习材料，不计入全书进度，也不再继续扩写或引用。
 
 截至 2026-11-13，官方索引中的 94 个入口均已进入下方地图；完整页面已有主题提炼去处，工具与格式页面达到参考级收录，未完成页面也保留了明确缺口。这叫“章节地图覆盖完成”，不叫“子健已经内化”；下面的学习复选框仍保持未勾选。
 
@@ -136,8 +138,8 @@
 - [ ] [Modular kit design](https://book.leveldesignbook.com/process/blockout/metrics/modular)。（逐章学习材料已准备，待第二十五课完成后学习；原页大量内容仍为短句提纲，Fallout 4 GDC 2016 待逐段核对）
 - [ ] [Doom metrics](https://book.leveldesignbook.com/process/blockout/metrics/doom)。（逐章学习材料已准备，待第二十六课完成后参考级学习；原页部分数值带 `?`，社区分析不等于官方意图）
 - [ ] [Quake metrics](https://book.leveldesignbook.com/process/blockout/metrics/quake)。（逐章学习材料已准备，待第二十六课完成后参考级学习；需区分 1996 vanilla、2021 remaster 与模组规则）
-- [ ] [Wayfinding](https://book.leveldesignbook.com/process/blockout/wayfinding)。（已有提炼，待学习）
-- [ ] [Playtesting](https://book.leveldesignbook.com/process/blockout/playtesting)。（已有提炼，待学习）
+- [ ] [Wayfinding](https://book.leveldesignbook.com/process/blockout/wayfinding)。（逐章学习材料已准备，待第二十七课完成后学习；原页百分比为非科学估计，含未引证分类、术语误用和多个 TODO）
+- [ ] [Playtesting](https://book.leveldesignbook.com/process/blockout/playtesting)。（逐章学习材料已准备，待第二十八课完成后学习；原页是实务入口，不替代抽样、伦理、测量与统计方法）
 - [ ] [Player persona](https://book.leveldesignbook.com/process/blockout/playtesting/persona)。（已有提炼，待学习；页面明确待扩写）
 
 ### 5. 脚本与导航
