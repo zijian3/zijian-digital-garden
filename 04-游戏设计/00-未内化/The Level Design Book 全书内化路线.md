@@ -8,7 +8,7 @@
 
 学习顺序以原书章节为主，不再默认拿《麦琪的花园》或子健已有项目替代学习。原书案例、作者推荐资料、商业游戏观察和独立小练习用于帮助理解；只有子健明确提出时，才把已经理解的知识迁移到现有项目。
 
-根据 2026-11-12 的官方 `llms.txt` 索引，网站共有 94 个入口，其中 21 个入口明确位于 `stub` 或 `unfinished` 路径。网站仍在持续更新，因此这里记录的是当前快照，不假装存在一个永远不变的“读完版本”。
+根据 2026-11-13 的官方 [`llms.txt`](https://book.leveldesignbook.com/llms.txt) 索引，网站共有 94 个 Markdown 入口，其中 21 个入口明确位于 `stub`、`unfinished` 或尚未完成的导航路径。逐项规范化 URL 后，本路线覆盖 94 / 94 个入口；网站仍在持续更新，因此这里记录的是当前快照，不假装存在一个永远不变的“读完版本”。
 
 不同内容采用不同完成标准：
 
@@ -32,7 +32,22 @@
 
 下面的复选框只有在子健完成至少“复述 + 案例或练习”后才勾选。“已有提炼”只表示助手已经建立未内化笔记，不等于子健已经掌握。
 
-## 当前产物
+## 当前逐章学习入口
+
+这里是唯一计入学习进度的入口。学习必须从原书页面开始；备课、摘要、外部资料收集和助手解释都不等于子健已经学会。
+
+- [[The Level Design Book 逐章学习记录/01-导论与总流程|逐章学习 01：导论与总流程]]：直接学习 What is level design 与 How to make a level；原书主张、外部补充、助手解释和子健复述已分栏，等待子健开始回答。
+- [[The Level Design Book 逐章学习记录/02-前期制作：机制、体验目标与支柱|逐章学习 02：前期制作]]：直接学习 Pre-production；区分机制、体验目标、支柱、计划规模、测试场和原型证据，并用已核对的 GDC 生产案例补充低成本验证与回退。
+- [[The Level Design Book 逐章学习记录/03-关卡节奏：节拍、因果与时间控制|逐章学习 03：关卡节奏]]：直接学习 Pacing；区分范围、层级、因果、信息和强度，解释节拍关系、set piece、教学结构、三类文档与不同类型的节奏控制权。
+- [[The Level Design Book 逐章学习记录/04-研究：参考、复刻、拆解与情绪板|逐章学习 04：研究]]：直接学习 Research；区分 reference、study、breakdown 和 moodboard，并用已核对的 Dust 作者复盘训练形式、意图、结果与版本变化的证据链。
+- [[The Level Design Book 逐章学习记录/05-世界构建：功能、历史与空间证据|逐章学习 05：世界构建]]：直接学习 Worldbuilding；区分最小与全面世界构建、功能主义、地图 / 时间线的立场和空间证据，并用 Jemisin 与 Fletcher Studio 一手资料补充来源边界。
+- [[The Level Design Book 逐章学习记录/06-范围：可行性、管线与原型问题|逐章学习 06：范围]]：直接学习 Scope；区分项目规模、可行性、工具 / 劳动力 / 管线约束、聚焦原型与 vertical slice，并回到 Houde–Hill 原论文核对三维模型。
+
+第二至第六课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
+
+## 历史备课参考，不计入学习进度
+
+下面的主题提炼是在建立逐章路线前形成的备课材料。它们可在学到对应章节后用于复查或补充，但不作为阅读顺序，不代表原书已经学过，也不能代替子健自己的复述与练习。
 
 - [[从体验目标到可玩空间：关卡设计的工作对象|从体验目标到可玩空间：关卡设计的工作对象]]：导论、总流程、前期制作、范围与研究。
 - [[战斗空间是关系设计：敌人、遭遇、掩体与公平性|战斗空间是关系设计：敌人、遭遇、掩体与公平性]]：战斗系统、敌人角色与技能、遭遇顺序、掩体和公平性。
@@ -49,19 +64,16 @@
 - [[案例不是答案：怎样研究关卡与迁移结论|案例不是答案]]：案例研究方法，以及 Undead Burg、Assassins、Chill Out 和 Disneyland 的迁移条件。
 - [[学习不是读完：练习、批评与作品证据|学习不是读完]]：逐章理解后的可选能力练习，包含四级内化标准、批评方法和 Classic Combat 完整闭环；不再作为当前学习顺序。
 - [[The Level Design Book 参考索引：演讲、书籍、工具与社区|参考索引]]：书中推荐的 GDC 演讲、书籍、工具、资产、社区和参考级格式入口。
-- [[The Level Design Book 逐章学习记录/01-导论与总流程|逐章学习 01：导论与总流程]]：直接学习 What is level design 与 How to make a level；原书主张、外部补充、助手解释和子健复述已分栏，等待子健开始回答。
-- [[The Level Design Book 逐章学习记录/02-前期制作：机制、体验目标与支柱|逐章学习 02：前期制作]]：直接学习 Pre-production；区分机制、体验目标、支柱、计划规模、测试场和原型证据，并用已核对的 GDC 生产案例补充低成本验证与回退。
-- [[The Level Design Book 逐章学习记录/03-关卡节奏：节拍、因果与时间控制|逐章学习 03：关卡节奏]]：直接学习 Pacing；区分范围、层级、因果、信息和强度，解释节拍关系、set piece、教学结构、三类文档与不同类型的节奏控制权。
 
 此前以“地下空祭殿 / 地下圣所”为连续对象的 1–8 单元已停用。它们保留为一次错误绑定现有项目的历史草案，不计入全书进度，也不再继续扩写。
 
-截至 2026-11-12，官方索引中的完整页面已经有主题提炼去处，工具与格式页面达到参考级收录，未完成页面也保留了明确缺口。这叫“源资料覆盖完成”，不叫“子健已经内化”；下面的学习复选框仍保持未勾选。
+截至 2026-11-13，官方索引中的 94 个入口均已进入下方地图；完整页面已有主题提炼去处，工具与格式页面达到参考级收录，未完成页面也保留了明确缺口。这叫“章节地图覆盖完成”，不叫“子健已经内化”；下面的学习复选框仍保持未勾选。
 
 ## 全书地图
 
 ### 0. 入口与总流程
 
-- [ ] [The Level Design Book](https://book.leveldesignbook.com/)：全书入口与使用说明。（已建立路线，待按单元学习）
+- [ ] [The Level Design Book / master](https://book.leveldesignbook.com/master)：官网首页与导航聚合页，包含施工中声明、近期更新、主要入口和许可摘要。（已收录，不单独作为能力章节）
 - [ ] [What is level design](https://book.leveldesignbook.com/introduction)。（已有提炼，待学习）
 - [ ] [How to make a level](https://book.leveldesignbook.com/process/overview)。（已有提炼，待学习）
 
@@ -69,9 +81,9 @@
 
 - [ ] [Pre-production](https://book.leveldesignbook.com/process/preproduction)。（逐章学习材料已准备，待第一课完成后学习）
 - [ ] [Pacing](https://book.leveldesignbook.com/process/preproduction/pacing)。（逐章学习材料已准备，待第二课完成后学习）
-- [ ] [Research](https://book.leveldesignbook.com/process/preproduction/research)。（已有提炼，待学习）
-- [ ] [Worldbuilding](https://book.leveldesignbook.com/process/preproduction/worldbuilding)。（已有提炼，待学习）
-- [ ] [Scope](https://book.leveldesignbook.com/process/preproduction/scope)。（已有提炼，待学习）
+- [ ] [Research](https://book.leveldesignbook.com/process/preproduction/research)。（逐章学习材料已准备，待第三课完成后学习）
+- [ ] [Worldbuilding](https://book.leveldesignbook.com/process/preproduction/worldbuilding)。（逐章学习材料已准备，待第四课完成后学习）
+- [ ] [Scope](https://book.leveldesignbook.com/process/preproduction/scope)。（逐章学习材料已准备，待第五课完成后学习）
 
 ### 2. 战斗、敌人与遭遇
 
