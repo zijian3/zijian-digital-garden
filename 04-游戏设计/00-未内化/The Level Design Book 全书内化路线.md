@@ -42,8 +42,10 @@
 - [[The Level Design Book 逐章学习记录/04-研究：参考、复刻、拆解与情绪板|逐章学习 04：研究]]：直接学习 Research；区分 reference、study、breakdown 和 moodboard，并用已核对的 Dust 作者复盘训练形式、意图、结果与版本变化的证据链。
 - [[The Level Design Book 逐章学习记录/05-世界构建：功能、历史与空间证据|逐章学习 05：世界构建]]：直接学习 Worldbuilding；区分最小与全面世界构建、功能主义、地图 / 时间线的立场和空间证据，并用 Jemisin 与 Fletcher Studio 一手资料补充来源边界。
 - [[The Level Design Book 逐章学习记录/06-范围：可行性、管线与原型问题|逐章学习 06：范围]]：直接学习 Scope；区分项目规模、可行性、工具 / 劳动力 / 管线约束、聚焦原型与 vertical slice，并回到 Houde–Hill 原论文核对三维模型。
+- [[The Level Design Book 逐章学习记录/07-战斗：系统前提、战斗重心与关卡依赖|逐章学习 07：战斗]]：直接学习 Combat；区分 PvP / PvE 契约、机制 / 武器 / 经济、三种战斗重心和后续战斗关卡概念的依赖顺序，并保留原页 TODO 缺口。
+- [[The Level Design Book 逐章学习记录/08-敌人设计：阵容角色、可读行为与原型调试|逐章学习 08：敌人设计]]：直接学习 Enemy design；区分阵容角色、轮廓 / 前摇可读性、差异 / 层级 / 寿命 / 涌现 / 智能 / 一致性和五步敌人原型流程，并保留 Boss 段落缺口。
 
-第二至第六课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
+第二至第八课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
 
 ## 历史备课参考，不计入学习进度
 
@@ -87,8 +89,8 @@
 
 ### 2. 战斗、敌人与遭遇
 
-- [ ] [Combat](https://book.leveldesignbook.com/process/combat)。（已有提炼，待学习）
-- [ ] [Enemy design](https://book.leveldesignbook.com/process/combat/enemy)。（已有提炼，待学习）
+- [ ] [Combat](https://book.leveldesignbook.com/process/combat)。（逐章学习材料已准备，待第六课完成后学习）
+- [ ] [Enemy design](https://book.leveldesignbook.com/process/combat/enemy)。（逐章学习材料已准备，待第七课完成后学习）
 - [ ] [Encounter](https://book.leveldesignbook.com/process/combat/encounter)。（已有提炼，待学习）
 - [ ] [Cover](https://book.leveldesignbook.com/process/combat/cover)。（已有提炼，待学习）
 - [ ] [Map balance](https://book.leveldesignbook.com/process/combat/balance)。（已有提炼，待学习）
