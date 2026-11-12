@@ -88,6 +88,9 @@
 - [[The Level Design Book 逐章学习记录/17-Parti：核心空间命题与缩略图探索|逐章学习 17：Parti]]：直接学习原书 Parti 与 Layout 的缩略图方法，用一句话和简图压缩核心空间命题，区分体验目标、类型、气泡图与详细布局，并用 *Gone Home* GDC 案例检查结构关系；待第十六课完成后解锁。
 - [[The Level Design Book 逐章学习记录/18-空间类型：抽象模式、共享词汇与分类陷阱|逐章学习 18：空间类型]]：直接学习原书 Typology，区分单区与多区类型、抽象尺度、共享词汇和分类陷阱，明确保留原页大量标题 / TODO 缺口，并用 *Gone Home* GDC 案例检查多尺度分类；待第十七课完成后解锁。
 - [[The Level Design Book 逐章学习记录/19-门槛：阻断方向、锁钥记忆与捷径改写|逐章学习 19：门槛]]：直接学习原书 Gates，区分 hard / soft / hidden exit、forward / backward、lock-and-key 与 shortcut，并用 Shaver GDC 和一线开发文章补充可读性与跨系统成本；待第十八课完成后解锁。
+- [[The Level Design Book 逐章学习记录/20-白盒：可玩草稿、建造方法与迭代证据|逐章学习 20：白盒]]：直接学习原书 Blockout，比较五种建造方法和五步迭代循环，以 Firewatch / *Untitled Goose Game* 辨析原型保真度边界，并用 Shaver GDC 核对可行动信息与行为证据；待第十九课完成后解锁。
+- [[The Level Design Book 逐章学习记录/21-体量：空间功能、形体层级与可读性|逐章学习 21：体量]]：直接学习原书 Massing，用 program、三种体量方法、层级、分节 / 连续与可读性分析形体，保留游戏案例和多个草稿段落缺口，并与 Shaver GDC 辨析局部形状语言和普遍形状心理学；待第二十课完成后解锁。
+- [[The Level Design Book 逐章学习记录/22-景观：地形流动、路径拓扑与生态生产|逐章学习 22：景观]]：直接学习原书 Landscape，用自然因果、四阶段地形流程、拓扑、路径与植被分析玩家流动，并以 Nagrand / *Alba* 原书转引案例辨析资产协作、非破坏工具和程序化 biome 的适用成本；待第二十一课完成后解锁。
 - [[The Level Design Book 全书内化路线|The Level Design Book 全书内化路线]]：覆盖官方索引全部入口的长期学习地图，区分核心方法、案例、练习、参考资料和未完成页面。
 
 当前实际进度是第一课“学习中，尚未内化”；第二至第十七课只是备课完成。没有经过子健自己的复述、案例辨析和独立练习，不得勾选。

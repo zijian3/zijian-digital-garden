@@ -55,8 +55,11 @@
 - [[The Level Design Book 逐章学习记录/17-Parti：核心空间命题与缩略图探索|逐章学习 17：Parti]]：直接学习 Parti 与 Layout 的 parti thumbnails；用一句话和简图压缩核心结构，区分体验目标、parti、typology、bubble diagram 与详细布局，并用 *Gone Home* GDC 案例检查核心关系怎样支持体验。
 - [[The Level Design Book 逐章学习记录/18-空间类型：抽象模式、共享词汇与分类陷阱|逐章学习 18：空间类型]]：直接学习 Typology；区分 corridor、switchback、combat bowl、arena / POI、hub-and-spoke 与 loopback，保留原页多人类型和多个 level typology 尚未完成的缺口，并把分类当作可被行为证据推翻的分析假设。
 - [[The Level Design Book 逐章学习记录/19-门槛：阻断方向、锁钥记忆与捷径改写|逐章学习 19：门槛]]：直接学习 Gates；区分 strictness、direction、lock-and-key 与 shortcut，用开启前后状态图分析 flow、记忆与回返成本，并以 Shaver GDC、`The Door Problem` 和 `Code Judo` 核对可读性与生产边界。
+- [[The Level Design Book 逐章学习记录/20-白盒：可玩草稿、建造方法与迭代证据|逐章学习 20：白盒]]：直接学习 Blockout；把白盒作为低成本可玩实验，比较五种建造方式与五步迭代流程，用原书反例判断测试问题所需的原型保真度，并以 Shaver GDC 补充可行动信息与行为证据。
+- [[The Level Design Book 逐章学习记录/21-体量：空间功能、形体层级与可读性|逐章学习 21：体量]]：直接学习 Massing；用 program 连接功能与形体，区分 dimensional / additive / subtractive、articulation / continuity、hierarchy 与 readability，并保留原页游戏案例、比例、厚度和转角的未完成边界。
+- [[The Level Design Book 逐章学习记录/22-景观：地形流动、路径拓扑与生态生产|逐章学习 22：景观]]：直接学习 Landscape；把 topography 连接到 flow 与体验目标，学习四阶段地形流程、地形拓扑、路径和植被围合，并以 Nagrand / *Alba* 原书转引案例分析协作与工具成本。
 
-第二至第十九课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
+第二至第二十二课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
 
 ## 历史备课参考，不计入学习进度
 
@@ -119,9 +122,9 @@
 
 ### 4. 白盒、尺度、引导与测试
 
-- [ ] [Blockout](https://book.leveldesignbook.com/process/blockout)。（已有提炼，待学习）
-- [ ] [Massing](https://book.leveldesignbook.com/process/blockout/massing)。（已有提炼，待学习；页面含 TODO）
-- [ ] [Landscape](https://book.leveldesignbook.com/process/blockout/massing/landscape)。（已有提炼，待学习；页面含 TODO）
+- [ ] [Blockout](https://book.leveldesignbook.com/process/blockout)。（逐章学习材料已准备，待第十九课完成后学习）
+- [ ] [Massing](https://book.leveldesignbook.com/process/blockout/massing)。（逐章学习材料已准备，待第二十课完成后学习；页面含游戏案例 TODO 与多个草稿段落）
+- [ ] [Landscape](https://book.leveldesignbook.com/process/blockout/massing/landscape)。（逐章学习材料已准备，待第二十一课完成后学习；页面含多处短句草稿与 TODO）
 - [ ] [Composition](https://book.leveldesignbook.com/process/blockout/massing/composition)。（已有提炼，待学习；页面含 TODO）
 - [ ] [Prospect-refuge](https://book.leveldesignbook.com/process/blockout/massing/prospect-refuge)。（已有提炼，待学习；页面含 TODO）
 - [ ] [Metrics](https://book.leveldesignbook.com/process/blockout/metrics)。（已有提炼，待学习）
