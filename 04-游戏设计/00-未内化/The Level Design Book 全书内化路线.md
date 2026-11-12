@@ -59,8 +59,10 @@
 - [[The Level Design Book 逐章学习记录/21-体量：空间功能、形体层级与可读性|逐章学习 21：体量]]：直接学习 Massing；用 program 连接功能与形体，区分 dimensional / additive / subtractive、articulation / continuity、hierarchy 与 readability，并保留原页游戏案例、比例、厚度和转角的未完成边界。
 - [[The Level Design Book 逐章学习记录/22-景观：地形流动、路径拓扑与生态生产|逐章学习 22：景观]]：直接学习 Landscape；把 topography 连接到 flow 与体验目标，学习四阶段地形流程、地形拓扑、路径和植被围合，并以 Nagrand / *Alba* 原书转引案例分析协作与工具成本。
 - [[The Level Design Book 逐章学习记录/23-空间构图：三维层级、视线机会与截图谬误|逐章学习 23：空间构图]]：直接学习 Composition；区分 spatial / shot composition，用局部反差、地标、sightline、vista 与 approach 分析三维空间层级，并把 leading lines 争议改写为可由多入口真实游玩推翻的预测。
+- [[The Level Design Book 逐章学习记录/24-眺望与庇护：理论谱系、游戏状态与安全感证据|逐章学习 24：眺望与庇护]]：直接学习 Prospect-refuge；区分理论史、批判立场和经验研究，用 venue-specific 证据限制普遍化，并把安全感拆成围合、视线、战斗、保存、资源、反馈与玩家经验共同构成的游戏状态。
+- [[The Level Design Book 逐章学习记录/25-尺度指标：玩家物理、感知参照与参数化边界|逐章学习 25：尺度指标]]：直接学习 Metrics；区分引擎可测的玩家物理和为体验服务的建筑准则，用 metrics zoo、同源动作预览、模块传播与感知对照建立可版本化的尺度契约，并限制 RLD 的数字解释力。
 
-第二至第二十三课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
+第二至第二十五课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
 
 ## 历史备课参考，不计入学习进度
 
@@ -127,8 +129,8 @@
 - [ ] [Massing](https://book.leveldesignbook.com/process/blockout/massing)。（逐章学习材料已准备，待第二十课完成后学习；页面含游戏案例 TODO 与多个草稿段落）
 - [ ] [Landscape](https://book.leveldesignbook.com/process/blockout/massing/landscape)。（逐章学习材料已准备，待第二十一课完成后学习；页面含多处短句草稿与 TODO）
 - [ ] [Composition](https://book.leveldesignbook.com/process/blockout/massing/composition)。（逐章学习材料已准备，待第二十二课完成后学习；Landmark、Saliency、Vista 与 Approach 含明显 TODO，leading lines 的强概率断言缺少研究细节）
-- [ ] [Prospect-refuge](https://book.leveldesignbook.com/process/blockout/massing/prospect-refuge)。（已有提炼，待学习；页面含 TODO）
-- [ ] [Metrics](https://book.leveldesignbook.com/process/blockout/metrics)。（已有提炼，待学习）
+- [ ] [Prospect-refuge](https://book.leveldesignbook.com/process/blockout/massing/prospect-refuge)。（逐章学习材料已准备，待第二十三课完成后学习；页面含 illustration、专页链接、base / safe house 和结尾 TODO）
+- [ ] [Metrics](https://book.leveldesignbook.com/process/blockout/metrics)。（逐章学习材料已准备，待第二十四课完成后学习；局部参照段仍为 TODO，引擎尺寸、FOV 与 RLD 内容需保留版本和来源边界）
 - [ ] [Modular kit design](https://book.leveldesignbook.com/process/blockout/metrics/modular)。（已有提炼，待学习；页面含 TODO）
 - [ ] [Doom metrics](https://book.leveldesignbook.com/process/blockout/metrics/doom)。（已有提炼，参考级掌握）
 - [ ] [Quake metrics](https://book.leveldesignbook.com/process/blockout/metrics/quake)。（已有提炼，参考级掌握）
