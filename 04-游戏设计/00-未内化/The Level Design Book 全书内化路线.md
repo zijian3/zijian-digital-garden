@@ -61,8 +61,10 @@
 - [[The Level Design Book 逐章学习记录/23-空间构图：三维层级、视线机会与截图谬误|逐章学习 23：空间构图]]：直接学习 Composition；区分 spatial / shot composition，用局部反差、地标、sightline、vista 与 approach 分析三维空间层级，并把 leading lines 争议改写为可由多入口真实游玩推翻的预测。
 - [[The Level Design Book 逐章学习记录/24-眺望与庇护：理论谱系、游戏状态与安全感证据|逐章学习 24：眺望与庇护]]：直接学习 Prospect-refuge；区分理论史、批判立场和经验研究，用 venue-specific 证据限制普遍化，并把安全感拆成围合、视线、战斗、保存、资源、反馈与玩家经验共同构成的游戏状态。
 - [[The Level Design Book 逐章学习记录/25-尺度指标：玩家物理、感知参照与参数化边界|逐章学习 25：尺度指标]]：直接学习 Metrics；区分引擎可测的玩家物理和为体验服务的建筑准则，用 metrics zoo、同源动作预览、模块传播与感知对照建立可版本化的尺度契约，并限制 RLD 的数字解释力。
+- [[The Level Design Book 逐章学习记录/26-模块化套件：接口系统、压力测试与重复成本|逐章学习 26：模块化套件]]：直接学习 Modular kit design；根据复用量与生产结构决定是否制 kit，建立 footprint / pivot / connector 等接口契约，通过 loopback / stack / gap / runtime / replacement 测试，再分析美术重复和实例传播。
+- [[The Level Design Book 逐章学习记录/27-Doom 与 Quake 参数参考：关系表、历史约束与不可照抄的数值|逐章学习 27：Doom 与 Quake 参数参考]]：直接学习 Doom metrics 与 Quake metrics；区分硬实现、测量值、社区常规和设计建议，把玩家、空间、武器、敌人与资源接成版本化关系表，并用全新 Combat Metrics Lab 测试参数传播。
 
-第二至第二十五课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
+第二至第二十七课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
 
 ## 历史备课参考，不计入学习进度
 
@@ -131,9 +133,9 @@
 - [ ] [Composition](https://book.leveldesignbook.com/process/blockout/massing/composition)。（逐章学习材料已准备，待第二十二课完成后学习；Landmark、Saliency、Vista 与 Approach 含明显 TODO，leading lines 的强概率断言缺少研究细节）
 - [ ] [Prospect-refuge](https://book.leveldesignbook.com/process/blockout/massing/prospect-refuge)。（逐章学习材料已准备，待第二十三课完成后学习；页面含 illustration、专页链接、base / safe house 和结尾 TODO）
 - [ ] [Metrics](https://book.leveldesignbook.com/process/blockout/metrics)。（逐章学习材料已准备，待第二十四课完成后学习；局部参照段仍为 TODO，引擎尺寸、FOV 与 RLD 内容需保留版本和来源边界）
-- [ ] [Modular kit design](https://book.leveldesignbook.com/process/blockout/metrics/modular)。（已有提炼，待学习；页面含 TODO）
-- [ ] [Doom metrics](https://book.leveldesignbook.com/process/blockout/metrics/doom)。（已有提炼，参考级掌握）
-- [ ] [Quake metrics](https://book.leveldesignbook.com/process/blockout/metrics/quake)。（已有提炼，参考级掌握）
+- [ ] [Modular kit design](https://book.leveldesignbook.com/process/blockout/metrics/modular)。（逐章学习材料已准备，待第二十五课完成后学习；原页大量内容仍为短句提纲，Fallout 4 GDC 2016 待逐段核对）
+- [ ] [Doom metrics](https://book.leveldesignbook.com/process/blockout/metrics/doom)。（逐章学习材料已准备，待第二十六课完成后参考级学习；原页部分数值带 `?`，社区分析不等于官方意图）
+- [ ] [Quake metrics](https://book.leveldesignbook.com/process/blockout/metrics/quake)。（逐章学习材料已准备，待第二十六课完成后参考级学习；需区分 1996 vanilla、2021 remaster 与模组规则）
 - [ ] [Wayfinding](https://book.leveldesignbook.com/process/blockout/wayfinding)。（已有提炼，待学习）
 - [ ] [Playtesting](https://book.leveldesignbook.com/process/blockout/playtesting)。（已有提炼，待学习）
 - [ ] [Player persona](https://book.leveldesignbook.com/process/blockout/playtesting/persona)。（已有提炼，待学习；页面明确待扩写）
