@@ -49,8 +49,10 @@
 - [[The Level Design Book 逐章学习记录/11-地图平衡：用途、成本、信息与感知公平|逐章学习 11：地图平衡]]：直接学习 Map balance；区分反制、支配策略、反馈循环、公平感和赛制语境，用用途 / 成本 / 信息分析领地、咽喉点、对称、视线和调参，并保留原页未完缺口。
 - [[The Level Design Book 逐章学习记录/12-布局：结构模型、空间关系与沟通图纸|逐章学习 12：布局]]：直接学习 Layout；区分关卡整体结构与计划图，学习 flow / parti / typology、parti thumbnail、bubble diagram、floor plan 和 gameplay markup，并通过原书案例判断图纸、白盒与团队协作的边界。
 - [[The Level Design Book 逐章学习记录/13-流动：移动感受、欲望路径与路线结构|逐章学习 13：流动]]：直接学习 Flow；区分移动感受与心理学心流，学习速度、方向、寻路、尺度、verticality、desire line、critical path 与 circulation，并通过原书案例辨析高效路线和有目的阻力。
+- [[The Level Design Book 逐章学习记录/14-循环结构：空间层级、叙事可信度与多人路线|逐章学习 14：循环结构]]：直接学习 Circulation；区分建筑中的主次 / 公私 / 水平垂直与游戏中的 diegetic / formal circulation，分析单线、三线、次级连接和 rotation，并用 *Gone Home* GDC 案例辨析拓扑、可用状态与非线性感受。
+- [[The Level Design Book 逐章学习记录/15-垂直结构：重力、楼层平面与上下行成本|逐章学习 15：垂直结构]]：直接学习 Verticality；分析重力与镜头前提、floor planes、上下行不对称、单向落差、Q3DM17 与手柄输入约束，并用 CS:GO GDC 案例辨析情境性高度交换。
 
-第二至第十三课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
+第二至第十五课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
 
 ## 历史备课参考，不计入学习进度
 
@@ -104,8 +106,8 @@
 
 - [ ] [Layout](https://book.leveldesignbook.com/process/layout)。（逐章学习材料已准备，待第十一课完成后学习）
 - [ ] [Flow](https://book.leveldesignbook.com/process/layout/flow)。（逐章学习材料已准备，待第十二课完成后学习）
-- [ ] [Circulation](https://book.leveldesignbook.com/process/layout/flow/circulation)。（已有提炼，待学习）
-- [ ] [Verticality](https://book.leveldesignbook.com/process/layout/flow/verticality)。（已有提炼，待学习）
+- [ ] [Circulation](https://book.leveldesignbook.com/process/layout/flow/circulation)。（逐章学习材料已准备，待第十三课完成后学习）
+- [ ] [Verticality](https://book.leveldesignbook.com/process/layout/flow/verticality)。（逐章学习材料已准备，待第十四课完成后学习；原页含多处 TODO）
 - [ ] [Critical path](https://book.leveldesignbook.com/process/layout/criticalpath)。（已有提炼，待学习）
 - [ ] [Parti](https://book.leveldesignbook.com/process/layout/parti)。（已有提炼，待学习）
 - [ ] [Typology](https://book.leveldesignbook.com/process/layout/typology)。（已有提炼，待学习）
