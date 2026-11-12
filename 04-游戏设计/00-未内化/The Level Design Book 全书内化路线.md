@@ -47,8 +47,10 @@
 - [[The Level Design Book 逐章学习记录/09-遭遇设计：战斗故事、立足点与策略空间|逐章学习 09：遭遇设计]]：直接学习 Encounter；区分 sequence / systemic / variety / tactics、战斗故事、三种立足点、敌人调色板和玩家策略，并保留 Puzzles 与 Arena design 缺口。
 - [[The Level Design Book 逐章学习记录/10-掩体：移动、视线、暴露与空间语义|逐章学习 10：掩体]]：直接学习 Cover；区分绕 / 贴 / 穿掩体的移动关系、八组形状变量、尺度与 AI 标记、摆放 / 角度、少掩体 / 无掩体和空间语义。
 - [[The Level Design Book 逐章学习记录/11-地图平衡：用途、成本、信息与感知公平|逐章学习 11：地图平衡]]：直接学习 Map balance；区分反制、支配策略、反馈循环、公平感和赛制语境，用用途 / 成本 / 信息分析领地、咽喉点、对称、视线和调参，并保留原页未完缺口。
+- [[The Level Design Book 逐章学习记录/12-布局：结构模型、空间关系与沟通图纸|逐章学习 12：布局]]：直接学习 Layout；区分关卡整体结构与计划图，学习 flow / parti / typology、parti thumbnail、bubble diagram、floor plan 和 gameplay markup，并通过原书案例判断图纸、白盒与团队协作的边界。
+- [[The Level Design Book 逐章学习记录/13-流动：移动感受、欲望路径与路线结构|逐章学习 13：流动]]：直接学习 Flow；区分移动感受与心理学心流，学习速度、方向、寻路、尺度、verticality、desire line、critical path 与 circulation，并通过原书案例辨析高效路线和有目的阻力。
 
-第二至第十一课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
+第二至第十三课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
 
 ## 历史备课参考，不计入学习进度
 
@@ -100,8 +102,8 @@
 
 ### 3. 布局与空间结构
 
-- [ ] [Layout](https://book.leveldesignbook.com/process/layout)。（已有提炼，待学习）
-- [ ] [Flow](https://book.leveldesignbook.com/process/layout/flow)。（已有提炼，待学习）
+- [ ] [Layout](https://book.leveldesignbook.com/process/layout)。（逐章学习材料已准备，待第十一课完成后学习）
+- [ ] [Flow](https://book.leveldesignbook.com/process/layout/flow)。（逐章学习材料已准备，待第十二课完成后学习）
 - [ ] [Circulation](https://book.leveldesignbook.com/process/layout/flow/circulation)。（已有提炼，待学习）
 - [ ] [Verticality](https://book.leveldesignbook.com/process/layout/flow/verticality)。（已有提炼，待学习）
 - [ ] [Critical path](https://book.leveldesignbook.com/process/layout/criticalpath)。（已有提炼，待学习）
