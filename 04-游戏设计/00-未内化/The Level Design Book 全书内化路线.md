@@ -6,7 +6,7 @@
 
 目标不是把全书翻译或压缩成摘要，而是逐步把其中值得保留的知识转化为子健能够复述、辨析、用于分析游戏并投入设计实践的能力。
 
-学习顺序以原书章节为主，不再默认拿《麦琪的花园》或子健已有项目替代学习。原书案例、作者推荐资料、商业游戏观察和独立小练习用于帮助理解；只有子健明确提出时，才把已经理解的知识迁移到现有项目。
+学习顺序严格以原书章节为主。当前学习阶段不使用《麦琪的花园》或子健其他现有项目的经验、素材和既有结论；只使用原书案例、可核外部来源、已发行商业作品和全新独立练习。只有完成对应章节的复述、辨析与独立练习后，并且由子健另行明确提出，才讨论把已经形成的个人判断迁移到现有项目；这种迁移不计作本书学习证据。
 
 根据 2026-11-13 的官方 [`llms.txt`](https://book.leveldesignbook.com/llms.txt) 索引，网站共有 94 个 Markdown 入口，其中 21 个入口明确位于 `stub`、`unfinished` 或尚未完成的导航路径。逐项规范化 URL 后，本路线覆盖 94 / 94 个入口；网站仍在持续更新，因此这里记录的是当前快照，不假装存在一个永远不变的“读完版本”。
 
@@ -58,8 +58,9 @@
 - [[The Level Design Book 逐章学习记录/20-白盒：可玩草稿、建造方法与迭代证据|逐章学习 20：白盒]]：直接学习 Blockout；把白盒作为低成本可玩实验，比较五种建造方式与五步迭代流程，用原书反例判断测试问题所需的原型保真度，并以 Shaver GDC 补充可行动信息与行为证据。
 - [[The Level Design Book 逐章学习记录/21-体量：空间功能、形体层级与可读性|逐章学习 21：体量]]：直接学习 Massing；用 program 连接功能与形体，区分 dimensional / additive / subtractive、articulation / continuity、hierarchy 与 readability，并保留原页游戏案例、比例、厚度和转角的未完成边界。
 - [[The Level Design Book 逐章学习记录/22-景观：地形流动、路径拓扑与生态生产|逐章学习 22：景观]]：直接学习 Landscape；把 topography 连接到 flow 与体验目标，学习四阶段地形流程、地形拓扑、路径和植被围合，并以 Nagrand / *Alba* 原书转引案例分析协作与工具成本。
+- [[The Level Design Book 逐章学习记录/23-空间构图：三维层级、视线机会与截图谬误|逐章学习 23：空间构图]]：直接学习 Composition；区分 spatial / shot composition，用局部反差、地标、sightline、vista 与 approach 分析三维空间层级，并把 leading lines 争议改写为可由多入口真实游玩推翻的预测。
 
-第二至第二十二课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
+第二至第二十三课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
 
 ## 历史备课参考，不计入学习进度
 
@@ -125,7 +126,7 @@
 - [ ] [Blockout](https://book.leveldesignbook.com/process/blockout)。（逐章学习材料已准备，待第十九课完成后学习）
 - [ ] [Massing](https://book.leveldesignbook.com/process/blockout/massing)。（逐章学习材料已准备，待第二十课完成后学习；页面含游戏案例 TODO 与多个草稿段落）
 - [ ] [Landscape](https://book.leveldesignbook.com/process/blockout/massing/landscape)。（逐章学习材料已准备，待第二十一课完成后学习；页面含多处短句草稿与 TODO）
-- [ ] [Composition](https://book.leveldesignbook.com/process/blockout/massing/composition)。（已有提炼，待学习；页面含 TODO）
+- [ ] [Composition](https://book.leveldesignbook.com/process/blockout/massing/composition)。（逐章学习材料已准备，待第二十二课完成后学习；Landmark、Saliency、Vista 与 Approach 含明显 TODO，leading lines 的强概率断言缺少研究细节）
 - [ ] [Prospect-refuge](https://book.leveldesignbook.com/process/blockout/massing/prospect-refuge)。（已有提炼，待学习；页面含 TODO）
 - [ ] [Metrics](https://book.leveldesignbook.com/process/blockout/metrics)。（已有提炼，待学习）
 - [ ] [Modular kit design](https://book.leveldesignbook.com/process/blockout/metrics/modular)。（已有提炼，待学习；页面含 TODO）
