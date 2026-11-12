@@ -53,8 +53,10 @@
 - [[The Level Design Book 逐章学习记录/15-垂直结构：重力、楼层平面与上下行成本|逐章学习 15：垂直结构]]：直接学习 Verticality；分析重力与镜头前提、floor planes、上下行不对称、单向落差、Q3DM17 与手柄输入约束，并用 CS:GO GDC 案例辨析情境性高度交换。
 - [[The Level Design Book 逐章学习记录/16-关键路径：理想流程、范围取舍与空间人工感|逐章学习 16：关键路径]]：直接学习 Critical path；区分必经状态、理想主路、玩家轨迹与速通路线，用路径沟通节奏和范围，并通过 GoldenEye、Deathloop 与 Evan Hill 案例辨析侧区价值和空间人工感。
 - [[The Level Design Book 逐章学习记录/17-Parti：核心空间命题与缩略图探索|逐章学习 17：Parti]]：直接学习 Parti 与 Layout 的 parti thumbnails；用一句话和简图压缩核心结构，区分体验目标、parti、typology、bubble diagram 与详细布局，并用 *Gone Home* GDC 案例检查核心关系怎样支持体验。
+- [[The Level Design Book 逐章学习记录/18-空间类型：抽象模式、共享词汇与分类陷阱|逐章学习 18：空间类型]]：直接学习 Typology；区分 corridor、switchback、combat bowl、arena / POI、hub-and-spoke 与 loopback，保留原页多人类型和多个 level typology 尚未完成的缺口，并把分类当作可被行为证据推翻的分析假设。
+- [[The Level Design Book 逐章学习记录/19-门槛：阻断方向、锁钥记忆与捷径改写|逐章学习 19：门槛]]：直接学习 Gates；区分 strictness、direction、lock-and-key 与 shortcut，用开启前后状态图分析 flow、记忆与回返成本，并以 Shaver GDC、`The Door Problem` 和 `Code Judo` 核对可读性与生产边界。
 
-第二至第十七课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
+第二至第十九课只是提前备课，必须等前置课程由子健完成复述、辨析和独立练习后再进入。当前实际进度仍是第一课，尚未内化。
 
 ## 历史备课参考，不计入学习进度
 
@@ -112,8 +114,8 @@
 - [ ] [Verticality](https://book.leveldesignbook.com/process/layout/flow/verticality)。（逐章学习材料已准备，待第十四课完成后学习；原页含多处 TODO）
 - [ ] [Critical path](https://book.leveldesignbook.com/process/layout/criticalpath)。（逐章学习材料已准备，待第十五课完成后学习）
 - [ ] [Parti](https://book.leveldesignbook.com/process/layout/parti)。（逐章学习材料已准备，待第十六课完成后学习；专页正文很短）
-- [ ] [Typology](https://book.leveldesignbook.com/process/layout/typology)。（已有提炼，待学习）
-- [ ] [Gates](https://book.leveldesignbook.com/process/layout/typology/gates)。（已有提炼，待学习）
+- [ ] [Typology](https://book.leveldesignbook.com/process/layout/typology)。（逐章学习材料已准备，待第十七课完成后学习；原页含多个半句、标题与 TODO）
+- [ ] [Gates](https://book.leveldesignbook.com/process/layout/typology/gates)。（逐章学习材料已准备，待第十八课完成后学习）
 
 ### 4. 白盒、尺度、引导与测试
 

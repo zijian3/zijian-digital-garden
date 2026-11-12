@@ -86,6 +86,8 @@
 - [[The Level Design Book 逐章学习记录/15-垂直结构：重力、楼层平面与上下行成本|逐章学习 15：垂直结构]]：直接学习原书 Verticality，分析重力 / 镜头前提、floor planes、上下行不对称、单向落差与输入限制，并用 CS:GO GDC 案例核对情境性高度的收益和成本；待第十四课完成后解锁。
 - [[The Level Design Book 逐章学习记录/16-关键路径：理想流程、范围取舍与空间人工感|逐章学习 16：关键路径]]：直接学习原书 Critical path，区分必经状态、理想主路、玩家轨迹与速通路线，把路径用于节奏和范围判断，同时辨析 GoldenEye、Deathloop 与“空间人工感”；待第十五课完成后解锁。
 - [[The Level Design Book 逐章学习记录/17-Parti：核心空间命题与缩略图探索|逐章学习 17：Parti]]：直接学习原书 Parti 与 Layout 的缩略图方法，用一句话和简图压缩核心空间命题，区分体验目标、类型、气泡图与详细布局，并用 *Gone Home* GDC 案例检查结构关系；待第十六课完成后解锁。
+- [[The Level Design Book 逐章学习记录/18-空间类型：抽象模式、共享词汇与分类陷阱|逐章学习 18：空间类型]]：直接学习原书 Typology，区分单区与多区类型、抽象尺度、共享词汇和分类陷阱，明确保留原页大量标题 / TODO 缺口，并用 *Gone Home* GDC 案例检查多尺度分类；待第十七课完成后解锁。
+- [[The Level Design Book 逐章学习记录/19-门槛：阻断方向、锁钥记忆与捷径改写|逐章学习 19：门槛]]：直接学习原书 Gates，区分 hard / soft / hidden exit、forward / backward、lock-and-key 与 shortcut，并用 Shaver GDC 和一线开发文章补充可读性与跨系统成本；待第十八课完成后解锁。
 - [[The Level Design Book 全书内化路线|The Level Design Book 全书内化路线]]：覆盖官方索引全部入口的长期学习地图，区分核心方法、案例、练习、参考资料和未完成页面。
 
 当前实际进度是第一课“学习中，尚未内化”；第二至第十七课只是备课完成。没有经过子健自己的复述、案例辨析和独立练习，不得勾选。
