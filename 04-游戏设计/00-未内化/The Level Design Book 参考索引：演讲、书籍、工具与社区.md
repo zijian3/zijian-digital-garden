@@ -24,9 +24,10 @@
 - Evan Hill，[Interactive Pacing from the Museum Flashback in The Last of Us Part II](https://www.youtube.com/watch?v=bE_WP56XUF4)，GDC 2022 Game Narrative Summit。已核对官方视频与自动转写；关注线性关卡怎样把停留时长交给玩家，以及焦点、可见选项、延长回应和可错过惊喜的分层。
 - Evan Hill，[Designing the Museum Flashback: The Last of Us Part II](https://www.youtube.com/watch?v=4vQ_HGUtZmk)，GDC 2022 Level Design Summit。已核对官方视频、章节与自动转写；关注从体验目标、三幕构成到约 2-3 周整体测试节奏和局部回炉的生产过程。
 - Peter Field，[Spatial Communication in Level Design](https://www.youtube.com/watch?v=AKeUZVikPV8)，Develop Digital 2020。已核对讲者上传视频、章节与自动转写；关注遮挡与新视角、可供性、空间词汇、问题—解法顺序、pinch point 和回返关系。不是 GDC 演讲。
+- Steve Lee，[An Approach to Holistic Level Design](https://www.youtube.com/watch?v=CpOoTAVeEcU)，GDC 2017。已核对 GDC 公开视频、章节与自动转写中的 00:00-24:44；关注可供性、可能性空间、信息显隐、选择—动机—信息—时间和观察—计划—执行循环。其沉浸式模拟立场需要结合具体类型判断。
 - Simon-Albert Boudreault，[Just Me & My Pitch: The Confused Art of Showing a Layout](https://gdcvault.com/play/1027998/Level-Design-Summit-Just-Me)，GDC 2022。关注布局迭代与设计会议表达。
 - Joel Burgess、Nathan Purkeypile，[Modular Level Design of Fallout 4](https://www.youtube.com/watch?v=QBAM27YbKZg)，GDC 2016。书中特别标记的模块化套件入门。
-- Brendon Chung，[Wayfinding and Storytelling](https://gdcvault.com/play/1022117/Level-Design-in-a-Day)，GDC 2015。关注寻路、叙事与流动。
+- Brendon Chung，[Wayfinding and Storytelling](https://gdcvault.com/play/1022117/Level-Design-in-a-Day)，GDC 2015。已核对 GDC Vault 的讲者、公司、年份和官方简介；本书提醒该演讲大量依赖视频、slides 不适合单独阅读。本轮尚未取得可靠转写，只保留为后续学习入口。
 - Scott Rogers，[Everything I Learned About Level Design I Learned from Disneyland](https://gdcvault.com/play/1305/Everything-I-Learned-About-Level)，GDC 2009。影响很大，但应与书中的 [[案例不是答案：怎样研究关卡与迁移结论#4. Disneyland：成功形式不能脱离政治和受众|Disneyland 批评]] 对读。
 
 ### 战斗、遭遇与数值调试
@@ -49,6 +50,7 @@
 - Christopher Totten，*An Architectural Approach to Level Design*（2014）：建筑概念与关卡设计的综合教材，理论取向较强。
 - Christopher Totten 编，*Level Design: Processes and Experiences*（2017）：多作者、多语境案例集，适合看领域差异，不适合作为单一路线。
 - Anna Anthropy、Naomi Clark，*A Game Design Vocabulary*（2014）：通用游戏设计语言和 2D 关卡内容。
+- Don Norman，*The Design of Everyday Things*（修订版 2013）：Steve Lee 用它引出“形式怎样传达使用方式”的可供性问题；当前只核对了演讲中的推荐和门把手案例，尚未核对原书具体章节与术语演变。
 - Sjoerd “Hourences” De Jong，*Hows and Whys of Level Design*（2008）：行业 3D 关卡经验，部分工具与观念已老化。
 - Max Pears，*Let's Design: Combat*（2020）：遭遇设计图解，默认了较具体的军事射击类型。
 
@@ -73,7 +75,7 @@
 | 能力 | 先看演讲 | 先看书 |
 | --- | --- | --- |
 | 空间结构 | Fallout 4 模块化、Hitman 非线性、Spatial Communication | Ching、Totten、A Pattern Language |
-| 引导 | Spatial Communication、Wayfinding and Storytelling、Hitman Guiding | Totten、A Game Design Vocabulary |
+| 引导 | Spatial Communication、An Approach to Holistic Level Design、Wayfinding and Storytelling、Hitman Guiding | Totten、A Game Design Vocabulary、The Design of Everyday Things（待核原书） |
 | 关卡节奏 | Museum Flashback 两场演讲、Mooncrash、Creating Conflict | Level Design: Processes and Experiences；Araki 仅作待核跨领域补充 |
 | 怪物行为 | Creating Conflict，并结合 Game AI 专门资料 | 本书附录没有足够覆盖，不能只靠关卡书 |
 | 怪物技能 | Halo 3 Design in Detail、Creating Conflict | Let's Design: Combat |
