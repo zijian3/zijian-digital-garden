@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "position": {
-    "path": "书架/The Level Design Book/双语正文/002-introduction.md",
-    "id": "ldb-introduction-0001",
+    "path": "书架/The Level Design Book/双语正文/001-master.md",
+    "id": "ldb-master-0001",
     "startLine": 12
   },
   "furthest": {
     "path": "书架/The Level Design Book/双语正文/002-introduction.md",
-    "id": "dc0ecbb37750e608-0",
-    "startLine": 6
+    "id": "ldb-introduction-0001",
+    "startLine": 12
   },
   "threadId": "",
   "instructionHash": "",
@@ -16,5 +16,5 @@
   "records": [],
   "draft": "",
   "readingMap": "",
-  "sourceFingerprint": "a3c90b3727d84215af11de559b2c7a085b23f9de6f68e2affd5085e7fe6b3ee6"
+  "sourceFingerprint": "030e56e052ed020cadf1f85efcb674c0a70862e5f4ba202401308c79563268ce"
 }
