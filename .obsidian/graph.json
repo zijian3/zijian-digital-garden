@@ -1,12 +1,27 @@
 {
   "collapse-filter": false,
-  "search": "",
+  "search": "(path:/^知识库\\/[^\\/]+\\.md$/ OR path:/^texts\\/[^\\/]+\\/translation\\/[^\\/]+\\.md$/) -file:/^(README|index|SUMMARY)(\\.md)?$/",
   "showTags": false,
-  "showAttachments": true,
-  "hideUnresolved": false,
-  "showOrphans": true,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": false,
   "collapse-color-groups": true,
-  "colorGroups": [],
+  "colorGroups": [
+    {
+      "query": "path:/^知识库\\/[^\\/]+\\.md$/",
+      "color": {
+        "a": 1,
+        "rgb": 5752709
+      }
+    },
+    {
+      "query": "path:/^texts\\/[^\\/]+\\/translation\\/[^\\/]+\\.md$/",
+      "color": {
+        "a": 1,
+        "rgb": 6990313
+      }
+    }
+  ],
   "collapse-display": true,
   "showArrow": false,
   "textFadeMultiplier": 0,

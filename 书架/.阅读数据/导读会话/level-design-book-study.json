@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "position": {
+    "path": "书架/01-书籍/The Level Design Book/资料/双语正文/001-master.md",
+    "id": "ldb-master-0001",
+    "startLine": 12
+  },
+  "furthest": {
+    "path": "书架/The Level Design Book/双语正文/002-introduction.md",
+    "id": "ldb-introduction-0001",
+    "startLine": 12
+  },
+  "threadId": "",
+  "instructionHash": "",
+  "messages": [],
+  "records": [],
+  "draft": "",
+  "readingMap": "",
+  "sourceFingerprint": "cd5c93f2e448ced5ff199c58af20447510f929e89662758134f97f0f4258e32f"
+}
