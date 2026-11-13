@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "position": {
-    "path": "书架/The Level Design Book/双语正文/001-master.md",
+    "path": "书架/01-书籍/The Level Design Book/资料/双语正文/001-master.md",
     "id": "ldb-master-0001",
     "startLine": 12
   },
@@ -16,5 +16,5 @@
   "records": [],
   "draft": "",
   "readingMap": "",
-  "sourceFingerprint": "030e56e052ed020cadf1f85efcb674c0a70862e5f4ba202401308c79563268ce"
+  "sourceFingerprint": "cd5c93f2e448ced5ff199c58af20447510f929e89662758134f97f0f4258e32f"
 }

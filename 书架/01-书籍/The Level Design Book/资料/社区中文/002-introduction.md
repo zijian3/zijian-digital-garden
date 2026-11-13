@@ -11,7 +11,7 @@ book_id: level-design-book-study
 
 
 
-![[书架/01-书籍/The Level Design Book/附件/493f63c97a9c718164ba98dd.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/493f63c97a9c718164ba98dd.png]]
 
 
 
@@ -49,7 +49,7 @@ _关卡策划历史的更多信息见_ [_关卡设计的历史_](culture/history
 
 
 
-![[书架/01-书籍/The Level Design Book/附件/c9c11d7e587d87f25d0dfab4.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/c9c11d7e587d87f25d0dfab4.png]]
 
 
 
@@ -76,7 +76,7 @@ _关卡策划历史的更多信息见_ [_关卡设计的历史_](culture/history
 
 
 
-![[书架/01-书籍/The Level Design Book/附件/6d43059fa53d07606d24323e.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/6d43059fa53d07606d24323e.png]]
 
 
 
@@ -98,7 +98,7 @@ _关卡策划历史的更多信息见_ [_关卡设计的历史_](culture/history
 
 
 
-![[书架/01-书籍/The Level Design Book/附件/f831a0c3fb4ae5136e23f97d.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/f831a0c3fb4ae5136e23f97d.png]]
 
 
 
@@ -128,7 +128,7 @@ _不知道要做什么？请参阅我们建议的_[_项目列表_](learning/proj
 
 
 
-![[书架/01-书籍/The Level Design Book/附件/031b6f8ab5fabb06810c793e.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/031b6f8ab5fabb06810c793e.png]]
 
 
 
@@ -152,7 +152,7 @@ _不知道要做什么？请参阅我们建议的_[_项目列表_](learning/proj
 
 
 
-![[书架/01-书籍/The Level Design Book/附件/08b7bfa00d98f2b4723e2027.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/08b7bfa00d98f2b4723e2027.png]]
 
 
 
@@ -174,7 +174,7 @@ _不知道要做什么？请参阅我们建议的_[_项目列表_](learning/proj
 
 
 
-![[书架/01-书籍/The Level Design Book/附件/24fe56b5a4e0aca8ba650f70.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/24fe56b5a4e0aca8ba650f70.png]]
 
 
 
@@ -196,7 +196,7 @@ _不知道要做什么？请参阅我们建议的_[_项目列表_](learning/proj
 
 
 
-![[书架/01-书籍/The Level Design Book/附件/50c6465043d9b5d2dccc6b3f.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/50c6465043d9b5d2dccc6b3f.png]]
 
 
 
@@ -224,7 +224,7 @@ _不知道要做什么？请参阅我们建议的_[_项目列表_](learning/proj
 
 
 
-![[书架/01-书籍/The Level Design Book/附件/76701a44497ea54452414e4c.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/76701a44497ea54452414e4c.png]]
 
 
 

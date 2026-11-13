@@ -25,7 +25,7 @@ What is a level, what is level design, and how to use this book
 
 <!-- id: ldb-introduction-0004 -->
 
-![[书架/01-书籍/The Level Design Book/附件/3e21a7c563236ac181c3be88.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/3e21a7c563236ac181c3be88.jpg]]
 
 
 
@@ -103,7 +103,7 @@ This book is still useful for sidescrolling platformers, top-down strategy games
 
 <!-- id: ldb-introduction-0016 -->
 
-![[书架/01-书籍/The Level Design Book/附件/6754182812eeae5abd118b31.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/6754182812eeae5abd118b31.jpg]]
 
 *"island arrival" blockout development screenshot by Em Schatz for Uncharted 4*
 
@@ -148,7 +148,7 @@ In this book we emphasize the *formal industrial* "Level Design" for learning pu
 
 <!-- id: ldb-introduction-0023 -->
 
-![[书架/01-书籍/The Level Design Book/附件/edc5f67eef9581f6f7cf1ad9.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/edc5f67eef9581f6f7cf1ad9.jpg]]
 
 *diagram comparing "Level Design" vs "level design" vs "environment art", using process images of Gallente Research Facility from Dust 514*
 
@@ -186,7 +186,7 @@ But for player-heavy system-heavy games with lots of space, world design offers 
 
 <!-- id: ldb-introduction-0029 -->
 
-![[书架/01-书籍/The Level Design Book/附件/4dd0785c83c5e983eb40b8e0.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/4dd0785c83c5e983eb40b8e0.jpg]]
 
 *in "Pleasant Park" in Fortnite, the individual room layout of each house matters less than the overall shape of the neighborhood*
 
@@ -242,7 +242,7 @@ But it's not a big deal. Use these words interchangeably.
 
 <!-- id: ldb-introduction-0038 -->
 
-![[书架/01-书籍/The Level Design Book/附件/4b3745c9da8c8ed395bb89cb.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/4b3745c9da8c8ed395bb89cb.jpg]]
 
 *screenshot of start hub in Quake 1 mod Arcane Dimensions, by Simon "sock" O'Callaghan et al *
 
@@ -280,7 +280,7 @@ Level designers often lack language for discussing shape and volume, and benefit
 
 <!-- id: ldb-introduction-0044 -->
 
-![[书架/01-书籍/The Level Design Book/附件/6510edb23be7b7279cd08c35.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/6510edb23be7b7279cd08c35.png]]
 
 *Various daylighting strategies used in architecture, by Francis Ching from "Form, Space, and Order"*
 
@@ -312,7 +312,7 @@ Avoid the lure of simplistic dos-and-don'ts. Levels are more than collections of
 
 <!-- id: ldb-introduction-0049 -->
 
-![[书架/01-书籍/The Level Design Book/附件/e4a7a4b4e355ee3a6765a1f2.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/e4a7a4b4e355ee3a6765a1f2.png]]
 
 *still from "An Approach to Holistic Level Design" by Steve Lee at GDC 2017*
 
@@ -344,7 +344,7 @@ Unattributed book text (and unattributed images / content) are [licensed](https:
 
 <!-- id: ldb-introduction-0054 -->
 
-![[书架/01-书籍/The Level Design Book/附件/878fa90416e6fa5d6e76fc77.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/878fa90416e6fa5d6e76fc77.png]]
 
 *all unattributed text and images are licensed under CC-BY-NC-SA 4.0*
 
@@ -394,7 +394,7 @@ There's also an appendix, featuring a [**Tools** ](https://book.leveldesignbook.
 
 <!-- id: ldb-introduction-0062 -->
 
-![[书架/01-书籍/The Level Design Book/附件/e80a697ef4337e4144f9a844.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/e80a697ef4337e4144f9a844.jpg]]
 
 *editor screenshot of an early open world blockout for Alba, by ustwo Games; image by Jessie Van Aelst*
 

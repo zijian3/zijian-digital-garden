@@ -82,7 +82,7 @@ book_id: level-design-book-study
 
 
 
-![[书架/01-书籍/The Level Design Book/附件/d77f41768c0bbc50f9adc70c.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/d77f41768c0bbc50f9adc70c.png]]
 
 
 
@@ -104,7 +104,7 @@ book_id: level-design-book-study
 
 
 
-![[书架/01-书籍/The Level Design Book/附件/93c00a6a84cecb5485fc6119.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/93c00a6a84cecb5485fc6119.png]]
 
 
 
@@ -126,7 +126,7 @@ _要搭建内部使用的测试关卡，更多信息见_[_关卡体验参数_](.
 
 
 
-![[书架/01-书籍/The Level Design Book/附件/153f162f35d4eae62726b123.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/153f162f35d4eae62726b123.png]]
 
 
 
@@ -150,7 +150,7 @@ _要搭建内部使用的测试关卡，更多信息见_[_关卡体验参数_](.
 
 
 
-![[书架/01-书籍/The Level Design Book/附件/acf58098ff17b963f0139a50.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/acf58098ff17b963f0139a50.png]]
 
 
 
@@ -215,7 +215,7 @@ _「玩家应该享受非线性流程」_ 侧重于抽象结构；这与普通�
 
 
 
-![[书架/01-书籍/The Level Design Book/附件/1dd9ce9e8b09a3d6eb757e8c.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/1dd9ce9e8b09a3d6eb757e8c.png]]
 
 
 

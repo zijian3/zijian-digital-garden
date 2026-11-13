@@ -193,7 +193,7 @@ Do not design for the genre, do not sleepwalk into familiar patterns. Instead, d
 
 <!-- id: ldb-process--preproduction-0029 -->
 
-![[书架/01-书籍/The Level Design Book/附件/eadd5c6accd62ec3341991d6.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/eadd5c6accd62ec3341991d6.png]]
 
 *a page from the Super Mario 64 game manual, detailing various actions and mechanics*
 
@@ -225,7 +225,7 @@ You might have to throwaway or redo levels, maybe even multiple times! It's OK. 
 
 <!-- id: ldb-process--preproduction-0034 -->
 
-![[书架/01-书籍/The Level Design Book/附件/b29622917789e6e4dc5e2461.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/b29622917789e6e4dc5e2461.jpg]]
 
 *early design document for Donkey Kong (1981) showing mechanics, controls, and flow; by Shigeru Miyamoto (via Twitter)*
 
@@ -257,7 +257,7 @@ These simple playground-style debug levels are vital for testing game mechanics 
 
 <!-- id: ldb-process--preproduction-0039 -->
 
-![[书架/01-书籍/The Level Design Book/附件/08ffe025079907e0e4756113.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/08ffe025079907e0e4756113.jpg]]
 
 *actual internal developer metrics blockout test maps "K\_Test2" and "I\_TestM" from a French version of The Legend of Zelda: The Wind Waker, screenshots by Dark Linkaël (via tcrf.net)*
 
@@ -289,7 +289,7 @@ Modern game developers today rarely use big "GDDs" (game design documents) nor b
 
 <div data-full-width="false">
 
-![[书架/01-书籍/The Level Design Book/附件/97f10b1a1768a901b3b1ea61.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/97f10b1a1768a901b3b1ea61.jpg]]
 
 
 
@@ -438,7 +438,7 @@ To help internalize these big design goals, title each pillar with a pithy phras
 
 <!-- id: ldb-process--preproduction-0065 -->
 
-![[书架/01-书籍/The Level Design Book/附件/0f99d020a0bccdb5bda152b3.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/0f99d020a0bccdb5bda152b3.jpg]]
 
 *core experience goals / "pillars" for God of War (2018), presented by SIE Santa Monica Studio*
 

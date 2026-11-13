@@ -194,7 +194,7 @@ translation_source: AI 初译或助手校译，社区译文仅作对照
 
 <!-- id: ldb-process--preproduction-0029 -->
 
-![[书架/01-书籍/The Level Design Book/附件/eadd5c6accd62ec3341991d6.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/eadd5c6accd62ec3341991d6.png]]
 
 *《超级马力欧64》游戏手册中的一页，详细介绍了各种动作和机制*
 
@@ -226,7 +226,7 @@ translation_source: AI 初译或助手校译，社区译文仅作对照
 
 <!-- id: ldb-process--preproduction-0034 -->
 
-![[书架/01-书籍/The Level Design Book/附件/b29622917789e6e4dc5e2461.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/b29622917789e6e4dc5e2461.jpg]]
 
 *《大金刚》（1981）的早期设计文档，展示了机制、操作方式和流程；作者：宫本茂（转引自 Twitter）*
 
@@ -258,7 +258,7 @@ translation_source: AI 初译或助手校译，社区译文仅作对照
 
 <!-- id: ldb-process--preproduction-0039 -->
 
-![[书架/01-书籍/The Level Design Book/附件/08ffe025079907e0e4756113.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/08ffe025079907e0e4756113.jpg]]
 
 *法语版《塞尔达传说：风之杖》中开发团队实际使用的内部尺度参数白盒测试地图“K\_Test2”和“I\_TestM”，截图由 Dark Linkaël 提供（经由 tcrf.net）*
 
@@ -290,7 +290,7 @@ translation_source: AI 初译或助手校译，社区译文仅作对照
 
 <div data-full-width="false">
 
-![[书架/01-书籍/The Level Design Book/附件/97f10b1a1768a901b3b1ea61.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/97f10b1a1768a901b3b1ea61.jpg]]
 
 
 
@@ -439,7 +439,7 @@ Reuben Games 旗下游戏 [《Dead Static Drive》](https://www.deadstaticdrive.
 
 <!-- id: ldb-process--preproduction-0065 -->
 
-![[书架/01-书籍/The Level Design Book/附件/0f99d020a0bccdb5bda152b3.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/0f99d020a0bccdb5bda152b3.jpg]]
 
 *《战神》（2018）的核心体验目标 / “支柱”，由索尼互动娱乐圣莫妮卡工作室展示*
 

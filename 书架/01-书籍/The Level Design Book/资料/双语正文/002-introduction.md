@@ -55,7 +55,7 @@ What is a level, what is level design, and how to use this book
 
 **English**
 
-![[书架/01-书籍/The Level Design Book/附件/3e21a7c563236ac181c3be88.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/3e21a7c563236ac181c3be88.jpg]]
 
 
 
@@ -63,7 +63,7 @@ diagram of a basketball court superimposed on overview of Blood Gulch (Halo 1), 
 
 **中文（AI 初译）**
 
-![[书架/01-书籍/The Level Design Book/附件/3e21a7c563236ac181c3be88.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/3e21a7c563236ac181c3be88.jpg]]
 
 
 
@@ -235,13 +235,13 @@ This book is still useful for sidescrolling platformers, top-down strategy games
 
 **English**
 
-![[书架/01-书籍/The Level Design Book/附件/6754182812eeae5abd118b31.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/6754182812eeae5abd118b31.jpg]]
 
 *"island arrival" blockout development screenshot by Em Schatz for Uncharted 4*
 
 **中文（AI 初译）**
 
-![[书架/01-书籍/The Level Design Book/附件/6754182812eeae5abd118b31.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/6754182812eeae5abd118b31.jpg]]
 
 *《神秘海域4》“登岛”（island arrival）场景的白盒开发截图，作者：Em Schatz*
 
@@ -339,13 +339,13 @@ In this book we emphasize the *formal industrial* "Level Design" for learning pu
 
 **English**
 
-![[书架/01-书籍/The Level Design Book/附件/edc5f67eef9581f6f7cf1ad9.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/edc5f67eef9581f6f7cf1ad9.jpg]]
 
 *diagram comparing "Level Design" vs "level design" vs "environment art", using process images of Gallente Research Facility from Dust 514*
 
 **中文（AI 初译）**
 
-![[书架/01-书籍/The Level Design Book/附件/edc5f67eef9581f6f7cf1ad9.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/edc5f67eef9581f6f7cf1ad9.jpg]]
 
 *对比“Level Design（狭义关卡设计）”“level design（广义关卡设计）”与“场景美术”的示意图，配图展示了《Dust 514》中盖伦特研究设施（Gallente Research Facility）的制作过程*
 
@@ -427,13 +427,13 @@ But for player-heavy system-heavy games with lots of space, world design offers 
 
 **English**
 
-![[书架/01-书籍/The Level Design Book/附件/4dd0785c83c5e983eb40b8e0.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/4dd0785c83c5e983eb40b8e0.jpg]]
 
 *in "Pleasant Park" in Fortnite, the individual room layout of each house matters less than the overall shape of the neighborhood*
 
 **中文（AI 初译）**
 
-![[书架/01-书籍/The Level Design Book/附件/4dd0785c83c5e983eb40b8e0.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/4dd0785c83c5e983eb40b8e0.jpg]]
 
 *在《堡垒之夜》的“欢乐公园”中，每栋房屋内部的房间布局，不如整个街区的整体形态重要*
 
@@ -557,13 +557,13 @@ But it's not a big deal. Use these words interchangeably.
 
 **English**
 
-![[书架/01-书籍/The Level Design Book/附件/4b3745c9da8c8ed395bb89cb.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/4b3745c9da8c8ed395bb89cb.jpg]]
 
 *screenshot of start hub in Quake 1 mod Arcane Dimensions, by Simon "sock" O'Callaghan et al *
 
 **中文（AI 初译）**
 
-![[书架/01-书籍/The Level Design Book/附件/4b3745c9da8c8ed395bb89cb.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/4b3745c9da8c8ed395bb89cb.jpg]]
 
 *《雷神之锤 1》模组 Arcane Dimensions 的起始枢纽区截图，由 Simon "sock" O'Callaghan 等人制作*
 
@@ -645,13 +645,13 @@ Level designers often lack language for discussing shape and volume, and benefit
 
 **English**
 
-![[书架/01-书籍/The Level Design Book/附件/6510edb23be7b7279cd08c35.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/6510edb23be7b7279cd08c35.png]]
 
 *Various daylighting strategies used in architecture, by Francis Ching from "Form, Space, and Order"*
 
 **中文（AI 初译）**
 
-![[书架/01-书籍/The Level Design Book/附件/6510edb23be7b7279cd08c35.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/6510edb23be7b7279cd08c35.png]]
 
 *建筑中采用的各种自然采光策略，出自 Francis Ching 的《形式、空间和秩序》*
 
@@ -719,13 +719,13 @@ Avoid the lure of simplistic dos-and-don'ts. Levels are more than collections of
 
 **English**
 
-![[书架/01-书籍/The Level Design Book/附件/e4a7a4b4e355ee3a6765a1f2.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/e4a7a4b4e355ee3a6765a1f2.png]]
 
 *still from "An Approach to Holistic Level Design" by Steve Lee at GDC 2017*
 
 **中文（AI 初译）**
 
-![[书架/01-书籍/The Level Design Book/附件/e4a7a4b4e355ee3a6765a1f2.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/e4a7a4b4e355ee3a6765a1f2.png]]
 
 *Steve Lee 在 GDC 2017 上的演讲《整体关卡设计方法》中的一帧画面*
 
@@ -793,13 +793,13 @@ Unattributed book text (and unattributed images / content) are [licensed](https:
 
 **English**
 
-![[书架/01-书籍/The Level Design Book/附件/878fa90416e6fa5d6e76fc77.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/878fa90416e6fa5d6e76fc77.png]]
 
 *all unattributed text and images are licensed under CC-BY-NC-SA 4.0*
 
 **中文（AI 初译）**
 
-![[书架/01-书籍/The Level Design Book/附件/878fa90416e6fa5d6e76fc77.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/878fa90416e6fa5d6e76fc77.png]]
 
 *所有未署名的文字和图片均采用 CC-BY-NC-SA 4.0 许可协议授权*
 
@@ -909,13 +909,13 @@ There's also an appendix, featuring a [**Tools** ](https://book.leveldesignbook.
 
 **English**
 
-![[书架/01-书籍/The Level Design Book/附件/e80a697ef4337e4144f9a844.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/e80a697ef4337e4144f9a844.jpg]]
 
 *editor screenshot of an early open world blockout for Alba, by ustwo Games; image by Jessie Van Aelst*
 
 **中文（AI 初译）**
 
-![[书架/01-书籍/The Level Design Book/附件/e80a697ef4337e4144f9a844.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/e80a697ef4337e4144f9a844.jpg]]
 
 *ustwo Games 开发的《Alba》早期开放世界白盒的编辑器截图；图片由 Jessie Van Aelst 提供*
 

@@ -22,7 +22,7 @@ book_id: level-design-book-study
 
 
 
-![[书架/01-书籍/The Level Design Book/附件/f4d8d24e1502a9f29abea799.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/f4d8d24e1502a9f29abea799.png]]
 
 
 
@@ -56,7 +56,7 @@ _有关概念规划的更多信息见_[_预制作_](pre_production/)
 
 
 
-![[书架/01-书籍/The Level Design Book/附件/ea5de0334e685961cb95ebe8.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/ea5de0334e685961cb95ebe8.png]]
 
 
 
@@ -82,7 +82,7 @@ _推荐修改的格斗游戏列表见_[_工具_](../appendix/tools.md)
 
 
 
-![[书架/01-书籍/The Level Design Book/附件/354c97565374595f465de121.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/354c97565374595f465de121.png]]
 
 
 
@@ -108,7 +108,7 @@ _视觉空间规划的更多信息见_[_绘制关卡草图_](layout/)
 
 
 
-![[书架/01-书籍/The Level Design Book/附件/d85d2b00fbc8a80d3251d1f3.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/d85d2b00fbc8a80d3251d1f3.png]]
 
 
 
@@ -132,7 +132,7 @@ _视觉空间规划的更多信息见_[_绘制关卡草图_](layout/)
 
 
 
-![[书架/01-书籍/The Level Design Book/附件/77269f2e32de8b77ba1fd403.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/77269f2e32de8b77ba1fd403.png]]
 
 
 
@@ -158,7 +158,7 @@ _使得关卡可玩的更多信息见_[_编写脚本_](scripting/)
 
 
 
-![[书架/01-书籍/The Level Design Book/附件/78b3e2ea3902a5dd16b77eaa.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/78b3e2ea3902a5dd16b77eaa.png]]
 
 
 
@@ -182,7 +182,7 @@ _光照设计的更多信息见_[_打光_](lighting/)
 
 
 
-![[书架/01-书籍/The Level Design Book/附件/9a5fcd40b2d6db9950e5c397.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/9a5fcd40b2d6db9950e5c397.png]]
 
 
 
@@ -206,7 +206,7 @@ _对关卡进行视觉包装的更多信息见_[_场景美术_](environment_art/
 
 
 
-![[书架/01-书籍/The Level Design Book/附件/d4e80f4c5d416ab7654eba60.webp]]
+![[书架/01-书籍/The Level Design Book/资料/附件/d4e80f4c5d416ab7654eba60.webp]]
 
 
 

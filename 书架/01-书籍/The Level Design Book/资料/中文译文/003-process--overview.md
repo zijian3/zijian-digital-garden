@@ -45,7 +45,7 @@ translation_source: AI 初译或助手校译，社区译文仅作对照
 
 <!-- id: ldb-process--overview-0006 -->
 
-![[书架/01-书籍/The Level Design Book/附件/00bebba7f3a1f8c7c6486fc8.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/00bebba7f3a1f8c7c6486fc8.jpg]]
 
 *Dave“DaveJ”Johnston 为《反恐精英 1.6》制作的 de\_dust 地图中的地下通道*
 
@@ -109,7 +109,7 @@ translation_source: AI 初译或助手校译，社区译文仅作对照
 
 <!-- id: ldb-process--overview-0016 -->
 
-![[书架/01-书籍/The Level Design Book/附件/1a3d516f24aa684afd5d3560.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/1a3d516f24aa684afd5d3560.jpg]]
 
 *《最后生还者》（顽皮狗）的内部规划看板照片，出自维多利亚和阿尔伯特博物馆的“电子游戏”展览*
 
@@ -153,7 +153,7 @@ translation_source: AI 初译或助手校译，社区译文仅作对照
 
 <!-- id: ldb-process--overview-0023 -->
 
-![[书架/01-书籍/The Level Design Book/附件/3308af44e5a9bfadbb105309.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/3308af44e5a9bfadbb105309.png]]
 
 *展示《战神》（2018）中女武神首领招式矩阵的分析表格，作者：Jason de Heras（来自 Twitter）*
 
@@ -197,7 +197,7 @@ translation_source: AI 初译或助手校译，社区译文仅作对照
 
 <!-- id: ldb-process--overview-0030 -->
 
-![[书架/01-书籍/The Level Design Book/附件/9f751eb812abd7aa45beb618.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/9f751eb812abd7aa45beb618.jpg]]
 
 *Robin Walker 为《军团要塞：经典》多人地图“Warpath”绘制的布局图*
 
@@ -241,7 +241,7 @@ translation_source: AI 初译或助手校译，社区译文仅作对照
 
 <!-- id: ldb-process--overview-0037 -->
 
-![[书架/01-书籍/The Level Design Book/附件/6754182812eeae5abd118b31.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/6754182812eeae5abd118b31.jpg]]
 
 *《神秘海域4》（顽皮狗）的悬崖关卡白盒截图，作者：Em Schatz*
 
@@ -285,7 +285,7 @@ translation_source: AI 初译或助手校译，社区译文仅作对照
 
 <!-- id: ldb-process--overview-0044 -->
 
-![[书架/01-书籍/The Level Design Book/附件/e5269bda62612df7a9c02fc1.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/e5269bda62612df7a9c02fc1.jpg]]
 
 *在《Gone Home》的早期版本中，门还不能正常运作……出自 Johnnemann Nordhagen 的博客文章《Code Judo》*
 
@@ -323,7 +323,7 @@ translation_source: AI 初译或助手校译，社区译文仅作对照
 
 <!-- id: ldb-process--overview-0050 -->
 
-![[书架/01-书籍/The Level Design Book/附件/813c88184716ead3996e08d3.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/813c88184716ead3996e08d3.jpg]]
 
 
 
@@ -363,7 +363,7 @@ translation_source: AI 初译或助手校译，社区译文仅作对照
 
 <!-- id: ldb-process--overview-0056 -->
 
-![[书架/01-书籍/The Level Design Book/附件/e6fc23b9c13e59852a84949e.gif]]
+![[书架/01-书籍/The Level Design Book/资料/附件/e6fc23b9c13e59852a84949e.gif]]
 
 *《狙击精英》中雪地军事码头关卡开发过程的 GIF 动画*
 

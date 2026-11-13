@@ -44,7 +44,7 @@ If you don't know where to start, try doing everything. With more experience, yo
 
 <!-- id: ldb-process--overview-0006 -->
 
-![[书架/01-书籍/The Level Design Book/附件/00bebba7f3a1f8c7c6486fc8.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/00bebba7f3a1f8c7c6486fc8.jpg]]
 
 *underpass in de\_dust by Dave "DaveJ" Johnston, for Counter-Strike 1.6*
 
@@ -108,7 +108,7 @@ Pre-production plans are usually text documents, boards with movable cards, and 
 
 <!-- id: ldb-process--overview-0016 -->
 
-![[书架/01-书籍/The Level Design Book/附件/1a3d516f24aa684afd5d3560.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/1a3d516f24aa684afd5d3560.jpg]]
 
 *photo of internal planning board for The Last Of Us (Naughty Dog), from "Videogames" at Victoria and Albert Museum*
 
@@ -152,7 +152,7 @@ If you're making a combat game from scratch, the fights won't "feel good" until 
 
 <!-- id: ldb-process--overview-0023 -->
 
-![[书架/01-书籍/The Level Design Book/附件/3308af44e5a9bfadbb105309.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/3308af44e5a9bfadbb105309.png]]
 
 *spreadsheet breakdown showing the moveset matrix for valkyrie bosses in God of War (2018), ​by Jason de Heras (via Twitter)*
 
@@ -196,7 +196,7 @@ Layout drawings are usually top-down 2D floor plans, but isometric / perspective
 
 <!-- id: ldb-process--overview-0030 -->
 
-![[书架/01-书籍/The Level Design Book/附件/9f751eb812abd7aa45beb618.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/9f751eb812abd7aa45beb618.jpg]]
 
 *layout drawing of multiplayer map "Warpath" for Team Fortress Classic, by Robin Walker*
 
@@ -240,7 +240,7 @@ Blockout files are playable game levels / scene files loaded into the game engin
 
 <!-- id: ldb-process--overview-0037 -->
 
-![[书架/01-书籍/The Level Design Book/附件/6754182812eeae5abd118b31.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/6754182812eeae5abd118b31.jpg]]
 
 *blockout screenshot for a cliff level in Uncharted 4 (Naughty Dog), by Em Schatz*
 
@@ -284,7 +284,7 @@ Level design culture tends to underappreciates scripters, yet scripting is what 
 
 <!-- id: ldb-process--overview-0044 -->
 
-![[书架/01-书籍/The Level Design Book/附件/e5269bda62612df7a9c02fc1.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/e5269bda62612df7a9c02fc1.jpg]]
 
 *in an early version of Gone Home, doors didn't quite work correctly... from blog post "Code Judo" by Johnnemann Nordhagen*
 
@@ -322,7 +322,7 @@ While the game industry usually treats lighting more as a decorative facet of en
 
 <!-- id: ldb-process--overview-0050 -->
 
-![[书架/01-书籍/The Level Design Book/附件/813c88184716ead3996e08d3.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/813c88184716ead3996e08d3.jpg]]
 
 
 
@@ -362,7 +362,7 @@ Many people think art passing is the "fun part." Beginners often rush too quickl
 
 <!-- id: ldb-process--overview-0056 -->
 
-![[书架/01-书籍/The Level Design Book/附件/e6fc23b9c13e59852a84949e.gif]]
+![[书架/01-书籍/The Level Design Book/资料/附件/e6fc23b9c13e59852a84949e.gif]]
 
 *animated GIF of development process for a snowy military dock level in Sniper Elite*
 

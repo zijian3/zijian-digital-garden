@@ -26,7 +26,7 @@ translation_source: AI 初译或助手校译，社区译文仅作对照
 
 <!-- id: ldb-introduction-0004 -->
 
-![[书架/01-书籍/The Level Design Book/附件/3e21a7c563236ac181c3be88.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/3e21a7c563236ac181c3be88.jpg]]
 
 
 
@@ -104,7 +104,7 @@ translation_source: AI 初译或助手校译，社区译文仅作对照
 
 <!-- id: ldb-introduction-0016 -->
 
-![[书架/01-书籍/The Level Design Book/附件/6754182812eeae5abd118b31.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/6754182812eeae5abd118b31.jpg]]
 
 *《神秘海域4》“登岛”（island arrival）场景的白盒开发截图，作者：Em Schatz*
 
@@ -149,7 +149,7 @@ translation_source: AI 初译或助手校译，社区译文仅作对照
 
 <!-- id: ldb-introduction-0023 -->
 
-![[书架/01-书籍/The Level Design Book/附件/edc5f67eef9581f6f7cf1ad9.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/edc5f67eef9581f6f7cf1ad9.jpg]]
 
 *对比“Level Design（狭义关卡设计）”“level design（广义关卡设计）”与“场景美术”的示意图，配图展示了《Dust 514》中盖伦特研究设施（Gallente Research Facility）的制作过程*
 
@@ -187,7 +187,7 @@ translation_source: AI 初译或助手校译，社区译文仅作对照
 
 <!-- id: ldb-introduction-0029 -->
 
-![[书架/01-书籍/The Level Design Book/附件/4dd0785c83c5e983eb40b8e0.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/4dd0785c83c5e983eb40b8e0.jpg]]
 
 *在《堡垒之夜》的“欢乐公园”中，每栋房屋内部的房间布局，不如整个街区的整体形态重要*
 
@@ -243,7 +243,7 @@ translation_source: AI 初译或助手校译，社区译文仅作对照
 
 <!-- id: ldb-introduction-0038 -->
 
-![[书架/01-书籍/The Level Design Book/附件/4b3745c9da8c8ed395bb89cb.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/4b3745c9da8c8ed395bb89cb.jpg]]
 
 *《雷神之锤 1》模组 Arcane Dimensions 的起始枢纽区截图，由 Simon "sock" O'Callaghan 等人制作*
 
@@ -281,7 +281,7 @@ translation_source: AI 初译或助手校译，社区译文仅作对照
 
 <!-- id: ldb-introduction-0044 -->
 
-![[书架/01-书籍/The Level Design Book/附件/6510edb23be7b7279cd08c35.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/6510edb23be7b7279cd08c35.png]]
 
 *建筑中采用的各种自然采光策略，出自 Francis Ching 的《形式、空间和秩序》*
 
@@ -313,7 +313,7 @@ translation_source: AI 初译或助手校译，社区译文仅作对照
 
 <!-- id: ldb-introduction-0049 -->
 
-![[书架/01-书籍/The Level Design Book/附件/e4a7a4b4e355ee3a6765a1f2.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/e4a7a4b4e355ee3a6765a1f2.png]]
 
 *Steve Lee 在 GDC 2017 上的演讲《整体关卡设计方法》中的一帧画面*
 
@@ -345,7 +345,7 @@ translation_source: AI 初译或助手校译，社区译文仅作对照
 
 <!-- id: ldb-introduction-0054 -->
 
-![[书架/01-书籍/The Level Design Book/附件/878fa90416e6fa5d6e76fc77.png]]
+![[书架/01-书籍/The Level Design Book/资料/附件/878fa90416e6fa5d6e76fc77.png]]
 
 *所有未署名的文字和图片均采用 CC-BY-NC-SA 4.0 许可协议授权*
 
@@ -395,7 +395,7 @@ translation_source: AI 初译或助手校译，社区译文仅作对照
 
 <!-- id: ldb-introduction-0062 -->
 
-![[书架/01-书籍/The Level Design Book/附件/e80a697ef4337e4144f9a844.jpg]]
+![[书架/01-书籍/The Level Design Book/资料/附件/e80a697ef4337e4144f9a844.jpg]]
 
 *ustwo Games 开发的《Alba》早期开放世界白盒的编辑器截图；图片由 Jessie Van Aelst 提供*
 
