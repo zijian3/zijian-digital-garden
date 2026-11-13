@@ -1,16 +1,16 @@
-# The Level Design Book 学习资料
+# The Level Design Book
 
-当前资料是围绕原书准备的双语摘录、解释、案例和练习，不是原著全文的双语镜像。全书学习路线分为 63 课，已备课 30 课；子健的实际进度仍在第一课。
+直接读原著的中英文对照，遇到不懂的段落再请读书助手解释。旧课程、课时路线和解锁要求已移除。
 
-- [[书架/书籍配置/The Level Design Book（双语学习资料）|本书导读配置与提示词]]。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 全书内化路线|全书学习路线与实际进度]]。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 中英双语学习说明|中英双语学习说明]]。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 双语术语表|双语术语表]]。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 参考索引：演讲、书籍、工具与社区|外部参考索引]]。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/01-导论与总流程|开始第一课]]；其他已备课章节位于同级的 `The Level Design Book 逐章学习记录` 目录。
+- [[书架/书籍配置/The Level Design Book（双语学习资料）|本书导读设置]]。
+- `双语正文`：可直接打开的完整中英对照 Markdown；插件支持左右或上下对照。
+- `英文原文`、`中文译文`：对应正文，保留稳定段落标识；中文明确标注 AI 初译或人工校译。
+- `社区译文对照`：保留对应仓库版本，不将社区译文的覆盖情况当成官网原文的覆盖情况。
+- `附件`：正文配图；`版本历史`：更新前版本；`待比较更新`：因本地编辑而未覆盖的上游候选。
+- [[书架/学习资料/The Level Design Book/The Level Design Book 双语术语表|术语参考]]：已有助手整理的工作词表，阅读中可继续核对。
 
-原书：[The Level Design Book](https://book.leveldesignbook.com/)。中文社区参考：[dyron503/the-level-design-book-zh](https://github.com/dyron503/the-level-design-book-zh)。来源覆盖调查见双语学习说明，不能将中文占位页算作已有译文。
+原著：[The Level Design Book](https://book.leveldesignbook.com/)。社区中文：[dyron503/the-level-design-book-zh](https://github.com/dyron503/the-level-design-book-zh)。原文与媒体版权归原作者及相应权利人；这里只保存在个人书库中，插件发行包不含书籍文本。
 
-阅读中形成的个人记录保存到 `书架/阅读记录/The Level Design Book`。已内化的设计判断按其用途进入方法、作品拆解或项目复盘，而不是留在备课材料中冒充原书观点。
+先准备了导论、制作流程和前期制作三个完整页面。全书目录可从插件的“文库与更新”查找，其他章节按需下载和准备中文。准备完成不代表已经读过或理解。
 
-后续原著全文、译文、附件与段落对齐的安排见 [[书架/插件维护/设计/双语阅读与同步接管方案|双语与同步接管方案]]；该能力当前尚未实现。
+自己的理解与疑问保存到 `书架/阅读记录/The Level Design Book`，不写进原文。操作见 [[书架/插件维护/使用说明]]。

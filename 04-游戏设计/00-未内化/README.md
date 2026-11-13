@@ -65,49 +65,11 @@
 
 ## 当前内容
 
-### 逐章学习主线
+### The Level Design Book 原著阅读
 
-本书的课程、路线和术语文档集中在 [[书架/学习资料/The Level Design Book/README|书架中的 The Level Design Book]]。它们仍属于未内化学习资料，移动目录不表示已经学会；这里保留游戏设计领域的学习导航。
+直接从 [[书架/学习资料/The Level Design Book/README|书架中的原著双语正文]] 阅读。原有逐章课程和解锁路线已按子健要求移除。原文、译文与自己的理解分别保存；资料准备不计为已经理解。
 
-只有下面的逐章课程计入《The Level Design Book》的学习进度。课程以原书为主，外部资料只用于补充和辨析。
-
-全书 94 个网页入口按学习任务合并为 **63 课**，当前已备课到 30 / 63。课程采用 [[书架/学习资料/The Level Design Book/The Level Design Book 中英双语学习说明|中英双语精读]]：英文原句、中文校译、术语 / 句型、设计含义、中文复述和可选英文输出；[[书架/学习资料/The Level Design Book/The Level Design Book 双语术语表|双语术语表]]负责保持关键译法一致。原书链接是核查入口，不再是阅读门槛。
-
-**本书学习的硬边界：不使用子健现有项目的经验、素材或既有结论。**案例只取自原书、可核外部来源和已发行商业作品；应用练习使用原书题目或全新独立题目。以后即使要把知识迁移到现有项目，也必须由子健在完成对应章节的复述、辨析和独立练习后另行提出，不能反过来把项目分析算作学会了本书。
-
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/01-导论与总流程|逐章学习 01：导论与总流程]]：直接学习原书 What is level design 与 How to make a level，并用已核对的 GDC 演讲补充“整体体验”和“玩家意图”；不调用现有项目。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/02-前期制作：机制、体验目标与支柱|逐章学习 02：前期制作]]：直接学习原书 Pre-production，用原书案例和已核对的 GDC 生产证据区分机制、体验目标、支柱、原型与可变计划；待第一课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/03-关卡节奏：节拍、因果与时间控制|逐章学习 03：关卡节奏]]：直接学习原书 Pacing，并用两场已核对的 GDC 演讲补充玩家时间控制与互动内容分层；待第二课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/04-研究：参考、复刻、拆解与情绪板|逐章学习 04：研究]]：直接学习原书 Research，并用 Dust 作者一手复盘训练如何从最终形式追到意图、失败、测试和修改；待第三课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/05-世界构建：功能、历史与空间证据|逐章学习 05：世界构建]]：直接学习原书 Worldbuilding，并用已核对的 Jemisin 演讲幻灯与 Fletcher Studio《The Witness》复盘辨析沉浸、后果链和生产规模；待第四课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/06-范围：可行性、管线与原型问题|逐章学习 06：范围]]：直接学习原书 Scope，并用已核对的 Houde–Hill 原始论文区分原型问题维度、聚焦原型、整合原型和 vertical slice；待第五课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/07-战斗：系统前提、战斗重心与关卡依赖|逐章学习 07：战斗]]：直接学习原书 Combat，区分战斗契约、机制 / 武器 / 经济、三种战斗重心和 Enemy → Encounter → Cover → Balance 的依赖；待第六课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/08-敌人设计：阵容角色、可读行为与原型调试|逐章学习 08：敌人设计]]：直接学习原书 Enemy design，区分阵容角色、行为可读性、组合涌现和敌人原型调试，并用已核对的 Valve 原始幻灯补充读取层级；待第七课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/09-遭遇设计：战斗故事、立足点与策略空间|逐章学习 09：遭遇设计]]：直接学习原书 Encounter，区分系统性挑战、战斗故事、三种立足点、敌人调色板与玩家策略，并保留非暴力挑战和 Arena design 缺口；待第八课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/10-掩体：移动、视线、暴露与空间语义|逐章学习 10：掩体]]：直接学习原书 Cover，区分掩体移动关系、八组形状变量、尺度 / 标记、摆放 / 角度和少掩体 / 无掩体条件，并用 Dust2 与 Uncharted 4 一手资料交叉核对；待第九课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/11-地图平衡：用途、成本、信息与感知公平|逐章学习 11：地图平衡]]：直接学习原书 Map balance，区分反制、支配策略、反馈循环和公平感，再用用途 / 成本 / 信息分析领地、咽喉点、对称与调参；并保留原页多处未完缺口，待第十课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/12-布局：结构模型、空间关系与沟通图纸|逐章学习 12：布局]]：直接学习原书 Layout，区分关卡结构与布局图，学习 flow / parti / typology、气泡图、平面图和玩法标注，并辨析何时应直接进入白盒；待第十一课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/13-流动：移动感受、欲望路径与路线结构|逐章学习 13：流动]]：直接学习原书 Flow，区分移动感受与心理学心流，用速度、方向、寻路、尺度、欲望路径、关键路径和 circulation 检查路线，并用已核 GDC 案例辨析主动绕行与迷路；待第十二课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/14-循环结构：空间层级、叙事可信度与多人路线|逐章学习 14：循环结构]]：直接学习原书 Circulation，区分主次 / 公私 / 水平垂直、叙事性 / 形式性连接，分析单线、三线和 rotation，并用 *Gone Home* 官方 GDC 幻灯片核对回返、建筑类型与非线性感受；待第十三课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/15-垂直结构：重力、楼层平面与上下行成本|逐章学习 15：垂直结构]]：直接学习原书 Verticality，分析重力 / 镜头前提、floor planes、上下行不对称、单向落差与输入限制，并用 CS:GO GDC 案例核对情境性高度的收益和成本；待第十四课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/16-关键路径：理想流程、范围取舍与空间人工感|逐章学习 16：关键路径]]：直接学习原书 Critical path，区分必经状态、理想主路、玩家轨迹与速通路线，把路径用于节奏和范围判断，同时辨析 GoldenEye、Deathloop 与“空间人工感”；待第十五课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/17-Parti：核心空间命题与缩略图探索|逐章学习 17：Parti]]：直接学习原书 Parti 与 Layout 的缩略图方法，用一句话和简图压缩核心空间命题，区分体验目标、类型、气泡图与详细布局，并用 *Gone Home* GDC 案例检查结构关系；待第十六课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/18-空间类型：抽象模式、共享词汇与分类陷阱|逐章学习 18：空间类型]]：直接学习原书 Typology，区分单区与多区类型、抽象尺度、共享词汇和分类陷阱，明确保留原页大量标题 / TODO 缺口，并用 *Gone Home* GDC 案例检查多尺度分类；待第十七课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/19-门槛：阻断方向、锁钥记忆与捷径改写|逐章学习 19：门槛]]：直接学习原书 Gates，区分 hard / soft / hidden exit、forward / backward、lock-and-key 与 shortcut，并用 Shaver GDC 和一线开发文章补充可读性与跨系统成本；待第十八课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/20-白盒：可玩草稿、建造方法与迭代证据|逐章学习 20：白盒]]：直接学习原书 Blockout，比较五种建造方法和五步迭代循环，以 Firewatch / *Untitled Goose Game* 辨析原型保真度边界，并用 Shaver GDC 核对可行动信息与行为证据；待第十九课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/21-体量：空间功能、形体层级与可读性|逐章学习 21：体量]]：直接学习原书 Massing，用 program、三种体量方法、层级、分节 / 连续与可读性分析形体，保留游戏案例和多个草稿段落缺口，并与 Shaver GDC 辨析局部形状语言和普遍形状心理学；待第二十课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/22-景观：地形流动、路径拓扑与生态生产|逐章学习 22：景观]]：直接学习原书 Landscape，用自然因果、四阶段地形流程、拓扑、路径与植被分析玩家流动，并以 Nagrand / *Alba* 原书转引案例辨析资产协作、非破坏工具和程序化 biome 的适用成本；待第二十一课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/23-空间构图：三维层级、视线机会与截图谬误|逐章学习 23：空间构图]]：直接学习原书 Composition，区分三维空间组织与单一机位构图，分析层级、地标、视线、vista、approach 和 leading lines 争议，并用 Shaver GDC 对读条件性构图工具；待第二十二课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/24-眺望与庇护：理论谱系、游戏状态与安全感证据|逐章学习 24：眺望与庇护]]：直接学习原书 Prospect-refuge，重建 Berlyne—Appleton—Hildebrand 理论谱系，用 2016 元分析和 2021 研究校准证据强度，再以 *Elden Ring* 分析安全感怎样随游戏状态变化；待第二十三课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/25-尺度指标：玩家物理、感知参照与参数化边界|逐章学习 25：尺度指标]]：直接学习原书 Metrics，区分玩家物理事实与设计型空间准则，建立 metrics zoo、感知对照和参数依赖，并用 *Psychonauts 2* 与 Skyrim 一线资料分析工具和传播成本；待第二十四课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/26-模块化套件：接口系统、压力测试与重复成本|逐章学习 26：模块化套件]]：直接学习原书 Modular kit design，用 Skyrim GDC 2013 补足 kit-as-system、接口契约、回环 / 堆叠 / 接缝压力、art fatigue 与实例传播；Fallout 4 GDC 2016 保持待核，待第二十五课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/27-Doom 与 Quake 参数参考：关系表、历史约束与不可照抄的数值|逐章学习 27：Doom 与 Quake 参数参考]]：直接学习原书两张历史参数页，把玩家、空间、武器、敌人和资源连接成关系表，保留版本、问号与社区来源边界，并以全新 Combat Metrics Lab 验证依赖；待第二十六课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/28-寻路：定位、路线信息、心理地图与玩家自主性|逐章学习 28：寻路]]：直接学习原书 Wayfinding，用 Lynch / Vinson、虚拟环境研究、APA 术语与已核 GDC 区分定位、导航、心理地图、线索强度、玩家意图和反寻路，并以全新三版本实验验证；待第二十七课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/29-玩家测试：问题、协议、证据链与复测|逐章学习 29：玩家测试]]：直接学习原书 Playtesting，用 Valve GDC 2009 原幻灯与 think-aloud 研究区分测试形式、协议、观察、口述、访谈、问卷、遥测和实验，再以竞争解释、最小改动与新玩家复测闭环；待第二十八课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 逐章学习记录/30-玩家画像：行为证据、动机维度与分类边界|逐章学习 30：玩家画像]]：直接学习原书 Player persona，用 Bartle 1996、Yee 2006 与 Canossa / Drachen 2009 区分行为、玩法风格、动机、画像与分群，把画像变成会改变招募、观察或设计决策且可被推翻的证据模型；待第二十九课完成后解锁。
-- [[书架/学习资料/The Level Design Book/The Level Design Book 全书内化路线|The Level Design Book 全书内化路线]]：覆盖官方索引全部入口的长期学习地图，区分核心方法、案例、练习、参考资料和未完成页面。
-
-当前实际进度是第一课“学习中，尚未内化”；第二至第三十课只是备课完成。没有经过子健自己的复述、案例辨析和独立练习，不得勾选。
+导读围绕当前段落解释和追问，不强制测验。设计讨论落到玩家行为、空间、规则与验证；除非子健主动要求，不套用现有项目。
 
 ### 主题提炼参考，不计入学习进度
 
