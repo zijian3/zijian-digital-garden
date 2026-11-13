@@ -1,0 +1,547 @@
+{
+  "id": "process--preproduction",
+  "title": "Pre-production",
+  "url": "https://book.leveldesignbook.com/process/preproduction.md",
+  "description": "How to plan a game level with mechanics, experience goals, and pillars",
+  "order": 4,
+  "blocks": [
+    {
+      "text": "# Pre-production",
+      "hash": "c5b48fc6a190063df7430319770599022a5ccd8761523dab9df2f5c235daa35e",
+      "id": "ldb-process--preproduction-0001",
+      "markdown": "# Pre-production"
+    },
+    {
+      "text": "How to plan a game level with mechanics, experience goals, and pillars",
+      "hash": "519f5acf9b43fe7670b43516ea6b8911769543c43877c6b9f93dd22ede8e4fd2",
+      "id": "ldb-process--preproduction-0002",
+      "markdown": "How to plan a game level with mechanics, experience goals, and pillars"
+    },
+    {
+      "text": "## What is pre-production?",
+      "hash": "b170857a3eb96f2a1f7d7a7953b79ff4f0c4b7f10798485baeceef24d0e7b334",
+      "id": "ldb-process--preproduction-0003",
+      "markdown": "## What is pre-production?"
+    },
+    {
+      "text": "> *\"Plans are of little importance, but planning is essential.\"* -- some guy",
+      "hash": "caf3b58ec35e5bac3c21d36fd5dcbc12b4962541d002eb23a8c592aaa24bf0c1",
+      "id": "ldb-process--preproduction-0004",
+      "markdown": "> *\"Plans are of little importance, but planning is essential.\"* -- some guy"
+    },
+    {
+      "text": "**Pre-production** is the early phase of a project where you generate ideas and try to figure out what the project is about. It's about answering big design questions:",
+      "hash": "4e91c06f7d5c560a3b2670ad6258b54629534705f23bd49d2d61fb9753d74e82",
+      "id": "ldb-process--preproduction-0005",
+      "markdown": "**Pre-production** is the early phase of a project where you generate ideas and try to figure out what the project is about. It's about answering big design questions:"
+    },
+    {
+      "text": "* *What* are you making?\n  * What will the player be able to do? (Mechanics, Experience Goals, Pacing)\n  * Which parts are most important? (Pillars)\n* *How* are you going to make this?\n  * How did other people solve similar problems? (Research)\n  * How much time do you need? Is this feasible? (Scope)",
+      "hash": "fd541dcf1a4fa316c15193db5895d1638d8fe0c9b61bf7d2d805a114119a5b56",
+      "id": "ldb-process--preproduction-0006",
+      "markdown": "* *What* are you making?\n  * What will the player be able to do? (Mechanics, Experience Goals, Pacing)\n  * Which parts are most important? (Pillars)\n* *How* are you going to make this?\n  * How did other people solve similar problems? (Research)\n  * How much time do you need? Is this feasible? (Scope)"
+    },
+    {
+      "text": "Your answers to these questions will change throughout the project, and that's OK.&#x20;",
+      "hash": "c9360d0bbf5bc5cf43bb9a8c443bcaccb640f9ca7b5149b0f36e6f49ce1a3cca",
+      "id": "ldb-process--preproduction-0007",
+      "markdown": "Your answers to these questions will change throughout the project, and that's OK."
+    },
+    {
+      "text": "**Planning is useful but it's not magic;** you won't know what you're making until you actually make it.",
+      "hash": "40b1499d2808a3517f2ac0c0511f859f45285a6547f13201330c265bb95c8d7b",
+      "id": "ldb-process--preproduction-0008",
+      "markdown": "**Planning is useful but it's not magic;** you won't know what you're making until you actually make it."
+    },
+    {
+      "text": "## Project planning",
+      "hash": "be94aa698cedf38b99c00be5d898fd7eeb5dad9dd18b40ad536cf0f603a6a0be",
+      "id": "ldb-process--preproduction-0009",
+      "markdown": "## Project planning"
+    },
+    {
+      "text": "Level planning can take many forms. Like for a small solo hobby project, planning is less important, you can write or sketch a simple basic plan and then enjoy the thrill of improvisation and discovery. But for a larger group project, planning helps everyone know what to do / what everyone needs from each other.",
+      "hash": "1a8ba4a547192586cb864a4c6507678503ecf092df9336200c3782392849d97c",
+      "id": "ldb-process--preproduction-0010",
+      "markdown": "Level planning can take many forms. Like for a small solo hobby project, planning is less important, you can write or sketch a simple basic plan and then enjoy the thrill of improvisation and discovery. But for a larger group project, planning helps everyone know what to do / what everyone needs from each other."
+    },
+    {
+      "text": "#### Minimal checklist",
+      "hash": "36caad19dd068002d9b00c42b4bff6563821cf3b95e41f8a1d21328c12396cc1",
+      "id": "ldb-process--preproduction-0011",
+      "markdown": "#### Minimal checklist"
+    },
+    {
+      "text": "Very basic questions, enough for a quick solo jam project:",
+      "hash": "21e8ac7d832209a245b40f2d7898a124d3bbe12e24782db7fc65c13762b6a7fd",
+      "id": "ldb-process--preproduction-0012",
+      "markdown": "Very basic questions, enough for a quick solo jam project:"
+    },
+    {
+      "text": "* [ ] **Elevator pitch**. Describe the core concept and what makes it interesting. 1-2 sentences.\n* [ ] [**Tools**](/appendix/tools.md)**.** What engine and tools will you use? Will they work for this project? How do you know?\n* [ ] [**Scope**](/process/preproduction/scope.md) **(basic)**. How long will it be? How many levels? Big or small levels? What does a \"big level\" mean? These are basic question about **scope**, the size and workload for a project.",
+      "hash": "cf8d373ba499f0a28a0bfe76634da0e92b1fe41d7c5324033744a303c8ddf6d6",
+      "id": "ldb-process--preproduction-0013",
+      "markdown": "* [ ] **Elevator pitch**. Describe the core concept and what makes it interesting. 1-2 sentences.\n* [ ] [**Tools**](https://book.leveldesignbook.com/appendix/tools.md)**.** What engine and tools will you use? Will they work for this project? How do you know?\n* [ ] [**Scope**](https://book.leveldesignbook.com/process/preproduction/scope.md) **(basic)**. How long will it be? How many levels? Big or small levels? What does a \"big level\" mean? These are basic question about **scope**, the size and workload for a project."
+    },
+    {
+      "text": "#### Recommended checklist",
+      "hash": "0b4b0226a69051ca14c420dd959e591818e7bbb9c0edda4e8f37f1c39d3c0a67",
+      "id": "ldb-process--preproduction-0014",
+      "markdown": "#### Recommended checklist"
+    },
+    {
+      "text": "But really, you should be able to answer these other basic questions too:",
+      "hash": "8cff333870b182950c972718e7813bab53212d8da5483946521326a6cf1a63d6",
+      "id": "ldb-process--preproduction-0015",
+      "markdown": "But really, you should be able to answer these other basic questions too:"
+    },
+    {
+      "text": "* [ ] **Pillars**. What are the 2-3 most important themes / features of this project?\n* [ ] **Experience goals.** How should the player react throughout each level? An emotion, a behavior?\n* [ ] **Mechanics.** What are the frequent activities / interactions / skills the player will use?\n* [ ] **Asset list (basic).** What models, textures, and sounds will you need for each level? What do you have already, and what needs to be found or made?",
+      "hash": "190b2c840fcb61d1fcdcca84bc2021c3be875f353fa93d01fb0017bc89bfa2d9",
+      "id": "ldb-process--preproduction-0016",
+      "markdown": "* [ ] **Pillars**. What are the 2-3 most important themes / features of this project?\n* [ ] **Experience goals.** How should the player react throughout each level? An emotion, a behavior?\n* [ ] **Mechanics.** What are the frequent activities / interactions / skills the player will use?\n* [ ] **Asset list (basic).** What models, textures, and sounds will you need for each level? What do you have already, and what needs to be found or made?"
+    },
+    {
+      "text": "#### Full checklist",
+      "hash": "ea82caae51cae0dcfe057bf174c66ca10fca18e9c5e5596b4644d93b1f55a80b",
+      "id": "ldb-process--preproduction-0017",
+      "markdown": "#### Full checklist"
+    },
+    {
+      "text": "For 3+ people or a 3+ months project, then more planning will help:",
+      "hash": "27b94a7212195f3c651e8b53c04a27b04b73ea50420085cf5e6b7b61dea3eadd",
+      "id": "ldb-process--preproduction-0018",
+      "markdown": "For 3+ people or a 3+ months project, then more planning will help:"
+    },
+    {
+      "text": "* [ ] [**Pacing**](/process/preproduction/pacing.md)**.** What happens in each level? Why? How do the levels fit together?\n* [ ] [**Research**](/process/preproduction/research.md)**.** What are the inspirations / reference points for these levels? Does the group have a shared understanding and interpretation?\n* [ ] [**Worldbuilding**](/process/preproduction/worldbuilding.md)**.** What is the backstory / fiction of the level? Who built these places? What logic / mood guided the construction and use?\n* [ ] [**Scope**](/process/preproduction/scope.md) **(detailed)**. Every week, what will you work on, and when? What features / levels are \"nice to haves\" that can be cut if necessary?",
+      "hash": "a6b781cf836a5f5ff8506a09d715d4c20432726b6d0f1a3928aba772038fb107",
+      "id": "ldb-process--preproduction-0019",
+      "markdown": "* [ ] [**Pacing**](https://book.leveldesignbook.com/process/preproduction/pacing.md)**.** What happens in each level? Why? How do the levels fit together?\n* [ ] [**Research**](https://book.leveldesignbook.com/process/preproduction/research.md)**.** What are the inspirations / reference points for these levels? Does the group have a shared understanding and interpretation?\n* [ ] [**Worldbuilding**](https://book.leveldesignbook.com/process/preproduction/worldbuilding.md)**.** What is the backstory / fiction of the level? Who built these places? What logic / mood guided the construction and use?\n* [ ] [**Scope**](https://book.leveldesignbook.com/process/preproduction/scope.md) **(detailed)**. Every week, what will you work on, and when? What features / levels are \"nice to haves\" that can be cut if necessary?"
+    },
+    {
+      "text": "In the video below, industry level designer Steve Lee talks about his process -- before drawing any layouts or opening the editor tool, he first opens a text window and writes an outline for what should happen in the level. This is the core of planning: **think about the main ideas and talk about it.**",
+      "hash": "7c1cdc5891feee0bd0f37fdd926e6b5b84ba8889a56b62270b41552c94bf45a2",
+      "id": "ldb-process--preproduction-0020",
+      "markdown": "In the video below, industry level designer Steve Lee talks about his process -- before drawing any layouts or opening the editor tool, he first opens a text window and writes an outline for what should happen in the level. This is the core of planning: **think about the main ideas and talk about it.**"
+    },
+    {
+      "text": "{% embed url=\"<https://www.youtube.com/watch?v=0FSssDWEFLc>\" %}\n[\"How I design levels in text first, and why\" (22 minutes)](https://www.youtube.com/watch?v=0FSssDWEFLc) video by Steve Lee, uploaded 21 June 2022\n{% endembed %}",
+      "hash": "cfa4322c9a72c97b6792f8f32af7977127f11e007fba1b1021c50aca717d7251",
+      "id": "ldb-process--preproduction-0021",
+      "markdown": "[外部视频或资料](https://www.youtube.com/watch?v=0FSssDWEFLc)\n\n\n[\"How I design levels in text first, and why\" (22 minutes)](https://www.youtube.com/watch?v=0FSssDWEFLc) video by Steve Lee, uploaded 21 June 2022"
+    },
+    {
+      "text": "## Mechanics",
+      "hash": "caf1e58420ba8e70ad7ce900c1e42dd52892eb6d1620000b7aeea077cb43cfc1",
+      "id": "ldb-process--preproduction-0022",
+      "markdown": "## Mechanics"
+    },
+    {
+      "text": "A game **mechanic** is any activity, system, or tactic repeated in your game, basically any action a player routinely performs or uses. **Core mechanics** are the most basic frequent and fundamental actions / systems of a game, while less frequent activities can be called *secondary mechanics.*&#x20;",
+      "hash": "13073bbdbb33b1f2a7164aa99e3876782b6ff8c65c9e85371fc537bf850cd063",
+      "id": "ldb-process--preproduction-0023",
+      "markdown": "A game **mechanic** is any activity, system, or tactic repeated in your game, basically any action a player routinely performs or uses. **Core mechanics** are the most basic frequent and fundamental actions / systems of a game, while less frequent activities can be called *secondary mechanics.*"
+    },
+    {
+      "text": "{% hint style=\"info\" %}\nPeople argue over the exact definition of \"mechanic.\" This book adopts a broad inclusive definition because we don't care. But if you care, [read more about it](https://en.wikipedia.org/wiki/Game_mechanics).\n{% endhint %}",
+      "hash": "2ff7852fc90c1f2935e01971b1402681939440f2d1d5dc5bae8063c57fb76854",
+      "id": "ldb-process--preproduction-0024",
+      "markdown": "People argue over the exact definition of \"mechanic.\" This book adopts a broad inclusive definition because we don't care. But if you care, [read more about it](https://en.wikipedia.org/wiki/Game_mechanics)."
+    },
+    {
+      "text": "Some examples of how we talk about game mechanics:",
+      "hash": "886edd31dde7165d83d6f33a9baddde2fe5d4f6367d6396f11f54a142926afbe",
+      "id": "ldb-process--preproduction-0025",
+      "markdown": "Some examples of how we talk about game mechanics:"
+    },
+    {
+      "text": "* Super Mario 64's core mechanics are running and jumping to reach the exit. Some Mario 64 levels support secondary mechanics like wall kicks for secret shortcuts.\n* Doom's core mechanics involve running and shooting, with little or no jumping. Sometimes players trick monsters into shooting each other, a secondary mechanic called in-fighting.\n* Thief: The Dark Project is a stealth game about avoiding enemies, with a core mechanic where loud fast footsteps attract guards. In contrast to Mario and Doom, Thief discourages fast movement, and running is a secondary mechanic.",
+      "hash": "ba49ba14b0c2dfa90f35a74b42fa94d800d2d11dc732e4f0dcf56fa719424361",
+      "id": "ldb-process--preproduction-0026",
+      "markdown": "* Super Mario 64's core mechanics are running and jumping to reach the exit. Some Mario 64 levels support secondary mechanics like wall kicks for secret shortcuts.\n* Doom's core mechanics involve running and shooting, with little or no jumping. Sometimes players trick monsters into shooting each other, a secondary mechanic called in-fighting.\n* Thief: The Dark Project is a stealth game about avoiding enemies, with a core mechanic where loud fast footsteps attract guards. In contrast to Mario and Doom, Thief discourages fast movement, and running is a secondary mechanic."
+    },
+    {
+      "text": "Mario 64, Doom, and Thief are all similar 3D action games about reaching the exit without dying. However these games require very different approaches to level design. Mario platforming would make for an impossible Doom level, and Doom-style hordes of monsters would make for a brutally unfair Thief level.",
+      "hash": "572cbc32d489e4f9c28daf8a052cfc8b1942f332c35da7d9815baba23e2fd1b1",
+      "id": "ldb-process--preproduction-0027",
+      "markdown": "Mario 64, Doom, and Thief are all similar 3D action games about reaching the exit without dying. However these games require very different approaches to level design. Mario platforming would make for an impossible Doom level, and Doom-style hordes of monsters would make for a brutally unfair Thief level."
+    },
+    {
+      "text": "Do not design for the genre, do not sleepwalk into familiar patterns. Instead, design for the actual game that exists! If you're modding a game, play it for at least a couple hours, including other modders' work. Watch YouTube gameplay footage, pay attention to how other players use mechanics and systems.&#x20;",
+      "hash": "3a38b69b5749e9736068deebd76f5490d7e8320535a808b98c2c044c9a741fc3",
+      "id": "ldb-process--preproduction-0028",
+      "markdown": "Do not design for the genre, do not sleepwalk into familiar patterns. Instead, design for the actual game that exists! If you're modding a game, play it for at least a couple hours, including other modders' work. Watch YouTube gameplay footage, pay attention to how other players use mechanics and systems."
+    },
+    {
+      "text": "![a page from the Super Mario 64 game manual, detailing various actions and mechanics](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-Lu0Lt2ruOZaLIEhc6aC%2F-Lu0OSY621H8Jz2LDst-%2Fmario64_manual_scan_export.png?alt=media\\&token=7014aac0-a6a5-410c-b9e1-3e4860a0df45)",
+      "hash": "5468646daca40ea509f8827ada3d9c774803c48bfa20729f2a21786424c45bf6",
+      "id": "ldb-process--preproduction-0029",
+      "markdown": "![[书架/01-书籍/The Level Design Book/附件/eadd5c6accd62ec3341991d6.png]]\n\n*a page from the Super Mario 64 game manual, detailing various actions and mechanics*"
+    },
+    {
+      "text": "### Haven't finalized mechanics yet?",
+      "hash": "346709ef11c9458e8d212f3369cafa7ae4d8a89ec57876aa7da8ceaa28516ef9",
+      "id": "ldb-process--preproduction-0030",
+      "markdown": "### Haven't finalized mechanics yet?"
+    },
+    {
+      "text": "It's hard to build levels without knowing the mechanics. Both mechanics and levels depend on each other, one cannot exist without the other. You can't evaluate a mechanic without testing in a level, but you also can't quite evaluate a level without finalized mechanics.",
+      "hash": "1279cb01feb3967f50ce33c8879162ec2b7c08af8d2f535523cb4b59734376ca",
+      "id": "ldb-process--preproduction-0031",
+      "markdown": "It's hard to build levels without knowing the mechanics. Both mechanics and levels depend on each other, one cannot exist without the other. You can't evaluate a mechanic without testing in a level, but you also can't quite evaluate a level without finalized mechanics."
+    },
+    {
+      "text": "If you change your mechanics, then you'll end up with a lot of wasted work and obsolete levels that relied on discarded mechanics. But if you don't build enough test levels to measure the mechanics' potential, then you might end up with a dud mechanic that isn't interesting enough beyond the first level.",
+      "hash": "be99ebd02e298e25b1793b49a8f9ccbce3b69b583d1a0b39a8a9dce3f7ea54ff",
+      "id": "ldb-process--preproduction-0032",
+      "markdown": "If you change your mechanics, then you'll end up with a lot of wasted work and obsolete levels that relied on discarded mechanics. But if you don't build enough test levels to measure the mechanics' potential, then you might end up with a dud mechanic that isn't interesting enough beyond the first level."
+    },
+    {
+      "text": "You might have to throwaway or redo levels, maybe even multiple times! It's OK. Do not think of this as wasted time or work. Instead, think of each discarded version as valuable research. This is why we call it game *development* -- development is a process that takes time. It will take time to figure out what makes for a good level and a good game.",
+      "hash": "7287d7eede1671e6106fbe9208bef4d2dfa0869e827b1c7a2352feef080615d2",
+      "id": "ldb-process--preproduction-0033",
+      "markdown": "You might have to throwaway or redo levels, maybe even multiple times! It's OK. Do not think of this as wasted time or work. Instead, think of each discarded version as valuable research. This is why we call it game *development* -- development is a process that takes time. It will take time to figure out what makes for a good level and a good game."
+    },
+    {
+      "text": "![early design document for Donkey Kong (1981) showing mechanics, controls, and flow; by Shigeru Miyamoto (via Twitter)](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-MkpFP8S7JDcg3iYHtOq%2F-MkpFWqnhjc1yVFu-701%2FLDB_DonkeyKong_Miyamoto_DesignDocument_Scan.jpg?alt=media\\&token=d8630b4e-8c19-4ed5-b42e-aa46a655e709)",
+      "hash": "00e40547f5e65bd0015f40452518ff305721c9cdbbbc3c2172b6c9b1a6d1043b",
+      "id": "ldb-process--preproduction-0034",
+      "markdown": "![[书架/01-书籍/The Level Design Book/附件/b29622917789e6e4dc5e2461.jpg]]\n\n*early design document for Donkey Kong (1981) showing mechanics, controls, and flow; by Shigeru Miyamoto (via Twitter)*"
+    },
+    {
+      "text": "### Build playground test maps",
+      "hash": "a8e7e187b262a68fde56cb3a59e7daaa2087183a87d544f5255de03e6c919fbd",
+      "id": "ldb-process--preproduction-0035",
+      "markdown": "### Build playground test maps"
+    },
+    {
+      "text": "As part of the planning process, build **playground** [**blockout**](/process/blockout.md) **test maps:** big boxy courtyard levels filled with varied floors, room shapes, and game objects.&#x20;",
+      "hash": "7576aabbe6725f476571dfd1a56a15c0ef26d1fb9f2fd006372af8885cce0a0c",
+      "id": "ldb-process--preproduction-0036",
+      "markdown": "As part of the planning process, build **playground** [**blockout**](https://book.leveldesignbook.com/process/blockout.md) **test maps:** big boxy courtyard levels filled with varied floors, room shapes, and game objects."
+    },
+    {
+      "text": "These simple playground-style debug levels are vital for testing game mechanics and general feel for the game. It is especially essential if you are prototyping your own character controller and player physics, to make sure the player can comfortably move around in the game.",
+      "hash": "014f8c013b8850b2972784540b420e04a9a94ddc20aa5a52935985659b587d92",
+      "id": "ldb-process--preproduction-0037",
+      "markdown": "These simple playground-style debug levels are vital for testing game mechanics and general feel for the game. It is especially essential if you are prototyping your own character controller and player physics, to make sure the player can comfortably move around in the game."
+    },
+    {
+      "text": "&#x20;   *For more on building test maps for internal use, see* [*Metrics*](/process/blockout/metrics.md)*.*",
+      "hash": "5bd0bfb1cb7b259ecebd2f4f192d62d137dba3a733e728e23fae386a52c33e89",
+      "id": "ldb-process--preproduction-0038",
+      "markdown": "*For more on building test maps for internal use, see* [*Metrics*](https://book.leveldesignbook.com/process/blockout/metrics.md)*.*"
+    },
+    {
+      "text": "![actual internal developer metrics blockout test maps \"K\\_Test2\" and \"I\\_TestM\" from a French version of The Legend of Zelda: The Wind Waker, screenshots by Dark Linkaël (via tcrf.net)](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-LtVT8pJjInrrHVCovzy%2Fuploads%2FoukKfHK4tlcfHhj6vNtl%2FLDB_ZeldaWindwaker_Blockout_Metrics_TestMaps_TCRF.jpg?alt=media\\&token=8f435460-862a-4e42-bf09-6d12157f4328)",
+      "hash": "705e3105b8d64236cf5359e85a460672f9b77a3e6808c6591af9db1802e771ae",
+      "id": "ldb-process--preproduction-0039",
+      "markdown": "![[书架/01-书籍/The Level Design Book/附件/08ffe025079907e0e4756113.jpg]]\n\n*actual internal developer metrics blockout test maps \"K\\_Test2\" and \"I\\_TestM\" from a French version of The Legend of Zelda: The Wind Waker, screenshots by Dark Linkaël (via tcrf.net)*"
+    },
+    {
+      "text": "### Noun-verb diagrams",
+      "hash": "6ac20cc2cf25ad46ab33560fbb5cb7b1137007788f4a923169ba474f8a3d3220",
+      "id": "ldb-process--preproduction-0040",
+      "markdown": "### Noun-verb diagrams"
+    },
+    {
+      "text": "Modern game developers today rarely use big \"GDDs\" (game design documents) nor big design bibles; *no one's going to read all that,* and docs quickly get outdated as you evolve the game. Instead, create a **noun-verb diagram** to **visually track how game systems and mechanics interact**.",
+      "hash": "672c1c7d7ca3131ed8492d8850de865ec9b6bad6a8100e2488bb92a872a2d920",
+      "id": "ldb-process--preproduction-0041",
+      "markdown": "Modern game developers today rarely use big \"GDDs\" (game design documents) nor big design bibles; *no one's going to read all that,* and docs quickly get outdated as you evolve the game. Instead, create a **noun-verb diagram** to **visually track how game systems and mechanics interact**."
+    },
+    {
+      "text": "> \"\\[Noun-verb diagrams are] useful for finding holes and questioning assumptions we were making about player motivations, and is super handy for pitching at a glance, people can understand the game so much faster with this than a bunch of bloated copy.\n>\n> \\[...] **This diagram is&#x20;*****not*****&#x20;supposed to chart all the things that are possible, but the things you feel are important.**\"\n>\n> \\-- Leena van Deventer, [\"Noun-verb diagrams\"](https://cohost.org/Leena/post/297770-noun-verb-diagrams)",
+      "hash": "0312e34f17e098760fcf90f93d835c20076a32ddca7541c7f363c66eda473eea",
+      "id": "ldb-process--preproduction-0042",
+      "markdown": "> \"\\[Noun-verb diagrams are] useful for finding holes and questioning assumptions we were making about player motivations, and is super handy for pitching at a glance, people can understand the game so much faster with this than a bunch of bloated copy.\n>\n> \\[...] **This diagram is *****not***** supposed to chart all the things that are possible, but the things you feel are important.**\"\n>\n> \\-- Leena van Deventer, [\"Noun-verb diagrams\"](https://cohost.org/Leena/post/297770-noun-verb-diagrams)"
+    },
+    {
+      "text": "<div data-full-width=\"false\"><figure><img src=\"https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-LtVT8pJjInrrHVCovzy%2Fuploads%2Fwv5Xj1TduELkDIevP0i1%2FLDB_DeadStaticDrive_LeenaVanDeventer_DSDnoun-verbdiagramCORE.jpg?alt=media&amp;token=aca22e02-374d-4149-b13d-70aea8e6d3e1\" alt=\"\"><figcaption><p>core gameplay noun-verb diagram for <a href=\"https://www.deadstaticdrive.com/\">Dead Static Drive</a> by Reuben Games, <a href=\"https://cohost.org/Leena/post/297770-noun-verb-diagrams\">via Leena van Deventer's post \"Noun-verb diagrams\"</a></p></figcaption></figure></div>",
+      "hash": "83cf82fa4249ea444f80795fd426ad9c307b38877a432afe8414a3851185ef26",
+      "id": "ldb-process--preproduction-0043",
+      "markdown": "<div data-full-width=\"false\">\n\n![[书架/01-书籍/The Level Design Book/附件/97f10b1a1768a901b3b1ea61.jpg]]\n\n\n\ncore gameplay noun-verb diagram for [Dead Static Drive](https://www.deadstaticdrive.com/) by Reuben Games, [via Leena van Deventer's post \"Noun-verb diagrams\"](https://cohost.org/Leena/post/297770-noun-verb-diagrams)\n\n\n\n\n\n</div>"
+    },
+    {
+      "text": "## Experience Goals",
+      "hash": "1f1d53f5bdbe3ae5d88a1cdc043907d7cedbe4d0465182a57b46d10c75c6beed",
+      "id": "ldb-process--preproduction-0044",
+      "markdown": "## Experience Goals"
+    },
+    {
+      "text": "An **experience goal** is some kind of idea, feeling, or activity for the player. To conceptualize goals, try starting with the phrase, *\"In this level, the player should \\[learn/feel/do]...\"*",
+      "hash": "77c4e58e4b8577d43702da24884371c85261c7c4992eae508bbe136960e9408b",
+      "id": "ldb-process--preproduction-0045",
+      "markdown": "An **experience goal** is some kind of idea, feeling, or activity for the player. To conceptualize goals, try starting with the phrase, *\"In this level, the player should \\[learn/feel/do]...\"*"
+    },
+    {
+      "text": "* *In this level, the player should...* \\\n  *...* learn how to use the double jump ability. (Tutorial)\n* *In this level, the player should...* \\\n  ... feel vulnerable, then reach the safehouse and feel relief. (Emotion)\n* *In this level, the player should...* \\\n  ... dodge deadly traps and unlock a shortcut at the end. (Activity)\n* *In this level, the player should...*\\\n  ... feel like they're escaping a medieval prison. (Fantasy)",
+      "hash": "145a406230528a46c3564803682ef862daeb0c081d308f01f37433ea62b8675e",
+      "id": "ldb-process--preproduction-0046",
+      "markdown": "* *In this level, the player should...* \\\n  *...* learn how to use the double jump ability. (Tutorial)\n* *In this level, the player should...* \\\n  ... feel vulnerable, then reach the safehouse and feel relief. (Emotion)\n* *In this level, the player should...* \\\n  ... dodge deadly traps and unlock a shortcut at the end. (Activity)\n* *In this level, the player should...*\\\n  ... feel like they're escaping a medieval prison. (Fantasy)"
+    },
+    {
+      "text": "### Advice for setting goals",
+      "hash": "a537890141259a6079469363ab1fa07411dcc6c2db97bf5ad827aee0449fbd5b",
+      "id": "ldb-process--preproduction-0047",
+      "markdown": "### Advice for setting goals"
+    },
+    {
+      "text": "**BE SPECIFIC.**&#x20;",
+      "hash": "55a9d7834f0325c2e60463a21eaca0c8c0144a3cd122a70771c4fff8eb059fde",
+      "id": "ldb-process--preproduction-0048",
+      "markdown": "**BE SPECIFIC.**"
+    },
+    {
+      "text": "Experience goals don't have to be complicated or profound, but a clear and specific experience goal helps you decide what to build and what is unnecessary.&#x20;",
+      "hash": "d8ab68180ef34536b79fa676eaafb6febf52eeeec76584ead230a7e0db208247",
+      "id": "ldb-process--preproduction-0049",
+      "markdown": "Experience goals don't have to be complicated or profound, but a clear and specific experience goal helps you decide what to build and what is unnecessary."
+    },
+    {
+      "text": "*\"The player should have fun\"* is a vague goal that can't drive design decisions. What type of fun? How much fun? Be more specific.",
+      "hash": "9eebeba5e734bbe09cda769a09048bca858e8576da63a34c652906ed711f6a27",
+      "id": "ldb-process--preproduction-0050",
+      "markdown": "*\"The player should have fun\"* is a vague goal that can't drive design decisions. What type of fun? How much fun? Be more specific."
+    },
+    {
+      "text": "Or if the goal is to *\"make the player feel fear,\"* then what type of fear? There's body horror, existential horror, fear of failure, fear of rejection, mid-life crisis, etc.",
+      "hash": "8c9362c3ae6fcba6738c68a17ec97be654e404482c5af50402d483ed71fceb16",
+      "id": "ldb-process--preproduction-0051",
+      "markdown": "Or if the goal is to *\"make the player feel fear,\"* then what type of fear? There's body horror, existential horror, fear of failure, fear of rejection, mid-life crisis, etc."
+    },
+    {
+      "text": "**THINK FROM THE PLAYER'S PERSPECTIVE.**&#x20;",
+      "hash": "0e3655ed7c633a4dddd80833e45e700bddd6f1f07c48875cf0b3895613e2a6ca",
+      "id": "ldb-process--preproduction-0052",
+      "markdown": "**THINK FROM THE PLAYER'S PERSPECTIVE.**"
+    },
+    {
+      "text": "Avoid abstract experience goals. Imagine the player's perspective.",
+      "hash": "acdf2f46d3350031269410ad5dc3dc8ec700c5bda5e6ec620ada48aabca5bde9",
+      "id": "ldb-process--preproduction-0053",
+      "markdown": "Avoid abstract experience goals. Imagine the player's perspective."
+    },
+    {
+      "text": "For example, *\"the player should enjoy non-linearity\"* focuses on an abstract structure that isn't relevant to the average player, so it isn't a useful experience goal. What do you actually mean by enjoyment or non-linearity?&#x20;",
+      "hash": "1bf6f138af323fe360e1153c6ce52d7dc8cf7b50c68597a4461484b17c17ed0a",
+      "id": "ldb-process--preproduction-0054",
+      "markdown": "For example, *\"the player should enjoy non-linearity\"* focuses on an abstract structure that isn't relevant to the average player, so it isn't a useful experience goal. What do you actually mean by enjoyment or non-linearity?"
+    },
+    {
+      "text": "Imagine talking after a playtest. What do you hope a player says about your level? You would feel insulted if they said, \"wow that was really... um... non-linear...\"&#x20;",
+      "hash": "3137a3366ed3a324e97b9304a6e5f35cc340325ab17712ab6005d668b3babf9c",
+      "id": "ldb-process--preproduction-0055",
+      "markdown": "Imagine talking after a playtest. What do you hope a player says about your level? You would feel insulted if they said, \"wow that was really... um... non-linear...\""
+    },
+    {
+      "text": "#### SECONDARY DESIGN GOALS CAN HELP.",
+      "hash": "76290a59e745f787665468651753868a22dad155901ecb28e6bfcc1a60777e5b",
+      "id": "ldb-process--preproduction-0056",
+      "markdown": "#### SECONDARY DESIGN GOALS CAN HELP."
+    },
+    {
+      "text": "Levels rarely have just one experience design goal. Even a tutorial level benefits from storytelling and mood. These secondary goals can help guide your design decisions.",
+      "hash": "308ab881df8f2752ec9e8e29bcfab3feaf89bd691447e7cb93feb7eb6c0c33dd",
+      "id": "ldb-process--preproduction-0057",
+      "markdown": "Levels rarely have just one experience design goal. Even a tutorial level benefits from storytelling and mood. These secondary goals can help guide your design decisions."
+    },
+    {
+      "text": "For example, *\"fight multiple enemies at once\"*  is an encounter design goal for a level. But so much is still undefined. Where is this level set? What type of enemies?",
+      "hash": "f72ca708c198d47df987d79570d86433e782a7278a84eb6381900221c9b9bc87",
+      "id": "ldb-process--preproduction-0058",
+      "markdown": "For example, *\"fight multiple enemies at once\"*  is an encounter design goal for a level. But so much is still undefined. Where is this level set? What type of enemies?"
+    },
+    {
+      "text": "Try adding a pacing goal: *\"feel overwhelmed at first\" ...* So maybe the fight should start in a small space with enemies almost surrounding the player.",
+      "hash": "6185086050616701aedf987633627c9386ab17cc42174b190d773e885c970b48",
+      "id": "ldb-process--preproduction-0059",
+      "markdown": "Try adding a pacing goal: *\"feel overwhelmed at first\" ...* So maybe the fight should start in a small space with enemies almost surrounding the player."
+    },
+    {
+      "text": "Add a fantasy / storytelling goal: *\"feel like defending a campsite from zombies\" ...* So maybe we should research types of campsites (military? hiker? winter?) to plan the arena. Campsites have campfires, maybe there's a fire weapon... etc.",
+      "hash": "e63e31ad29637092af14b184183c0af6f9fb4370752ff22a64c76bdf41281e3b",
+      "id": "ldb-process--preproduction-0060",
+      "markdown": "Add a fantasy / storytelling goal: *\"feel like defending a campsite from zombies\" ...* So maybe we should research types of campsites (military? hiker? winter?) to plan the arena. Campsites have campfires, maybe there's a fire weapon... etc."
+    },
+    {
+      "text": "### Pillars",
+      "hash": "f38486f8bad82a93e6357950781f87f4095317a4a6cf4640c6c6b422b66e6648",
+      "id": "ldb-process--preproduction-0061",
+      "markdown": "### Pillars"
+    },
+    {
+      "text": "The most important experience goals across your entire project are **pillars** -- the most vital ideas that structurally support and justify your entire design. Design pillars help teams maintain a cohesive vision for the project, and resist \"feature creep\" work tasks that don't actually support your main goals.&#x20;",
+      "hash": "0344c32caea5244b77786ab3977304d285cfa3a28d39bcad992c4bf25a993928",
+      "id": "ldb-process--preproduction-0062",
+      "markdown": "The most important experience goals across your entire project are **pillars** -- the most vital ideas that structurally support and justify your entire design. Design pillars help teams maintain a cohesive vision for the project, and resist \"feature creep\" work tasks that don't actually support your main goals."
+    },
+    {
+      "text": "Pillars are a design planning tool to help you conceptualize short-term experience goals for each level or area. Each of your level's smaller experience goals and small gameplay beats should contribute to your pillars somehow, and that culminates in the grander arc of your entire game's experience.",
+      "hash": "98db1e23e5f89bfdb9ed236be1b007db2d5a59475b6c9355c306454c232298f6",
+      "id": "ldb-process--preproduction-0063",
+      "markdown": "Pillars are a design planning tool to help you conceptualize short-term experience goals for each level or area. Each of your level's smaller experience goals and small gameplay beats should contribute to your pillars somehow, and that culminates in the grander arc of your entire game's experience."
+    },
+    {
+      "text": "To help internalize these big design goals, title each pillar with a pithy phrase or word. For example, the God of War (2018) internal design pillars at Sony Santa Monica were Combat, Father/Son and Exploration (see below).",
+      "hash": "d8df64f2aac6cadb285820a3b9b8ab201046bb90397949a103ee9c5ae594b482",
+      "id": "ldb-process--preproduction-0064",
+      "markdown": "To help internalize these big design goals, title each pillar with a pithy phrase or word. For example, the God of War (2018) internal design pillars at Sony Santa Monica were Combat, Father/Son and Exploration (see below)."
+    },
+    {
+      "text": "![core experience goals / \"pillars\" for God of War (2018), presented by SIE Santa Monica Studio](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-Lu4KBQwhlYBmS5t08B3%2F-Lu4L3eYTLmJ2R1zNvy9%2Fgod-of-war_design-pillars_2018.jpg?alt=media\\&token=00f60360-fc8e-47eb-80fb-fba092ea7969)",
+      "hash": "dbd7c3d9799f6589edafa230d91a060621ea167064f9714a5623a7caaf0bacb9",
+      "id": "ldb-process--preproduction-0065",
+      "markdown": "![[书架/01-书籍/The Level Design Book/附件/0f99d020a0bccdb5bda152b3.jpg]]\n\n*core experience goals / \"pillars\" for God of War (2018), presented by SIE Santa Monica Studio*"
+    },
+    {
+      "text": "Because this was a big budget AAA game, their experience goals also involved production value targets like \"high optical \\[motion capture] fidelity.\"&#x20;",
+      "hash": "752472aaab42255e2b9b7277e949bc92263fc5ca5e991072de79afc92c2cecca",
+      "id": "ldb-process--preproduction-0066",
+      "markdown": "Because this was a big budget AAA game, their experience goals also involved production value targets like \"high optical \\[motion capture] fidelity.\""
+    },
+    {
+      "text": "You might think this character animation goal has little to do with level design, but imagine a level that makes the mocap character animation look bad -- who has to change their work now, the level designer or the animator?&#x20;",
+      "hash": "7bfbb9472c316a5d3251157eddb893b84620ffa794ac03bc9ff2e2e3bf78aab6",
+      "id": "ldb-process--preproduction-0067",
+      "markdown": "You might think this character animation goal has little to do with level design, but imagine a level that makes the mocap character animation look bad -- who has to change their work now, the level designer or the animator?"
+    },
+    {
+      "text": "Because the entire team already agreed that mocap animation should have priority as a pillar, perhaps that prior consensus means the level designer should change their level to fit the existing animation.&#x20;",
+      "hash": "a5e9f3a8f4b4ae57591e6a72a4f34c2285e8039654922355aea3231e826cacdd",
+      "id": "ldb-process--preproduction-0068",
+      "markdown": "Because the entire team already agreed that mocap animation should have priority as a pillar, perhaps that prior consensus means the level designer should change their level to fit the existing animation."
+    },
+    {
+      "text": "In this way, pillars help us define what is important about our projects, and thus make more consistent and coherent decisions during development.",
+      "hash": "edd77bdc654b0b7eb69aa8067d9a1338b6b458998af05c16ed461ffe220f2f6e",
+      "id": "ldb-process--preproduction-0069",
+      "markdown": "In this way, pillars help us define what is important about our projects, and thus make more consistent and coherent decisions during development."
+    },
+    {
+      "text": "## Example: Psychonauts 2",
+      "hash": "936cb1124882b648a03cfa22a8d365b70b0e93fb7182d48c31f6726fbc04cade",
+      "id": "ldb-process--preproduction-0070",
+      "markdown": "## Example: Psychonauts 2"
+    },
+    {
+      "text": "Psychonauts 2 is a 3D platformer about exploring peoples' brains. In November 2016, Double Fine Studios made a pre-production with a vertical slice style \"art test\" prototype -- 5 years before the game's release in August 2021.",
+      "hash": "eafeb93732685e35e0c4b82fcf56130aaffe013487f1060db7d6deb9d3d77131",
+      "id": "ldb-process--preproduction-0071",
+      "markdown": "Psychonauts 2 is a 3D platformer about exploring peoples' brains. In November 2016, Double Fine Studios made a pre-production with a vertical slice style \"art test\" prototype -- 5 years before the game's release in August 2021."
+    },
+    {
+      "text": "As depicted in their official dev documentary video series [\"PsychOdyssey\"](https://www.youtube.com/playlist?list=PLIhLvue17Sd70y34zh2erWWpMyOnh4UN_) episode 8, the pre-production team focused on building out a core movement set, art style, and level design in Unreal Engine 4. While much of the core platforming mechanics carried over from the original Psychonauts 1, the team wanted to experiment with new ways the player's various psychic powers could interact with the platforming gameplay -- resulting in a telekinesis-with-movable-tightrope prototype mechanic that never appeared in the final game.&#x20;",
+      "hash": "fbcee254eefe5a488b0ff8e33028b176ffa160ef5e2cff9a88341015fea10155",
+      "id": "ldb-process--preproduction-0072",
+      "markdown": "As depicted in their official dev documentary video series [\"PsychOdyssey\"](https://www.youtube.com/playlist?list=PLIhLvue17Sd70y34zh2erWWpMyOnh4UN_) episode 8, the pre-production team focused on building out a core movement set, art style, and level design in Unreal Engine 4. While much of the core platforming mechanics carried over from the original Psychonauts 1, the team wanted to experiment with new ways the player's various psychic powers could interact with the platforming gameplay -- resulting in a telekinesis-with-movable-tightrope prototype mechanic that never appeared in the final game."
+    },
+    {
+      "text": "By the end of the dev cycle, there's still a lot of uncertainty and unanswered questions. Will this game be good? No one knows. The journey is just beginning.",
+      "hash": "7776f1ebbcffbf5aabae7dc5c0f694569181b81aad733b4642479b3417a8e3e3",
+      "id": "ldb-process--preproduction-0073",
+      "markdown": "By the end of the dev cycle, there's still a lot of uncertainty and unanswered questions. Will this game be good? No one knows. The journey is just beginning."
+    },
+    {
+      "text": "{% embed url=\"<https://www.youtube.com/watch?v=eaA0P2dDHSg&list=PLIhLvue17Sd70y34zh2erWWpMyOnh4UN_&index=9>\" %}\nDouble Fine PsychOdyssey · EP08: “A Couple Years of a Lot of Work” [(via YouTube)](https://www.youtube.com/watch?v=eaA0P2dDHSg\\&list=PLIhLvue17Sd70y34zh2erWWpMyOnh4UN_\\&index=9) uploaded 11 Feb 2023\n{% endembed %}",
+      "hash": "34f5bf080ef5cc3c8524cfa890ee553b529b383cb24b7558ae0e3798b40a9308",
+      "id": "ldb-process--preproduction-0074",
+      "markdown": "[外部视频或资料](https://www.youtube.com/watch?v=eaA0P2dDHSg&list=PLIhLvue17Sd70y34zh2erWWpMyOnh4UN_&index=9)\n\n\nDouble Fine PsychOdyssey · EP08: “A Couple Years of a Lot of Work” [(via YouTube)](https://www.youtube.com/watch?v=eaA0P2dDHSg\\&list=PLIhLvue17Sd70y34zh2erWWpMyOnh4UN_\\&index=9) uploaded 11 Feb 2023"
+    },
+    {
+      "text": "## Example: Dishonored 2, \"Clockwork Mansion\"",
+      "hash": "471face795a5f85afb37c5aa1e3e78884f6a6ebc36e8727a45bc6dca2e7a3166",
+      "id": "ldb-process--preproduction-0075",
+      "markdown": "## Example: Dishonored 2, \"Clockwork Mansion\""
+    },
+    {
+      "text": "Dishonored is a first person stealth action RPG series about exploring complex places. In Dishonored 2, there is a \"Clockwork Mansion\" level where the layout dynamically changes.&#x20;",
+      "hash": "e5c9e667ecb318601fa49755a64c5960be2bb458c98ae6b75fac68a51264860f",
+      "id": "ldb-process--preproduction-0076",
+      "markdown": "Dishonored is a first person stealth action RPG series about exploring complex places. In Dishonored 2, there is a \"Clockwork Mansion\" level where the layout dynamically changes."
+    },
+    {
+      "text": "Arkane Studios designer Dana Nightingale built a proof of concept pre-production prototype: ([Twitter thread](https://twitter.com/DanaENight/status/1448582302855045124))",
+      "hash": "27a03f1b397f96b87ce12ad6edc07058fbaeaf8085d601e5ffb82dc02529aaef",
+      "id": "ldb-process--preproduction-0077",
+      "markdown": "Arkane Studios designer Dana Nightingale built a proof of concept pre-production prototype: ([Twitter thread](https://twitter.com/DanaENight/status/1448582302855045124))"
+    },
+    {
+      "text": "> \"I created this proof of concept early in 2013, long before the map was greenlit to be included in the game, basically to say \"yes this could be amazing\" and \"yes I should work on it.\" It did both, but it would still be over a year before the map was officially OK'd.\n>\n> But sure, I could make a bunch of blocks animate however I wanted. What is possible using real level geometry? That's why I made this prototype. A bit less wild? Yes. But still clearly do-able.\n>\n> That prototype introduced the idea of rooms that were moved around like cargo containers and slotted into place, making the map's layout totally dynamic, but without transforming rooms. I am glad we didn't go in that direction.\n>\n> \\[...]\n>\n> After nearly a year of working on other prototypes it was time to revisit the Clockwork Mansion and finally get it validated. I made a new version with fewer twisty rooms, and more emphasis on the \"behind the scenes\" areas...\"\n>\n> \\-- [Dana Nightingale (@DanaENight), 14 October 2021](https://twitter.com/DanaENight/status/1448582302855045124)",
+      "hash": "48722454e6f3575d4fdeb077e02eef2ded592c7f825d81e64191f7b2327f932d",
+      "id": "ldb-process--preproduction-0078",
+      "markdown": "> \"I created this proof of concept early in 2013, long before the map was greenlit to be included in the game, basically to say \"yes this could be amazing\" and \"yes I should work on it.\" It did both, but it would still be over a year before the map was officially OK'd.\n>\n> But sure, I could make a bunch of blocks animate however I wanted. What is possible using real level geometry? That's why I made this prototype. A bit less wild? Yes. But still clearly do-able.\n>\n> That prototype introduced the idea of rooms that were moved around like cargo containers and slotted into place, making the map's layout totally dynamic, but without transforming rooms. I am glad we didn't go in that direction.\n>\n> \\[...]\n>\n> After nearly a year of working on other prototypes it was time to revisit the Clockwork Mansion and finally get it validated. I made a new version with fewer twisty rooms, and more emphasis on the \"behind the scenes\" areas...\"\n>\n> \\-- [Dana Nightingale (@DanaENight), 14 October 2021](https://twitter.com/DanaENight/status/1448582302855045124)"
+    },
+    {
+      "text": "To give you a sense of time scales here: this level spent 7 months in pre-production, then entered final layout / blockout about 18 months later.",
+      "hash": "592623be91bb10e4febe1d60826582daa52bbff6c2c43afee79ba01c93c50261",
+      "id": "ldb-process--preproduction-0079",
+      "markdown": "To give you a sense of time scales here: this level spent 7 months in pre-production, then entered final layout / blockout about 18 months later."
+    },
+    {
+      "text": "{% embed url=\"<https://www.youtube.com/watch?v=-BgynKsHKUo>\" %}\nvideo of internal Arkane prototype  [\"Clockwork Mansion Proof of Concept\"](https://www.youtube.com/watch?v=-BgynKsHKUo), recorded 5 Feb 2013 [by Dana Nightingale](https://twitter.com/DanaENight/status/1448582302855045124)\n{% endembed %}",
+      "hash": "ddd1a3f9607e62b6be342b5bba2c4f11e74eca0620e2579361c0053b595f4194",
+      "id": "ldb-process--preproduction-0080",
+      "markdown": "[外部视频或资料](https://www.youtube.com/watch?v=-BgynKsHKUo)\n\n\nvideo of internal Arkane prototype  [\"Clockwork Mansion Proof of Concept\"](https://www.youtube.com/watch?v=-BgynKsHKUo), recorded 5 Feb 2013 [by Dana Nightingale](https://twitter.com/DanaENight/status/1448582302855045124)"
+    },
+    {
+      "text": "## To review\\...",
+      "hash": "0deb4e54ff29cda0ec56942c5a56b796423d3516e1630c61cb2db7db0489c98a",
+      "id": "ldb-process--preproduction-0081",
+      "markdown": "## To review\\..."
+    },
+    {
+      "text": "* **Mechanics** are the repeated systems and interactions of a game.&#x20;\n  * **Core mechanics** are the most frequent, while secondary mechanics add occasional variety and finesse for more experienced players.\n* **Experience goals** are the player-facing design goals for your levels\n  * **Pillars** are the main design goals for your entire game. What do you want the player to learn, feel, or understand?\n* How much planning do you need? It depends.\n  * Small casual projects will be OK with small (or nonexistent) plans, big long-term projects may require a huge internal wiki.&#x20;\n  * **Pre-production planning helps developers coordinate and trust each other.**\n  * If you're prototyping new mechanics or game design elements, then **blockout a test map** with a big playground-style space.\n* Plans help you make things, but **plans always change.** Even after preproduction, while working in the middle of the project, you will almost always adjust your plans and improvise a redesign. That is OK.",
+      "hash": "291516e46cdd4ae95f734f9a49cc48ad8bd7f29c279b000fcf617160e6ad80de",
+      "id": "ldb-process--preproduction-0082",
+      "markdown": "* **Mechanics** are the repeated systems and interactions of a game. \n  * **Core mechanics** are the most frequent, while secondary mechanics add occasional variety and finesse for more experienced players.\n* **Experience goals** are the player-facing design goals for your levels\n  * **Pillars** are the main design goals for your entire game. What do you want the player to learn, feel, or understand?\n* How much planning do you need? It depends.\n  * Small casual projects will be OK with small (or nonexistent) plans, big long-term projects may require a huge internal wiki. \n  * **Pre-production planning helps developers coordinate and trust each other.**\n  * If you're prototyping new mechanics or game design elements, then **blockout a test map** with a big playground-style space.\n* Plans help you make things, but **plans always change.** Even after preproduction, while working in the middle of the project, you will almost always adjust your plans and improvise a redesign. That is OK."
+    },
+    {
+      "text": "## Now what?",
+      "hash": "8a68a8df4cf345b66f21f3d5bc2387465271a3ba0f17d198c37fdf4e1f41f504",
+      "id": "ldb-process--preproduction-0083",
+      "markdown": "## Now what?"
+    },
+    {
+      "text": "* Pre-production in more detail:\n  * [**Research**](/process/preproduction/research.md) is vital for projects focusing on story or realism.\n  * Single player projects require special attention to [**pacing**](/process/preproduction/pacing.md).\n  * Projects often start too big and must be [**scoped**](/process/preproduction/scope.md) down.\n  * Big narrative projects benefit from [**worldbuilding**](/process/preproduction/worldbuilding.md).\n* Or you might move on to the [**layout**](/process/layout.md) phase of level design.",
+      "hash": "bcd1de79551deeb95bffef434c74fd05fbbad3ff5392cc1c3b4553ed7eb9d01c",
+      "id": "ldb-process--preproduction-0084",
+      "markdown": "* Pre-production in more detail:\n  * [**Research**](https://book.leveldesignbook.com/process/preproduction/research.md) is vital for projects focusing on story or realism.\n  * Single player projects require special attention to [**pacing**](https://book.leveldesignbook.com/process/preproduction/pacing.md).\n  * Projects often start too big and must be [**scoped**](https://book.leveldesignbook.com/process/preproduction/scope.md) down.\n  * Big narrative projects benefit from [**worldbuilding**](https://book.leveldesignbook.com/process/preproduction/worldbuilding.md).\n* Or you might move on to the [**layout**](https://book.leveldesignbook.com/process/layout.md) phase of level design."
+    },
+    {
+      "text": "### Further reading and resources",
+      "hash": "3d96822b2bd55d30c4dc2c77de813a907b5bc0aeb212632252629a975326066d",
+      "id": "ldb-process--preproduction-0085",
+      "markdown": "### Further reading and resources"
+    },
+    {
+      "text": "* [**\"A Series of First Steps - Overcoming the Digital Blank Page\"** by Seth Marinello](https://www.youtube.com/watch?v=R75g3elj7y4) (GDC 2014)\n* [**\"An Approach to Holistic Level Design\"** by Steve Lee](https://www.youtube.com/watch?v=CpOoTAVeEcU) (GDC 2017)\n* [**\"Finding Duskers: Innovation Through Better Design Pillars\"** by Tim Keenan](https://www.youtube.com/watch?v=kzQDVtysXjA) (GDC 2017)\n* [**\"A Playful Production Process\"**](https://www.playfulproductionprocess.com/) (2021) by Richard Lemarchand is an approachable textbook that introduces game production methods, ideal for late high school / university students.\n* [Pre-production (Wikipedia)](https://en.wikipedia.org/wiki/Pre-production) is a formalized process for film and music industries.",
+      "hash": "a1b3f8fd06555e1497bd765392b648f3bc1b4fe1f573c171ee0f0f321d2ce101",
+      "id": "ldb-process--preproduction-0086",
+      "markdown": "* [**\"A Series of First Steps - Overcoming the Digital Blank Page\"** by Seth Marinello](https://www.youtube.com/watch?v=R75g3elj7y4) (GDC 2014)\n* [**\"An Approach to Holistic Level Design\"** by Steve Lee](https://www.youtube.com/watch?v=CpOoTAVeEcU) (GDC 2017)\n* [**\"Finding Duskers: Innovation Through Better Design Pillars\"** by Tim Keenan](https://www.youtube.com/watch?v=kzQDVtysXjA) (GDC 2017)\n* [**\"A Playful Production Process\"**](https://www.playfulproductionprocess.com/) (2021) by Richard Lemarchand is an approachable textbook that introduces game production methods, ideal for late high school / university students.\n* [Pre-production (Wikipedia)](https://en.wikipedia.org/wiki/Pre-production) is a formalized process for film and music industries."
+    }
+  ],
+  "retired": [],
+  "translations": {},
+  "assets": {
+    "https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-Lu0Lt2ruOZaLIEhc6aC%2F-Lu0OSY621H8Jz2LDst-%2Fmario64_manual_scan_export.png?alt=media&token=7014aac0-a6a5-410c-b9e1-3e4860a0df45": "书架/01-书籍/The Level Design Book/附件/eadd5c6accd62ec3341991d6.png",
+    "https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-MkpFP8S7JDcg3iYHtOq%2F-MkpFWqnhjc1yVFu-701%2FLDB_DonkeyKong_Miyamoto_DesignDocument_Scan.jpg?alt=media&token=d8630b4e-8c19-4ed5-b42e-aa46a655e709": "书架/01-书籍/The Level Design Book/附件/b29622917789e6e4dc5e2461.jpg",
+    "https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-LtVT8pJjInrrHVCovzy%2Fuploads%2FoukKfHK4tlcfHhj6vNtl%2FLDB_ZeldaWindwaker_Blockout_Metrics_TestMaps_TCRF.jpg?alt=media&token=8f435460-862a-4e42-bf09-6d12157f4328": "书架/01-书籍/The Level Design Book/附件/08ffe025079907e0e4756113.jpg",
+    "https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-Lu4KBQwhlYBmS5t08B3%2F-Lu4L3eYTLmJ2R1zNvy9%2Fgod-of-war_design-pillars_2018.jpg?alt=media&token=00f60360-fc8e-47eb-80fb-fba092ea7969": "书架/01-书籍/The Level Design Book/附件/0f99d020a0bccdb5bda152b3.jpg",
+    "https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-LtVT8pJjInrrHVCovzy%2Fuploads%2Fwv5Xj1TduELkDIevP0i1%2FLDB_DeadStaticDrive_LeenaVanDeventer_DSDnoun-verbdiagramCORE.jpg?alt=media&token=aca22e02-374d-4149-b13d-70aea8e6d3e1": "书架/01-书籍/The Level Design Book/附件/97f10b1a1768a901b3b1ea61.jpg"
+  },
+  "remoteHash": "baaf546e76de86b118d90b8c39f2a89d5fbb87efa3e94041fc35cedb768e896a",
+  "syncedAt": "2026-11-13T09:06:54.565Z",
+  "originalPath": "书架/01-书籍/The Level Design Book/英文原文/004-process--preproduction.md",
+  "translationPath": "书架/01-书籍/The Level Design Book/中文译文/004-process--preproduction.md",
+  "readingPath": "书架/01-书籍/The Level Design Book/双语正文/004-process--preproduction.md",
+  "chineseHash": "fa1d6a6aeb924f3b22a20973f34ee796c1acfff5c158d2fd28fda029882cf13d",
+  "chinesePath": "process/pre_production/README.md",
+  "chineseRevision": "62abae7ef9f35cc168bbe8fd957270a5962c19e7",
+  "localHashes": {
+    "书架/01-书籍/The Level Design Book/英文原文/004-process--preproduction.md": "16c060afe51b60f77a9471acf30aafe0cf489053d8fab5df2a4f15b89e0cf5ed",
+    "书架/01-书籍/The Level Design Book/中文译文/004-process--preproduction.md": "f56aa0bef3b2df67b79ceec275f38f0477e2fe1ce0a72385edb5eb64eca2f62b",
+    "书架/01-书籍/The Level Design Book/双语正文/004-process--preproduction.md": "8c3271f5adcb672fc8fed03176e1f4bb29f63a4d35299bb0f5aad17a4169a701"
+  }
+}

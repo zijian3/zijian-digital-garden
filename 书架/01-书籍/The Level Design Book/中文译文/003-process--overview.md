@@ -1,0 +1,443 @@
+---
+type: bilingual-translation
+book_id: level-design-book-study
+translation_source: AI 初译或助手校译，社区译文仅作对照
+---
+
+# How to make a level：中文译文
+
+<!-- id: ldb-process--overview-0001 -->
+
+# 如何制作关卡
+
+^ldb-process--overview-0001
+
+<!-- id: ldb-process--overview-0002 -->
+
+电子游戏关卡设计的一般工作流程与概念概述
+
+^ldb-process--overview-0002
+
+<!-- id: ldb-process--overview-0003 -->
+
+大多数 3D 关卡设计项目都会经历以下流程：
+
+^ldb-process--overview-0003
+
+<!-- id: ldb-process--overview-0004 -->
+
+1. [**前期制作**](https://book.leveldesignbook.com/process/preproduction.md)：规划核心创意和整体体验设计。
+2. [**战斗设计**](https://book.leveldesignbook.com/process/combat.md) **（可选）**：对于包含战斗的游戏，定义玩家与各类敌人如何交互。
+3. [**布局设计**](https://book.leveldesignbook.com/process/layout.md)**：**绘制关卡的二维俯视草图。
+4. [**白盒搭建**](https://book.leveldesignbook.com/process/blockout.md)**：**在游戏中搭建基础的三维关卡雏形，并进行试玩测试。
+5. [**脚本编写**](https://book.leveldesignbook.com/process/scripting.md)：整合事件与行为（任务、委托、门、按钮、AI）。
+6. [**灯光设计**](https://book.leveldesignbook.com/process/lighting.md)**：**布置光源，增强空间纵深感与可读性。
+7. [**场景美术**](https://book.leveldesignbook.com/process/env-art.md)：通过道具与布景，对关卡进行“美术加工”。
+8. [**发布**](https://book.leveldesignbook.com/process/release.md)：为项目编写文档、开展宣传并正式发布。
+
+^ldb-process--overview-0004
+
+<!-- id: ldb-process--overview-0005 -->
+
+如果你不知道从哪里开始，不妨把所有步骤都做一遍。随着经验的积累，你会逐渐明白什么时候该跳过某个阶段，什么时候该在某个阶段投入更多精力。
+
+^ldb-process--overview-0005
+
+<!-- id: ldb-process--overview-0006 -->
+
+![[书架/01-书籍/The Level Design Book/附件/00bebba7f3a1f8c7c6486fc8.jpg]]
+
+*Dave“DaveJ”Johnston 为《反恐精英 1.6》制作的 de\_dust 地图中的地下通道*
+
+^ldb-process--overview-0006
+
+<!-- id: ldb-process--overview-0007 -->
+
+## 按需调整流程
+
+^ldb-process--overview-0007
+
+<!-- id: ldb-process--overview-0008 -->
+
+每个关卡或项目的需求都不同。制作关卡并没有一种万无一失的通用方法。
+
+^ldb-process--overview-0008
+
+<!-- id: ldb-process--overview-0009 -->
+
+* **团队项目**需要更充分的[**前期制作**](https://book.leveldesignbook.com/process/preproduction.md)与规划，例如拟定[节奏](https://book.leveldesignbook.com/process/preproduction/pacing.md)大纲、绘制[布局](https://book.leveldesignbook.com/process/layout.md)图。缺少充分的沟通和文档，团队成员就无法协作。
+* [**战斗**](https://book.leveldesignbook.com/process/combat.md)**游戏／多人地图**需要在[**白盒搭建**](https://book.leveldesignbook.com/process/blockout.md)阶段投入更多时间，调整[遭遇战](https://book.leveldesignbook.com/process/combat/encounter.md)和[地图平衡](https://book.leveldesignbook.com/process/combat/balance.md)，并着重开展[**试玩测试**](https://book.leveldesignbook.com/process/blockout/playtesting.md)**。**
+* **注重**[**叙事**](https://book.leveldesignbook.com/process/env-art/storytelling.md)**的单人关卡**，从漫长的白盒阶段中获得的收益相对较少。这听起来可能很诱人，但实际上却是一种毫无确定性可言的特殊地狱。一个故事究竟到什么程度才算“足够好”？你需要对[脚本](https://book.leveldesignbook.com/process/scripting.md)和[场景美术](https://book.leveldesignbook.com/process/env-art.md)进行大量迭代。如果故事发生变化，你就得把所有东西重做一遍，而且很难让各个部分始终保持一致。你玩过剧情不知所云的游戏吗？你的游戏很可能也会变成那样。
+
+^ldb-process--overview-0009
+
+<!-- id: ldb-process--overview-0010 -->
+
+## 流程概览
+
+^ldb-process--overview-0010
+
+<!-- id: ldb-process--overview-0011 -->
+
+### 1. [前期制作](https://book.leveldesignbook.com/process/preproduction.md)
+
+^ldb-process--overview-0011
+
+<!-- id: ldb-process--overview-0012 -->
+
+**前期制作**就是规划项目的基本形态与范围。这个项目要做什么？设计目标和限制条件是什么？
+
+^ldb-process--overview-0012
+
+<!-- id: ldb-process--overview-0013 -->
+
+初学者往往完全忽略项目规划，而经验丰富的设计师有时又会规划过度。大型商业工作室通常会花上几个月，甚至几年来进行前期制作。团队协作时，这个阶段非常重要，因为大家需要在此时统一预期。如果你只是出于爱好独自制作，少做一些规划可能也无妨。
+
+^ldb-process--overview-0013
+
+<!-- id: ldb-process--overview-0014 -->
+
+前期制作的规划通常采用文本文档、带有可移动卡片的看板，以及电子表格等形式。
+
+^ldb-process--overview-0014
+
+<!-- id: ldb-process--overview-0015 -->
+
+*关于概念规划的更多内容，请参阅*[*前期制作*](https://book.leveldesignbook.com/process/preproduction.md)
+
+^ldb-process--overview-0015
+
+<!-- id: ldb-process--overview-0016 -->
+
+![[书架/01-书籍/The Level Design Book/附件/1a3d516f24aa684afd5d3560.jpg]]
+
+*《最后生还者》（顽皮狗）的内部规划看板照片，出自维多利亚和阿尔伯特博物馆的“电子游戏”展览*
+
+^ldb-process--overview-0016
+
+<!-- id: ldb-process--overview-0017 -->
+
+### 2. [战斗设计](https://book.leveldesignbook.com/process/combat.md)（可选）
+
+^ldb-process--overview-0017
+
+<!-- id: ldb-process--overview-0018 -->
+
+如果你的项目以战斗为核心，那么一场典型的战斗是什么样的，又由哪些部分组成？玩家如何做准备？怎样才能让战斗富于变化、保持新鲜感？
+
+^ldb-process--overview-0018
+
+<!-- id: ldb-process--overview-0019 -->
+
+战斗也是一种游戏系统或机制。你应该在为其制作关卡*之前*，明确这些体验设计目标。
+
+^ldb-process--overview-0019
+
+<!-- id: ldb-process--overview-0020 -->
+
+如果你从零开始制作一款包含战斗的游戏，就得等程序员和美术人员实现战斗功能，并让战斗信息清晰可辨，战斗才会有“好手感”。你基本上得把整个游戏做出来，才知道战斗的实际体验如何！由于工作量很大，我们建议你为现有的战斗游戏制作模组，这样就能利用现成且经过实战检验的系统来练习。
+
+^ldb-process--overview-0020
+
+<!-- id: ldb-process--overview-0021 -->
+
+*有关设计战斗、武器和敌人的更多内容，参见* [*战斗设计*](https://book.leveldesignbook.com/process/combat.md)*。*
+
+^ldb-process--overview-0021
+
+<!-- id: ldb-process--overview-0022 -->
+
+*推荐用于制作模组的战斗游戏列表，参见* [*工具*](https://book.leveldesignbook.com/appendix/tools.md)*。*
+
+^ldb-process--overview-0022
+
+<!-- id: ldb-process--overview-0023 -->
+
+![[书架/01-书籍/The Level Design Book/附件/3308af44e5a9bfadbb105309.png]]
+
+*展示《战神》（2018）中女武神首领招式矩阵的分析表格，作者：Jason de Heras（来自 Twitter）*
+
+^ldb-process--overview-0023
+
+<!-- id: ldb-process--overview-0024 -->
+
+### 3. [关卡布局](https://book.leveldesignbook.com/process/layout.md)
+
+^ldb-process--overview-0024
+
+<!-- id: ldb-process--overview-0025 -->
+
+**关卡布局**是关卡的基本结构，通常用二维平面图表示其中的核心区域和元素。
+
+^ldb-process--overview-0025
+
+<!-- id: ldb-process--overview-0026 -->
+
+对于小型的个人业余项目，一张简单的布局草图，哪怕只是随手涂画，也可能够用了。
+
+^ldb-process--overview-0026
+
+<!-- id: ldb-process--overview-0027 -->
+
+对于团队项目或大型项目，详细的布局图是重要的沟通工具。没有人能读懂你的心思；如果你不把想法画出来、说清楚，就没人知道你想要什么。
+
+^ldb-process--overview-0027
+
+<!-- id: ldb-process--overview-0028 -->
+
+布局图通常是俯视的二维平面图，不过等轴测图和透视图也很常见。记住，重点不是成为出色的画家，而是沟通！这张图是一份直观的规划，说明玩家能去哪里、能做什么。
+
+^ldb-process--overview-0028
+
+<!-- id: ldb-process--overview-0029 -->
+
+*有关以图示方式规划空间的更多内容，参见* [*关卡布局*](https://book.leveldesignbook.com/process/layout.md)
+
+^ldb-process--overview-0029
+
+<!-- id: ldb-process--overview-0030 -->
+
+![[书架/01-书籍/The Level Design Book/附件/9f751eb812abd7aa45beb618.jpg]]
+
+*Robin Walker 为《军团要塞：经典》多人地图“Warpath”绘制的布局图*
+
+^ldb-process--overview-0030
+
+<!-- id: ldb-process--overview-0031 -->
+
+### 4. [搭建白盒](https://book.leveldesignbook.com/process/blockout.md)
+
+^ldb-process--overview-0031
+
+<!-- id: ldb-process--overview-0032 -->
+
+**白盒**是可供游玩的关卡初稿，由简单、细节较少的块状三维形体搭建而成。
+
+^ldb-process--overview-0032
+
+<!-- id: ldb-process--overview-0033 -->
+
+我们将关卡的基本结构做成原型，以便在游戏引擎中进行游玩测试。游玩测试能帮助我们判断关卡是太小还是太大、令人困惑还是富有乐趣、平衡合理还是存在严重缺陷，等等。
+
+^ldb-process--overview-0033
+
+<!-- id: ldb-process--overview-0034 -->
+
+对于任何包含战斗的游戏，或任何重新布置房间就可能显著改变玩家行为的游戏，这种游玩测试都很重要。如果你发现某个房间的设计行不通，那么在它还只是由简单形体构成时，修改起来就更容易。
+
+^ldb-process--overview-0034
+
+<!-- id: ldb-process--overview-0035 -->
+
+白盒文件是加载到游戏引擎中的可玩关卡文件或场景文件。
+
+^ldb-process--overview-0035
+
+<!-- id: ldb-process--overview-0036 -->
+
+*有关在游戏内制作三维原型的更多内容，参见* [*搭建白盒*](https://book.leveldesignbook.com/process/blockout.md)
+
+^ldb-process--overview-0036
+
+<!-- id: ldb-process--overview-0037 -->
+
+![[书架/01-书籍/The Level Design Book/附件/6754182812eeae5abd118b31.jpg]]
+
+*《神秘海域4》（顽皮狗）的悬崖关卡白盒截图，作者：Em Schatz*
+
+^ldb-process--overview-0037
+
+<!-- id: ldb-process--overview-0038 -->
+
+### 5. [编写脚本](https://book.leveldesignbook.com/process/scripting.md)
+
+^ldb-process--overview-0038
+
+<!-- id: ldb-process--overview-0039 -->
+
+**编写脚本**就是将行为、事件和游戏逻辑整合到关卡中。
+
+^ldb-process--overview-0039
+
+<!-- id: ldb-process--overview-0040 -->
+
+[编写门的脚本](https://book.leveldesignbook.com/process/scripting/doors.md)是游戏开发中最困难的问题之一。火车和移动平台甚至更加复杂。最好先从按钮和收集品入手。
+
+^ldb-process--overview-0040
+
+<!-- id: ldb-process--overview-0041 -->
+
+任务目标、任务、过场动画、动作编排，以及各种 AI 控制 / 战斗 / [遭遇战设计](https://book.leveldesignbook.com/process/combat/encounter.md)，往往都依赖脚本。如果你害怕写代码，也不用担心，许多游戏引擎和工具集都提供了专门的脚本语言和工具，可以简化编程过程。
+
+^ldb-process--overview-0041
+
+<!-- id: ldb-process--overview-0042 -->
+
+关卡设计领域往往不够重视脚本编写者，但正是脚本让关卡显得“鲜活”，也是将地图转化为体验的关键。
+
+^ldb-process--overview-0042
+
+<!-- id: ldb-process--overview-0043 -->
+
+*关于如何让关卡中的事物运作起来，详见*[*编写脚本*](https://book.leveldesignbook.com/process/scripting.md)
+
+^ldb-process--overview-0043
+
+<!-- id: ldb-process--overview-0044 -->
+
+![[书架/01-书籍/The Level Design Book/附件/e5269bda62612df7a9c02fc1.jpg]]
+
+*在《Gone Home》的早期版本中，门还不能正常运作……出自 Johnnemann Nordhagen 的博客文章《Code Judo》*
+
+^ldb-process--overview-0044
+
+<!-- id: ldb-process--overview-0045 -->
+
+### 6. [灯光](https://book.leveldesignbook.com/process/lighting.md)
+
+^ldb-process--overview-0045
+
+<!-- id: ldb-process--overview-0046 -->
+
+**灯光**为白盒增添阴影和纵深感，帮助玩家理解关卡的基本形态。
+
+^ldb-process--overview-0046
+
+<!-- id: ldb-process--overview-0047 -->
+
+没有光照，3D 游戏世界就会更像一幅平面的 2D 图像，玩家也很难估测距离或理解完整的布局。光与影还可以提供掩护，或构成战斗玩法中不可或缺的一层信息。
+
+^ldb-process--overview-0047
+
+<!-- id: ldb-process--overview-0048 -->
+
+虽然游戏行业通常更多地将灯光视为场景美术中起装饰作用的一环，但我们认为，灯光具有关键的玩法功能，其设计制作必须与关卡设计师深入协商。
+
+^ldb-process--overview-0048
+
+<!-- id: ldb-process--overview-0049 -->
+
+*关于服务于玩法的灯光设计，详见*[*灯光*](https://book.leveldesignbook.com/process/lighting.md)*。*
+
+^ldb-process--overview-0049
+
+<!-- id: ldb-process--overview-0050 -->
+
+![[书架/01-书籍/The Level Design Book/附件/813c88184716ead3996e08d3.jpg]]
+
+
+
+包含光源实体的中世纪场景灯光练习，[作者：Harley Wilson（来自 Artstation.com）](https://www.artstation.com/artwork/lBLzJ)
+
+^ldb-process--overview-0050
+
+<!-- id: ldb-process--overview-0051 -->
+
+### 7. [场景美术](https://book.leveldesignbook.com/process/env-art.md)
+
+^ldb-process--overview-0051
+
+<!-- id: ldb-process--overview-0052 -->
+
+当你对关卡的整体结构与流程有了足够把握后，就可以开始添加更多**场景美术**内容，也就是视觉细节。
+
+^ldb-process--overview-0052
+
+<!-- id: ldb-process--overview-0053 -->
+
+**美术细化**就是添加这些细节的过程。大多数项目都需要进行多轮美术细化。
+
+^ldb-process--overview-0053
+
+<!-- id: ldb-process--overview-0054 -->
+
+很多人认为，美术细化是“好玩的部分”。初学者往往在规划、布局设计或白盒搭建尚不充分时，就过早地投入美术细化。过早进行美术细化会让早期的设计错误难以纠正，因为修改关卡意味着要重做所有美术内容，代价会变得“高昂”。所以，克制住这股冲动！别急着进行美术细化！
+
+^ldb-process--overview-0054
+
+<!-- id: ldb-process--overview-0055 -->
+
+*关于如何让关卡更美观，详见* [*场景美术*](https://book.leveldesignbook.com/process/env-art.md)
+
+^ldb-process--overview-0055
+
+<!-- id: ldb-process--overview-0056 -->
+
+![[书架/01-书籍/The Level Design Book/附件/e6fc23b9c13e59852a84949e.gif]]
+
+*《狙击精英》中雪地军事码头关卡开发过程的 GIF 动画*
+
+^ldb-process--overview-0056
+
+<!-- id: ldb-process--overview-0057 -->
+
+### 8. [发布](https://book.leveldesignbook.com/process/release.md)
+
+^ldb-process--overview-0057
+
+<!-- id: ldb-process--overview-0058 -->
+
+项目完成后，就该**发布**了，并确保你的受众能接触到它。
+
+^ldb-process--overview-0058
+
+<!-- id: ldb-process--overview-0059 -->
+
+对于商业项目来说，游戏上线只是噩梦的开始——你必须继续推广和宣传项目，评估用户反馈，发布漏洞修复补丁，甚至还要在上线后开发追加内容。
+
+^ldb-process--overview-0059
+
+<!-- id: ldb-process--overview-0060 -->
+
+对于用于个人作品集的项目，你必须做好关卡设计的文档记录，否则就没人能理解你做了什么。没有有效的文档，这个项目基本上就等于不存在。
+
+^ldb-process--overview-0060
+
+<!-- id: ldb-process--overview-0061 -->
+
+初学者往往没有在发布阶段投入足够的时间，以为作品会自己说话——*但如果没人知道它的存在，你的作品就连一个听众都没有。*
+
+^ldb-process--overview-0061
+
+<!-- id: ldb-process--overview-0062 -->
+
+*关于发布关卡或制作作品集的更多内容，详见* [*发布*](https://book.leveldesignbook.com/process/release.md)*。*
+
+^ldb-process--overview-0062
+
+<!-- id: ldb-process--overview-0063 -->
+
+## 回顾
+
+^ldb-process--overview-0063
+
+<!-- id: ldb-process--overview-0064 -->
+
+关卡设计通常包含多个步骤，大致按以下顺序进行：（1）前期制作，（2）战斗设计（非战斗游戏除外），（3）关卡布局，（4）搭建白盒，（5）编写脚本，（6）打光，（7）场景美术，（8）发布。
+
+^ldb-process--overview-0064
+
+<!-- id: ldb-process--overview-0065 -->
+
+但每个项目都不同。有时你可能想跳过布局阶段，或延长脚本编写阶段，或先做场景美术再编写脚本，等等。
+
+^ldb-process--overview-0065
+
+<!-- id: ldb-process--overview-0066 -->
+
+如果项目还处于早期，或者你刚开始从事关卡设计，那么最好把各个步骤都尝试一遍，直到找到最适合自己的流程。
+
+^ldb-process--overview-0066
+
+<!-- id: ldb-process--overview-0067 -->
+
+## 接下来做什么？
+
+^ldb-process--overview-0067
+
+<!-- id: ldb-process--overview-0068 -->
+
+* 从头开始——了解关卡设计的[前期制作](https://book.leveldesignbook.com/process/preproduction.md)。哪怕只做一点规划，也会有很大帮助，让你弄清楚自己到底在做什么。
+* 在日常工作中，大多数关卡设计师通常会把精力集中在[关卡布局](https://book.leveldesignbook.com/process/layout.md)和[白盒搭建](https://book.leveldesignbook.com/process/blockout.md)上。
+
+^ldb-process--overview-0068

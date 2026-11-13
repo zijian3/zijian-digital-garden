@@ -1,0 +1,851 @@
+{
+  "id": "process--overview",
+  "title": "How to make a level",
+  "url": "https://book.leveldesignbook.com/process/overview.md",
+  "description": "Overview of general workflow and concepts for video game level design",
+  "order": 3,
+  "blocks": [
+    {
+      "text": "# How to make a level",
+      "hash": "ba78fe7a3c287c73ddaf18754cabb7ccf58244e918636805d4d6d50a6491cd3f",
+      "id": "ldb-process--overview-0001",
+      "markdown": "# How to make a level"
+    },
+    {
+      "text": "Overview of general workflow and concepts for video game level design",
+      "hash": "dfff09bef2c72788a5321133fce17a942451e83c30d569c9c63aaed51493036f",
+      "id": "ldb-process--overview-0002",
+      "markdown": "Overview of general workflow and concepts for video game level design"
+    },
+    {
+      "text": "Most 3D level design projects involve this process:",
+      "hash": "d8e3abc6ad44c58243261ded2fbbed1d90328fb9e6d15b92e06462520fcd1d9f",
+      "id": "ldb-process--overview-0003",
+      "markdown": "Most 3D level design projects involve this process:"
+    },
+    {
+      "text": "1. [**Pre-production**](/process/preproduction.md): plan out the big ideas and overall experience design.\n2. [**Combat**](/process/combat.md) **(optional)**: for combat games, define how player(s) and enemy types interact.\n3. [**Layout**](/process/layout.md)**:** sketch a visual top-down 2D plan for a level.\n4. [**Blockout**](/process/blockout.md)**:** build a basic in-game 3D rough draft and playtest it.\n5. [**Scripting**](/process/scripting.md): integrate events and behaviors (missions, quests, doors, buttons, AI)\n6. [**Lighting**](/process/lighting.md)**:** arrange light sources for depth and readability\n7. [**Environment Art**](/process/env-art.md): \"art pass\" the level with props and set dressing\n8. [**Release**](/process/release.md): document, publicize, and publish the project.",
+      "hash": "850aac00cfd982b3731a203205759780e437950927950d718e928bcf97f5db88",
+      "id": "ldb-process--overview-0004",
+      "markdown": "1. [**Pre-production**](https://book.leveldesignbook.com/process/preproduction.md): plan out the big ideas and overall experience design.\n2. [**Combat**](https://book.leveldesignbook.com/process/combat.md) **(optional)**: for combat games, define how player(s) and enemy types interact.\n3. [**Layout**](https://book.leveldesignbook.com/process/layout.md)**:** sketch a visual top-down 2D plan for a level.\n4. [**Blockout**](https://book.leveldesignbook.com/process/blockout.md)**:** build a basic in-game 3D rough draft and playtest it.\n5. [**Scripting**](https://book.leveldesignbook.com/process/scripting.md): integrate events and behaviors (missions, quests, doors, buttons, AI)\n6. [**Lighting**](https://book.leveldesignbook.com/process/lighting.md)**:** arrange light sources for depth and readability\n7. [**Environment Art**](https://book.leveldesignbook.com/process/env-art.md): \"art pass\" the level with props and set dressing\n8. [**Release**](https://book.leveldesignbook.com/process/release.md): document, publicize, and publish the project."
+    },
+    {
+      "text": "If you don't know where to start, try doing everything. With more experience, you will learn when to skip or expand a phase.",
+      "hash": "3c37d0d4a27e9811f0b638db337606ee2ca264578c04e8c0d57ba91cd6f6e6a9",
+      "id": "ldb-process--overview-0005",
+      "markdown": "If you don't know where to start, try doing everything. With more experience, you will learn when to skip or expand a phase."
+    },
+    {
+      "text": "![underpass in de\\_dust by Dave \"DaveJ\" Johnston, for Counter-Strike 1.6](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-Lu58xf7oEP7GGmBzX1_%2F-Lu59-ymdYcYVhp24tQN%2Fresearch_dust_underpass.jpg?alt=media\\&token=0a598225-b30d-46fa-8e67-f8c65e07a62a)",
+      "hash": "84fb04c1f24a765535bf2feb032c40ee846428c87fe91fc2aa78f1db509dfeb5",
+      "id": "ldb-process--overview-0006",
+      "markdown": "![[书架/01-书籍/The Level Design Book/附件/00bebba7f3a1f8c7c6486fc8.jpg]]\n\n*underpass in de\\_dust by Dave \"DaveJ\" Johnston, for Counter-Strike 1.6*"
+    },
+    {
+      "text": "## Tailor the process",
+      "hash": "8819507499f38c6a8d73036e644e266c5d6790198452b8fc6cfb771f823bdf89",
+      "id": "ldb-process--overview-0007",
+      "markdown": "## Tailor the process"
+    },
+    {
+      "text": "Every level / project has different needs. There is no single foolproof way to make a level.",
+      "hash": "ebd9e319874754c2729979bef6c2460654fef8607361f33420030b0451fe8fa6",
+      "id": "ldb-process--overview-0008",
+      "markdown": "Every level / project has different needs. There is no single foolproof way to make a level."
+    },
+    {
+      "text": "* **Group projects** need more [**pre-production**](/process/preproduction.md) and planning, like [pacing](/process/preproduction/pacing.md) outlines and [layout](/process/layout.md) drawings. Without enough communication and documentation, collaborators can't collaborate.\n* [**Combat**](/process/combat.md) **games / multiplayer maps** need more [**blockout**](/process/blockout.md) time to tune [encounters](/process/combat/encounter.md) and [map balance](/process/combat/balance.md) with a strong focus on [**playtesting**](/process/blockout/playtesting.md)**.**\n* **Single player levels with a** [**storytelling**](/process/env-art/storytelling.md) **focus** benefit less from a long blockout period. That may sound appealing but it's actually a special hell with zero certainty. When is a story \"good enough\"? You'll need a lot of iterations on [scripting](/process/scripting.md) and [environment art](/process/env-art.md). If your story changes, you'll have to redo everything, and it's hard to keep everything in sync. Ever play a game where the story doesn't make sense? That's probably going to be your game too.",
+      "hash": "6b926df1f1702017766b2edc1b93ec6cb6eaa6f67cfb37481c94a9a0dfe9c09f",
+      "id": "ldb-process--overview-0009",
+      "markdown": "* **Group projects** need more [**pre-production**](https://book.leveldesignbook.com/process/preproduction.md) and planning, like [pacing](https://book.leveldesignbook.com/process/preproduction/pacing.md) outlines and [layout](https://book.leveldesignbook.com/process/layout.md) drawings. Without enough communication and documentation, collaborators can't collaborate.\n* [**Combat**](https://book.leveldesignbook.com/process/combat.md) **games / multiplayer maps** need more [**blockout**](https://book.leveldesignbook.com/process/blockout.md) time to tune [encounters](https://book.leveldesignbook.com/process/combat/encounter.md) and [map balance](https://book.leveldesignbook.com/process/combat/balance.md) with a strong focus on [**playtesting**](https://book.leveldesignbook.com/process/blockout/playtesting.md)**.**\n* **Single player levels with a** [**storytelling**](https://book.leveldesignbook.com/process/env-art/storytelling.md) **focus** benefit less from a long blockout period. That may sound appealing but it's actually a special hell with zero certainty. When is a story \"good enough\"? You'll need a lot of iterations on [scripting](https://book.leveldesignbook.com/process/scripting.md) and [environment art](https://book.leveldesignbook.com/process/env-art.md). If your story changes, you'll have to redo everything, and it's hard to keep everything in sync. Ever play a game where the story doesn't make sense? That's probably going to be your game too."
+    },
+    {
+      "text": "## Process overview",
+      "hash": "3feef0003b4dacfce61bbc519aa2de7e4898d7aee254124ef77a05cad1a3be2c",
+      "id": "ldb-process--overview-0010",
+      "markdown": "## Process overview"
+    },
+    {
+      "text": "### 1. [Pre-production](/process/preproduction.md)",
+      "hash": "c6c27beae59199a13f981e1541e7dd8d0839258388cb35290ad454055b1d549d",
+      "id": "ldb-process--overview-0011",
+      "markdown": "### 1. [Pre-production](https://book.leveldesignbook.com/process/preproduction.md)"
+    },
+    {
+      "text": "**Pre-production** is about planning the basic shape and scope of the project. What is the project about? What are the design goals and constraints?",
+      "hash": "9b4d18494f2214c1d8702c7fb49c61cf415ad7f1931ce55b7f51344243676a5c",
+      "id": "ldb-process--overview-0012",
+      "markdown": "**Pre-production** is about planning the basic shape and scope of the project. What is the project about? What are the design goals and constraints?"
+    },
+    {
+      "text": "Beginners often neglect project planning entirely, while experienced designers sometimes over-plan. Big commercial studios often spend months or even years in pre-production. When collaborating in a group, this phase is very important because this is when you all align your expectations. When working solo as a hobbyist, you can probably get away with less planning.",
+      "hash": "26827420b4db05fc9a7fa4879ae874ed842378f36223881376e10fa67c65a317",
+      "id": "ldb-process--overview-0013",
+      "markdown": "Beginners often neglect project planning entirely, while experienced designers sometimes over-plan. Big commercial studios often spend months or even years in pre-production. When collaborating in a group, this phase is very important because this is when you all align your expectations. When working solo as a hobbyist, you can probably get away with less planning."
+    },
+    {
+      "text": "Pre-production plans are usually text documents, boards with movable cards, and spreadsheets.",
+      "hash": "9b05869942c4849a6314f27984f6b7910df87d934d2b75ecfa0ebeade2ad4a80",
+      "id": "ldb-process--overview-0014",
+      "markdown": "Pre-production plans are usually text documents, boards with movable cards, and spreadsheets."
+    },
+    {
+      "text": "&#x20;   *For more on conceptual planning, see* [*Pre-production*](/process/preproduction.md)",
+      "hash": "3fa56c29cdf6e122b5ab8930e2371e2dc12c2e372b0563c05e21f2e435b47ad5",
+      "id": "ldb-process--overview-0015",
+      "markdown": "*For more on conceptual planning, see* [*Pre-production*](https://book.leveldesignbook.com/process/preproduction.md)"
+    },
+    {
+      "text": "![photo of internal planning board for The Last Of Us (Naughty Dog), from \"Videogames\" at Victoria and Albert Museum](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-Lu4Y_E2F6Jj22AaTeoF%2F-Lu4cB1iELo7OzM1v7oa%2Fv%26a_lastOfUs_planning_board.jpg?alt=media\\&token=db00790c-1290-4394-a553-15c3cc974967)",
+      "hash": "57c5a15c7d85ed6a9ccaea22ba492f3905583551623cf3c424569b19851afd1f",
+      "id": "ldb-process--overview-0016",
+      "markdown": "![[书架/01-书籍/The Level Design Book/附件/1a3d516f24aa684afd5d3560.jpg]]\n\n*photo of internal planning board for The Last Of Us (Naughty Dog), from \"Videogames\" at Victoria and Albert Museum*"
+    },
+    {
+      "text": "### 2. [Combat design](/process/combat.md) (optional)",
+      "hash": "6c49d291aef16a2901779b4bd16bfe87cb80b368f55f5000d79f366106a333f2",
+      "id": "ldb-process--overview-0017",
+      "markdown": "### 2. [Combat design](https://book.leveldesignbook.com/process/combat.md) (optional)"
+    },
+    {
+      "text": "If your project is about combat, then what does a typical fight look like, what is a battle made of? How do players prepare? How can you make fights feel varied and fresh?&#x20;",
+      "hash": "cddbbcdc51610b7cc1fa8272992e17c608a51e4bfbbc51e42de298087eb7bdef",
+      "id": "ldb-process--overview-0018",
+      "markdown": "If your project is about combat, then what does a typical fight look like, what is a battle made of? How do players prepare? How can you make fights feel varied and fresh?"
+    },
+    {
+      "text": "Combat is like any other game system or mechanic. You should define these experience design goals *before* you make levels for them.",
+      "hash": "a92c7f2c6458d46cca6d3c440041c69a1eb03512516dd3f74faa8d11d8fc6ba5",
+      "id": "ldb-process--overview-0019",
+      "markdown": "Combat is like any other game system or mechanic. You should define these experience design goals *before* you make levels for them."
+    },
+    {
+      "text": "If you're making a combat game from scratch, the fights won't \"feel good\" until programmers and artists make it functional and readable. You basically have to make the whole game before you'll know what the combat feels like! Because it's so much work, we recommend modding combat games so you can practice on pre-built battle-tested systems.",
+      "hash": "013c725f98c32fd47900d8e11c993c8d0f69da0cbf6a2ad4cd9691da6ec14044",
+      "id": "ldb-process--overview-0020",
+      "markdown": "If you're making a combat game from scratch, the fights won't \"feel good\" until programmers and artists make it functional and readable. You basically have to make the whole game before you'll know what the combat feels like! Because it's so much work, we recommend modding combat games so you can practice on pre-built battle-tested systems."
+    },
+    {
+      "text": "&#x20;    *For more on designing fights, weapons, and enemies, see* [*Combat*](/process/combat.md)*.*",
+      "hash": "752063e956818ddfe0e9d8170ccb6f682ac611ae4fec4f907d7c987e335811bf",
+      "id": "ldb-process--overview-0021",
+      "markdown": "*For more on designing fights, weapons, and enemies, see* [*Combat*](https://book.leveldesignbook.com/process/combat.md)*.*"
+    },
+    {
+      "text": "&#x20;    *For a list of recommended combat games to mod, see* [*Tools*](/appendix/tools.md)*.*",
+      "hash": "c4c18802f69cfc0ecc8f21f6c7847b07be5d27a9a157776f5f5ef8f5fa99245b",
+      "id": "ldb-process--overview-0022",
+      "markdown": "*For a list of recommended combat games to mod, see* [*Tools*](https://book.leveldesignbook.com/appendix/tools.md)*.*"
+    },
+    {
+      "text": "![spreadsheet breakdown showing the moveset matrix for valkyrie bosses in God of War (2018), ​by Jason de Heras (via Twitter)](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-MWv39_9hxX4YRTiVgLr%2F-MWvAiVCuI_Tvzecv6YL%2FLDB_Encounter_Matrix_GodOfWarValkyries_JasonDeHeras.png?alt=media\\&token=70e31f40-2846-46d2-a2ef-cc38d43e09c4)",
+      "hash": "22b632925074af2f9f5312cfbe9f064e6da9e64845bab02fb941275ddf7d77bd",
+      "id": "ldb-process--overview-0023",
+      "markdown": "![[书架/01-书籍/The Level Design Book/附件/3308af44e5a9bfadbb105309.png]]\n\n*spreadsheet breakdown showing the moveset matrix for valkyrie bosses in God of War (2018), ​by Jason de Heras (via Twitter)*"
+    },
+    {
+      "text": "### 3. [Layout](/process/layout.md)",
+      "hash": "1a68e225d57fdb096d9a56886655def210eb83f91734972fda4555d41d2552ef",
+      "id": "ldb-process--overview-0024",
+      "markdown": "### 3. [Layout](https://book.leveldesignbook.com/process/layout.md)"
+    },
+    {
+      "text": "The **layout** is the basic structure of the level, usually a flat 2D drawing of core areas and elements.&#x20;",
+      "hash": "461f38ef2a8bd8fc0bd143d16973aa7a37549194761f23f6979528ca5caa093f",
+      "id": "ldb-process--overview-0025",
+      "markdown": "The **layout** is the basic structure of the level, usually a flat 2D drawing of core areas and elements."
+    },
+    {
+      "text": "For a small solo hobby project, a simple layout sketch, even a scribble, can be enough.",
+      "hash": "2be28b59038ba006f7234106b5276ecf3c2ee1a91e21284fa073af390d89daec",
+      "id": "ldb-process--overview-0026",
+      "markdown": "For a small solo hobby project, a simple layout sketch, even a scribble, can be enough."
+    },
+    {
+      "text": "For a group / big project, detailed layout drawings are important communication tools. No one can read your mind; if you don't visualize it and talk about it, then no one will know what you want.&#x20;",
+      "hash": "9e482597c35b4e166b152b01bf531791ef52b7c03e15da27692909c2af2b0b52",
+      "id": "ldb-process--overview-0027",
+      "markdown": "For a group / big project, detailed layout drawings are important communication tools. No one can read your mind; if you don't visualize it and talk about it, then no one will know what you want."
+    },
+    {
+      "text": "Layout drawings are usually top-down 2D floor plans, but isometric / perspective drawings are common too. Remember, this isn't about being a great artist; it's about communication! The drawing is a visual plan for where the player can go and what they can do.&#x20;",
+      "hash": "9b555438925b858c6362ed28c52eb2a3ab0e9ff3a09869c1313834f9f3c274ed",
+      "id": "ldb-process--overview-0028",
+      "markdown": "Layout drawings are usually top-down 2D floor plans, but isometric / perspective drawings are common too. Remember, this isn't about being a great artist; it's about communication! The drawing is a visual plan for where the player can go and what they can do."
+    },
+    {
+      "text": "&#x20;   *For more on visual space planning, see* [*Layout*](/process/layout.md)",
+      "hash": "47e978ec20d6db73e85a5be4137aa6d7fb5b8e5d598e0f666bbcd95c032763af",
+      "id": "ldb-process--overview-0029",
+      "markdown": "*For more on visual space planning, see* [*Layout*](https://book.leveldesignbook.com/process/layout.md)"
+    },
+    {
+      "text": "![layout drawing of multiplayer map \"Warpath\" for Team Fortress Classic, by Robin Walker](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-Mcfk2SN77KBX1CK8_Ov%2F-McfmtS2lUdC3s1KFrgH%2FLDB_Layout_Warpath_TeamFortressClassic_RobinWalker.jpg?alt=media\\&token=9c21c702-5e14-44f4-a106-83e1e560a345)",
+      "hash": "85021564806530c92a6da969fd52e836872feaee4c0e7aa35aa6c44716a20762",
+      "id": "ldb-process--overview-0030",
+      "markdown": "![[书架/01-书籍/The Level Design Book/附件/9f751eb812abd7aa45beb618.jpg]]\n\n*layout drawing of multiplayer map \"Warpath\" for Team Fortress Classic, by Robin Walker*"
+    },
+    {
+      "text": "### 4. [Blockout](/process/blockout.md)",
+      "hash": "cec3faed78e6890c678ac6836a43c7d7414b42b914b20e7008ea5d61123d506d",
+      "id": "ldb-process--overview-0031",
+      "markdown": "### 4. [Blockout](https://book.leveldesignbook.com/process/blockout.md)"
+    },
+    {
+      "text": "A **blockout** is a playable rough draft of the level, built with simple blocky 3D shapes in low detail.&#x20;",
+      "hash": "27c6abea1a023e84ac9cb4273baf228a42d5a06e77691217e936d7c850f57490",
+      "id": "ldb-process--overview-0032",
+      "markdown": "A **blockout** is a playable rough draft of the level, built with simple blocky 3D shapes in low detail."
+    },
+    {
+      "text": "We prototype the basic structure of the level so we can playtest it within the game engine. Playtesting helps us decide whether the level is too small or too big, confusing or entertaining, balanced or broken, etc.",
+      "hash": "d6ab34962b96a3b14fa3931d505693406da97149b0c6ebaee0c17155b190c83d",
+      "id": "ldb-process--overview-0033",
+      "markdown": "We prototype the basic structure of the level so we can playtest it within the game engine. Playtesting helps us decide whether the level is too small or too big, confusing or entertaining, balanced or broken, etc."
+    },
+    {
+      "text": "This playtesting is important for any combat game, or anything where rearranging a room can cause big changes in player behavior. If you realize a room design isn't working, then you can modify it more easily when it is made of simple shapes.",
+      "hash": "231d153d9ca1f45739bc14482343f99900896abceebb7a831f4a600e3adcaea0",
+      "id": "ldb-process--overview-0034",
+      "markdown": "This playtesting is important for any combat game, or anything where rearranging a room can cause big changes in player behavior. If you realize a room design isn't working, then you can modify it more easily when it is made of simple shapes."
+    },
+    {
+      "text": "Blockout files are playable game levels / scene files loaded into the game engine.",
+      "hash": "130e286e175e1543d737f66da28a8e0e9ba108a6c2d4debd45664209f4d7a775",
+      "id": "ldb-process--overview-0035",
+      "markdown": "Blockout files are playable game levels / scene files loaded into the game engine."
+    },
+    {
+      "text": "&#x20;   *For more on in-game 3D prototyping, see* [*Blockout*](/process/blockout.md)",
+      "hash": "69c39ced5b24bee5f21542fe9c7f3f5d56a75993d8a634fc463e5133adfec6ad",
+      "id": "ldb-process--overview-0036",
+      "markdown": "*For more on in-game 3D prototyping, see* [*Blockout*](https://book.leveldesignbook.com/process/blockout.md)"
+    },
+    {
+      "text": "![blockout screenshot for a cliff level in Uncharted 4 (Naughty Dog), by Em Schatz](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-LtwoKZ58xOGNTn9g_Qy%2F-Ltwq-JcDDEN7UHH9OLR%2Funcharted4_blockout_em_schatz.jpg?alt=media\\&token=fe61470c-d734-4540-ab8e-a83eb330da7d)",
+      "hash": "e2a9d73228aaf8e50ad041647bf8e782d02cadf0cecc29e157786c61de8ef138",
+      "id": "ldb-process--overview-0037",
+      "markdown": "![[书架/01-书籍/The Level Design Book/附件/6754182812eeae5abd118b31.jpg]]\n\n*blockout screenshot for a cliff level in Uncharted 4 (Naughty Dog), by Em Schatz*"
+    },
+    {
+      "text": "### 5. [Scripting](/process/scripting.md)",
+      "hash": "25596c725131114ba8ff9c3f32a77fa9fd307ed80404bc2dfea9c92fa25aa88b",
+      "id": "ldb-process--overview-0038",
+      "markdown": "### 5. [Scripting](https://book.leveldesignbook.com/process/scripting.md)"
+    },
+    {
+      "text": "**Scripting** is about integrating behaviors, events, and game logic into a level.",
+      "hash": "225475fc0661b3808ced98d63506011dca247de31de3720e4aec0e0945b9edc7",
+      "id": "ldb-process--overview-0039",
+      "markdown": "**Scripting** is about integrating behaviors, events, and game logic into a level."
+    },
+    {
+      "text": "[Door scripting](/process/scripting/doors.md) is one of the most difficult problems in game development. Trains and moving platforms are even more complicated. It's better to start with buttons and collectibles.",
+      "hash": "a3bcbf2eddcfb914250c620bbd7ec378218916b789107f2b7071fb276bb6be80",
+      "id": "ldb-process--overview-0040",
+      "markdown": "[Door scripting](https://book.leveldesignbook.com/process/scripting/doors.md) is one of the most difficult problems in game development. Trains and moving platforms are even more complicated. It's better to start with buttons and collectibles."
+    },
+    {
+      "text": "Mission objectives, quests, cutscenes, choreography -- and any AI control / combat / [encounter design](/process/combat/encounter.md) -- often rely on scripting. If you're scared of coding, don't be afraid, many game engines and toolsets have special scripting languages and tools to simplify the programming process.",
+      "hash": "23172a2ccb88f43101c789d878bbd7b500a8493b9638aad086f79c6cbc8c2b01",
+      "id": "ldb-process--overview-0041",
+      "markdown": "Mission objectives, quests, cutscenes, choreography -- and any AI control / combat / [encounter design](https://book.leveldesignbook.com/process/combat/encounter.md) -- often rely on scripting. If you're scared of coding, don't be afraid, many game engines and toolsets have special scripting languages and tools to simplify the programming process."
+    },
+    {
+      "text": "Level design culture tends to underappreciates scripters, yet scripting is what makes a level feel \"alive\" and is crucial for transforming a map into an experience.",
+      "hash": "b853b08d92e2618864fbb00c3cf2454dbbe6aebc5a00cb53650f1d870a515926",
+      "id": "ldb-process--overview-0042",
+      "markdown": "Level design culture tends to underappreciates scripters, yet scripting is what makes a level feel \"alive\" and is crucial for transforming a map into an experience."
+    },
+    {
+      "text": "&#x20;   *For more about making levels do stuff, see* [*Scripting*](/process/scripting.md)",
+      "hash": "82c9e4eaa4a55f1b9ade8c0a04a65951184dc3d26a7509a3c0eacbf7167c1ade",
+      "id": "ldb-process--overview-0043",
+      "markdown": "*For more about making levels do stuff, see* [*Scripting*](https://book.leveldesignbook.com/process/scripting.md)"
+    },
+    {
+      "text": "![in an early version of Gone Home, doors didn't quite work correctly... from blog post \"Code Judo\" by Johnnemann Nordhagen](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-MVcmniYhUKeyxyT9VDg%2F-MVcnJ7nwe4eCruqHe55%2FLDB_DoorScripting_GoneHome_JohnnemannNordhagen.jpg?alt=media\\&token=ffcdfdb2-60f4-4517-b870-c80c44095d9c)",
+      "hash": "833452df078d34d09c6e41bf11c7bd5f6ad1fd2ffc6bbf3dc3b2468afdbf53a1",
+      "id": "ldb-process--overview-0044",
+      "markdown": "![[书架/01-书籍/The Level Design Book/附件/e5269bda62612df7a9c02fc1.jpg]]\n\n*in an early version of Gone Home, doors didn't quite work correctly... from blog post \"Code Judo\" by Johnnemann Nordhagen*"
+    },
+    {
+      "text": "### 6. [Lighting](/process/lighting.md)",
+      "hash": "4af88f9548cbc9d74d41427b428fdd82b6a3d86965ec11fa5590bd27d46fe5b9",
+      "id": "ldb-process--overview-0045",
+      "markdown": "### 6. [Lighting](https://book.leveldesignbook.com/process/lighting.md)"
+    },
+    {
+      "text": "**Lighting** adds shadow and depth to a blockout, helping players understand the core shape of the level.&#x20;",
+      "hash": "dee712c97bb5e18a24421bf5863f12c5666210ceb1e0377adebc868052826d58",
+      "id": "ldb-process--overview-0046",
+      "markdown": "**Lighting** adds shadow and depth to a blockout, helping players understand the core shape of the level."
+    },
+    {
+      "text": "Without light, the 3D game world will feel more like a flat 2D image, and it will be difficult to gauge distances or understand the full layout. Light and shadow also serve as a form of cover / layer of information essential for combat gameplay.",
+      "hash": "d3b436aabcabd353ed45fe380e909933accc990c018d77e8369e30340d5311e3",
+      "id": "ldb-process--overview-0047",
+      "markdown": "Without light, the 3D game world will feel more like a flat 2D image, and it will be difficult to gauge distances or understand the full layout. Light and shadow also serve as a form of cover / layer of information essential for combat gameplay."
+    },
+    {
+      "text": "While the game industry usually treats lighting more as a decorative facet of environment art, we argue that lighting has crucial gameplay functions and must be crafted in deep consultation with level designers.",
+      "hash": "ed150804f79273197f0ac8c731967e6f4f496dccfac3ca7269aa2280138de2ca",
+      "id": "ldb-process--overview-0048",
+      "markdown": "While the game industry usually treats lighting more as a decorative facet of environment art, we argue that lighting has crucial gameplay functions and must be crafted in deep consultation with level designers."
+    },
+    {
+      "text": "&#x20;    *For more on lighting design for gameplay, see* [*Lighting*](/process/lighting.md)*.*",
+      "hash": "0fcc80494a53c946c7929220997a11a4ecc4cc50980fef2d991c5c514b74d69d",
+      "id": "ldb-process--overview-0049",
+      "markdown": "*For more on lighting design for gameplay, see* [*Lighting*](https://book.leveldesignbook.com/process/lighting.md)*.*"
+    },
+    {
+      "text": "<figure><img src=\"https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-Mh1jhg_FeQx6xy8Qe6b%2F-Mh1lkxbVgbUXAxBnb8b%2Fharley-wilson-natlight-b.jpg?alt=media&amp;token=1874b909-60db-4a01-bec9-a70b46939966\" alt=\"\"><figcaption><p>medieval lighting study with light entities <a href=\"https://www.artstation.com/artwork/lBLzJ\">by Harley Wilson (via Artstation.com)</a></p></figcaption></figure>",
+      "hash": "80e67b5ede185d72627e6795bb9556c077f86f83bb49cde63d438fd331404608",
+      "id": "ldb-process--overview-0050",
+      "markdown": "![[书架/01-书籍/The Level Design Book/附件/813c88184716ead3996e08d3.jpg]]\n\n\n\nmedieval lighting study with light entities [by Harley Wilson (via Artstation.com)](https://www.artstation.com/artwork/lBLzJ)"
+    },
+    {
+      "text": "### 7. [Environment Art](/process/env-art.md)",
+      "hash": "4ed89d50bf0d6b7a08f914b76f8deec3d70ccc3f3690075c1d87d3995a851de1",
+      "id": "ldb-process--overview-0051",
+      "markdown": "### 7. [Environment Art](https://book.leveldesignbook.com/process/env-art.md)"
+    },
+    {
+      "text": "Once you have enough certainty about the overall shape and flow of the level, you can begin adding more **environment art,** or visual detail.",
+      "hash": "298f782c5f1b9747fd4b36299c3cfcdc3f514f8bd3da2195cf346da9553bcc76",
+      "id": "ldb-process--overview-0052",
+      "markdown": "Once you have enough certainty about the overall shape and flow of the level, you can begin adding more **environment art,** or visual detail."
+    },
+    {
+      "text": "An **art pass** is the process of adding these details. Most projects will require multiple art passes.",
+      "hash": "2d0a8972b8a75ea1fbb030c3257b0671bfcc3b0b2c797a3165aacd65438511a4",
+      "id": "ldb-process--overview-0053",
+      "markdown": "An **art pass** is the process of adding these details. Most projects will require multiple art passes."
+    },
+    {
+      "text": "Many people think art passing is the \"fun part.\" Beginners often rush too quickly into art passing without adequate planning, layout, or blockout work. A premature art pass locks-in early design mistakes because it becomes \"expensive\" to change the level and thus redo all the artwork. So, resist the urge! Don't rush into an art pass!",
+      "hash": "1c3a10e3b5d3ddb0d18cc1234464dc2b00323e9576fa3ca4155e6c80b70c3ce8",
+      "id": "ldb-process--overview-0054",
+      "markdown": "Many people think art passing is the \"fun part.\" Beginners often rush too quickly into art passing without adequate planning, layout, or blockout work. A premature art pass locks-in early design mistakes because it becomes \"expensive\" to change the level and thus redo all the artwork. So, resist the urge! Don't rush into an art pass!"
+    },
+    {
+      "text": "&#x20;   *For more about making levels pretty, see* [*Environment Art*](/process/env-art.md)",
+      "hash": "68641172cfc1f0c48677a95455789d8af62dcabeef4f990b3dc32a5dd2395f6b",
+      "id": "ldb-process--overview-0055",
+      "markdown": "*For more about making levels pretty, see* [*Environment Art*](https://book.leveldesignbook.com/process/env-art.md)"
+    },
+    {
+      "text": "![animated GIF of development process for a snowy military dock level in Sniper Elite](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-MVOe7gOtBO2fR1OaIjJ%2F-MVOeNGkYd_XvSwlSxn7%2FLDB_Sniper_Rebellion_BlockoutArtpass.gif?alt=media\\&token=a10f1d36-1367-4304-b106-8253f9b9ee1a)",
+      "hash": "37bf4f26296c57ed03816128da6afa7faf33109c5cfd2bc335711d28c090f642",
+      "id": "ldb-process--overview-0056",
+      "markdown": "![[书架/01-书籍/The Level Design Book/附件/e6fc23b9c13e59852a84949e.gif]]\n\n*animated GIF of development process for a snowy military dock level in Sniper Elite*"
+    },
+    {
+      "text": "### 8. [Release](/process/release.md)",
+      "hash": "d6ce939be2c858df7f4a280565d37ed3a0ebbd5e2c8952e30ea8a1bf40ee3474",
+      "id": "ldb-process--overview-0057",
+      "markdown": "### 8. [Release](https://book.leveldesignbook.com/process/release.md)"
+    },
+    {
+      "text": "When the project is complete, it is time to **release** and make sure it reaches your audience.",
+      "hash": "bae401748fe7e52ba3558dd6c95b28e0777eca583e84ebdd3a5f48e8096c459e",
+      "id": "ldb-process--overview-0058",
+      "markdown": "When the project is complete, it is time to **release** and make sure it reaches your audience."
+    },
+    {
+      "text": "For commercial projects, the game launch is just the beginning of the nightmare -- you must continue to market and publicize the project, gauge user feedback, ship bug fixes, and even build out additional post-launch content.&#x20;",
+      "hash": "aa749a294856303e03ba41441ca9541776a876c2f4b7172fffa3ad0e15df1340",
+      "id": "ldb-process--overview-0059",
+      "markdown": "For commercial projects, the game launch is just the beginning of the nightmare -- you must continue to market and publicize the project, gauge user feedback, ship bug fixes, and even build out additional post-launch content."
+    },
+    {
+      "text": "For personal portfolio projects, you must document the level design properly, or else no one will understand what you did. Without effective documentation, the project basically does not exist.&#x20;",
+      "hash": "1200a258d409648e092c59401b2cef89fa71cf61ebb168ae401345dbe5b67a52",
+      "id": "ldb-process--overview-0060",
+      "markdown": "For personal portfolio projects, you must document the level design properly, or else no one will understand what you did. Without effective documentation, the project basically does not exist."
+    },
+    {
+      "text": "Beginners often do not put enough time into the release phase, and assume the project will speak for itself -- *but if no one knows about it, then your work has no one to speak to.*",
+      "hash": "9feb98f6d951a588bb791c0531958451ccb74b95e699cff3837b7cdbb99693e8",
+      "id": "ldb-process--overview-0061",
+      "markdown": "Beginners often do not put enough time into the release phase, and assume the project will speak for itself -- *but if no one knows about it, then your work has no one to speak to.*"
+    },
+    {
+      "text": "&#x20;   *For more on publishing a level / building a portfolio, see* [*Release*](/process/release.md)*.*",
+      "hash": "652ba859511a7fa518083ec16d204a5e8f36292113aa6ac17b7ca8832569e0f5",
+      "id": "ldb-process--overview-0062",
+      "markdown": "*For more on publishing a level / building a portfolio, see* [*Release*](https://book.leveldesignbook.com/process/release.md)*.*"
+    },
+    {
+      "text": "## To review",
+      "hash": "30a9a16bca46669c9cfdfd6b95ee5af8a80c27222080aaaa2c2541106f8727fa",
+      "id": "ldb-process--overview-0063",
+      "markdown": "## To review"
+    },
+    {
+      "text": "Level design usually involves multiple steps, in this general order: (1) pre-production, (2) combat design (unless it's not a combat game), (3) layout, (4) blockout, (5) scripting, (6) lighting, (7) environment art, and (8) release.",
+      "hash": "b6d9a31229d53c2bad942ba55f403ac0cb67771b6bb3c7df571ae1a47f2e23ba",
+      "id": "ldb-process--overview-0064",
+      "markdown": "Level design usually involves multiple steps, in this general order: (1) pre-production, (2) combat design (unless it's not a combat game), (3) layout, (4) blockout, (5) scripting, (6) lighting, (7) environment art, and (8) release."
+    },
+    {
+      "text": "But every project is different. Sometimes you may want to skip a layout phase, or expand a scripting phase, or do environment art before scripting, etc.&#x20;",
+      "hash": "cf12507a939c92af9ad31d4d7cc5e09f4be2bcf67f67e8b12657446b460f4fd1",
+      "id": "ldb-process--overview-0065",
+      "markdown": "But every project is different. Sometimes you may want to skip a layout phase, or expand a scripting phase, or do environment art before scripting, etc."
+    },
+    {
+      "text": "If you are early in a project or early your level design career, you should probably try doing everything until you figure out what process works best for you.",
+      "hash": "fdba146d842759465260145472275c938451024383bfe83df44b543a74f9ed37",
+      "id": "ldb-process--overview-0066",
+      "markdown": "If you are early in a project or early your level design career, you should probably try doing everything until you figure out what process works best for you."
+    },
+    {
+      "text": "## Now what?",
+      "hash": "8a68a8df4cf345b66f21f3d5bc2387465271a3ba0f17d198c37fdf4e1f41f504",
+      "id": "ldb-process--overview-0067",
+      "markdown": "## Now what?"
+    },
+    {
+      "text": "* Start with the beginning -- learn about [pre-production](/process/preproduction.md) for level design. Even just a little bit of planning will help a lot. It will help you figure out what the hell you're doing.\n* Day-to-day, most level designers tend to focus on the [layout](/process/layout.md) and [blockout](/process/blockout.md).",
+      "hash": "55c53851da6455c0dbdcdeb1e79c94cea2124707a5f737ce28522555f4bf6158",
+      "id": "ldb-process--overview-0068",
+      "markdown": "* Start with the beginning -- learn about [pre-production](https://book.leveldesignbook.com/process/preproduction.md) for level design. Even just a little bit of planning will help a lot. It will help you figure out what the hell you're doing.\n* Day-to-day, most level designers tend to focus on the [layout](https://book.leveldesignbook.com/process/layout.md) and [blockout](https://book.leveldesignbook.com/process/blockout.md)."
+    }
+  ],
+  "retired": [],
+  "translations": {
+    "ldb-process--overview-0001": {
+      "text": "# 如何制作关卡",
+      "sourceHash": "ba78fe7a3c287c73ddaf18754cabb7ccf58244e918636805d4d6d50a6491cd3f",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:12:42.149Z"
+    },
+    "ldb-process--overview-0002": {
+      "text": "电子游戏关卡设计的一般工作流程与概念概述",
+      "sourceHash": "dfff09bef2c72788a5321133fce17a942451e83c30d569c9c63aaed51493036f",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:12:42.149Z"
+    },
+    "ldb-process--overview-0003": {
+      "text": "大多数 3D 关卡设计项目都会经历以下流程：",
+      "sourceHash": "d8e3abc6ad44c58243261ded2fbbed1d90328fb9e6d15b92e06462520fcd1d9f",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:12:42.149Z"
+    },
+    "ldb-process--overview-0004": {
+      "text": "1. [**前期制作**](https://book.leveldesignbook.com/process/preproduction.md)：规划核心创意和整体体验设计。\n2. [**战斗设计**](https://book.leveldesignbook.com/process/combat.md) **（可选）**：对于包含战斗的游戏，定义玩家与各类敌人如何交互。\n3. [**布局设计**](https://book.leveldesignbook.com/process/layout.md)**：**绘制关卡的二维俯视草图。\n4. [**白盒搭建**](https://book.leveldesignbook.com/process/blockout.md)**：**在游戏中搭建基础的三维关卡雏形，并进行试玩测试。\n5. [**脚本编写**](https://book.leveldesignbook.com/process/scripting.md)：整合事件与行为（任务、委托、门、按钮、AI）。\n6. [**灯光设计**](https://book.leveldesignbook.com/process/lighting.md)**：**布置光源，增强空间纵深感与可读性。\n7. [**场景美术**](https://book.leveldesignbook.com/process/env-art.md)：通过道具与布景，对关卡进行“美术加工”。\n8. [**发布**](https://book.leveldesignbook.com/process/release.md)：为项目编写文档、开展宣传并正式发布。",
+      "sourceHash": "850aac00cfd982b3731a203205759780e437950927950d718e928bcf97f5db88",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:12:42.149Z"
+    },
+    "ldb-process--overview-0005": {
+      "text": "如果你不知道从哪里开始，不妨把所有步骤都做一遍。随着经验的积累，你会逐渐明白什么时候该跳过某个阶段，什么时候该在某个阶段投入更多精力。",
+      "sourceHash": "3c37d0d4a27e9811f0b638db337606ee2ca264578c04e8c0d57ba91cd6f6e6a9",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:12:42.149Z"
+    },
+    "ldb-process--overview-0006": {
+      "text": "![[书架/01-书籍/The Level Design Book/附件/00bebba7f3a1f8c7c6486fc8.jpg]]\n\n*Dave“DaveJ”Johnston 为《反恐精英 1.6》制作的 de\\_dust 地图中的地下通道*",
+      "sourceHash": "84fb04c1f24a765535bf2feb032c40ee846428c87fe91fc2aa78f1db509dfeb5",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:12:42.149Z"
+    },
+    "ldb-process--overview-0007": {
+      "text": "## 按需调整流程",
+      "sourceHash": "8819507499f38c6a8d73036e644e266c5d6790198452b8fc6cfb771f823bdf89",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:12:42.149Z"
+    },
+    "ldb-process--overview-0008": {
+      "text": "每个关卡或项目的需求都不同。制作关卡并没有一种万无一失的通用方法。",
+      "sourceHash": "ebd9e319874754c2729979bef6c2460654fef8607361f33420030b0451fe8fa6",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:12:42.149Z"
+    },
+    "ldb-process--overview-0009": {
+      "text": "* **团队项目**需要更充分的[**前期制作**](https://book.leveldesignbook.com/process/preproduction.md)与规划，例如拟定[节奏](https://book.leveldesignbook.com/process/preproduction/pacing.md)大纲、绘制[布局](https://book.leveldesignbook.com/process/layout.md)图。缺少充分的沟通和文档，团队成员就无法协作。\n* [**战斗**](https://book.leveldesignbook.com/process/combat.md)**游戏／多人地图**需要在[**白盒搭建**](https://book.leveldesignbook.com/process/blockout.md)阶段投入更多时间，调整[遭遇战](https://book.leveldesignbook.com/process/combat/encounter.md)和[地图平衡](https://book.leveldesignbook.com/process/combat/balance.md)，并着重开展[**试玩测试**](https://book.leveldesignbook.com/process/blockout/playtesting.md)**。**\n* **注重**[**叙事**](https://book.leveldesignbook.com/process/env-art/storytelling.md)**的单人关卡**，从漫长的白盒阶段中获得的收益相对较少。这听起来可能很诱人，但实际上却是一种毫无确定性可言的特殊地狱。一个故事究竟到什么程度才算“足够好”？你需要对[脚本](https://book.leveldesignbook.com/process/scripting.md)和[场景美术](https://book.leveldesignbook.com/process/env-art.md)进行大量迭代。如果故事发生变化，你就得把所有东西重做一遍，而且很难让各个部分始终保持一致。你玩过剧情不知所云的游戏吗？你的游戏很可能也会变成那样。",
+      "sourceHash": "6b926df1f1702017766b2edc1b93ec6cb6eaa6f67cfb37481c94a9a0dfe9c09f",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:12:42.149Z"
+    },
+    "ldb-process--overview-0010": {
+      "text": "## 流程概览",
+      "sourceHash": "3feef0003b4dacfce61bbc519aa2de7e4898d7aee254124ef77a05cad1a3be2c",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:12:42.149Z"
+    },
+    "ldb-process--overview-0011": {
+      "text": "### 1. [前期制作](https://book.leveldesignbook.com/process/preproduction.md)",
+      "sourceHash": "c6c27beae59199a13f981e1541e7dd8d0839258388cb35290ad454055b1d549d",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:12:42.149Z"
+    },
+    "ldb-process--overview-0012": {
+      "text": "**前期制作**就是规划项目的基本形态与范围。这个项目要做什么？设计目标和限制条件是什么？",
+      "sourceHash": "9b4d18494f2214c1d8702c7fb49c61cf415ad7f1931ce55b7f51344243676a5c",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:12:42.149Z"
+    },
+    "ldb-process--overview-0013": {
+      "text": "初学者往往完全忽略项目规划，而经验丰富的设计师有时又会规划过度。大型商业工作室通常会花上几个月，甚至几年来进行前期制作。团队协作时，这个阶段非常重要，因为大家需要在此时统一预期。如果你只是出于爱好独自制作，少做一些规划可能也无妨。",
+      "sourceHash": "26827420b4db05fc9a7fa4879ae874ed842378f36223881376e10fa67c65a317",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:12:42.149Z"
+    },
+    "ldb-process--overview-0014": {
+      "text": "前期制作的规划通常采用文本文档、带有可移动卡片的看板，以及电子表格等形式。",
+      "sourceHash": "9b05869942c4849a6314f27984f6b7910df87d934d2b75ecfa0ebeade2ad4a80",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:12:42.149Z"
+    },
+    "ldb-process--overview-0015": {
+      "text": "*关于概念规划的更多内容，请参阅*[*前期制作*](https://book.leveldesignbook.com/process/preproduction.md)",
+      "sourceHash": "3fa56c29cdf6e122b5ab8930e2371e2dc12c2e372b0563c05e21f2e435b47ad5",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:12:42.149Z"
+    },
+    "ldb-process--overview-0016": {
+      "text": "![[书架/01-书籍/The Level Design Book/附件/1a3d516f24aa684afd5d3560.jpg]]\n\n*《最后生还者》（顽皮狗）的内部规划看板照片，出自维多利亚和阿尔伯特博物馆的“电子游戏”展览*",
+      "sourceHash": "57c5a15c7d85ed6a9ccaea22ba492f3905583551623cf3c424569b19851afd1f",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:12:42.149Z"
+    },
+    "ldb-process--overview-0017": {
+      "text": "### 2. [战斗设计](https://book.leveldesignbook.com/process/combat.md)（可选）",
+      "sourceHash": "6c49d291aef16a2901779b4bd16bfe87cb80b368f55f5000d79f366106a333f2",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:12:42.149Z"
+    },
+    "ldb-process--overview-0018": {
+      "text": "如果你的项目以战斗为核心，那么一场典型的战斗是什么样的，又由哪些部分组成？玩家如何做准备？怎样才能让战斗富于变化、保持新鲜感？",
+      "sourceHash": "cddbbcdc51610b7cc1fa8272992e17c608a51e4bfbbc51e42de298087eb7bdef",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:12:42.149Z"
+    },
+    "ldb-process--overview-0019": {
+      "text": "战斗也是一种游戏系统或机制。你应该在为其制作关卡*之前*，明确这些体验设计目标。",
+      "sourceHash": "a92c7f2c6458d46cca6d3c440041c69a1eb03512516dd3f74faa8d11d8fc6ba5",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:13:56.918Z"
+    },
+    "ldb-process--overview-0020": {
+      "text": "如果你从零开始制作一款包含战斗的游戏，就得等程序员和美术人员实现战斗功能，并让战斗信息清晰可辨，战斗才会有“好手感”。你基本上得把整个游戏做出来，才知道战斗的实际体验如何！由于工作量很大，我们建议你为现有的战斗游戏制作模组，这样就能利用现成且经过实战检验的系统来练习。",
+      "sourceHash": "013c725f98c32fd47900d8e11c993c8d0f69da0cbf6a2ad4cd9691da6ec14044",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:13:56.918Z"
+    },
+    "ldb-process--overview-0021": {
+      "text": "*有关设计战斗、武器和敌人的更多内容，参见* [*战斗设计*](https://book.leveldesignbook.com/process/combat.md)*。*",
+      "sourceHash": "752063e956818ddfe0e9d8170ccb6f682ac611ae4fec4f907d7c987e335811bf",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:13:56.918Z"
+    },
+    "ldb-process--overview-0022": {
+      "text": "*推荐用于制作模组的战斗游戏列表，参见* [*工具*](https://book.leveldesignbook.com/appendix/tools.md)*。*",
+      "sourceHash": "c4c18802f69cfc0ecc8f21f6c7847b07be5d27a9a157776f5f5ef8f5fa99245b",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:13:56.918Z"
+    },
+    "ldb-process--overview-0023": {
+      "text": "![[书架/01-书籍/The Level Design Book/附件/3308af44e5a9bfadbb105309.png]]\n\n*展示《战神》（2018）中女武神首领招式矩阵的分析表格，作者：Jason de Heras（来自 Twitter）*",
+      "sourceHash": "22b632925074af2f9f5312cfbe9f064e6da9e64845bab02fb941275ddf7d77bd",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:13:56.918Z"
+    },
+    "ldb-process--overview-0024": {
+      "text": "### 3. [关卡布局](https://book.leveldesignbook.com/process/layout.md)",
+      "sourceHash": "1a68e225d57fdb096d9a56886655def210eb83f91734972fda4555d41d2552ef",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:13:56.918Z"
+    },
+    "ldb-process--overview-0025": {
+      "text": "**关卡布局**是关卡的基本结构，通常用二维平面图表示其中的核心区域和元素。",
+      "sourceHash": "461f38ef2a8bd8fc0bd143d16973aa7a37549194761f23f6979528ca5caa093f",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:13:56.918Z"
+    },
+    "ldb-process--overview-0026": {
+      "text": "对于小型的个人业余项目，一张简单的布局草图，哪怕只是随手涂画，也可能够用了。",
+      "sourceHash": "2be28b59038ba006f7234106b5276ecf3c2ee1a91e21284fa073af390d89daec",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:13:56.918Z"
+    },
+    "ldb-process--overview-0027": {
+      "text": "对于团队项目或大型项目，详细的布局图是重要的沟通工具。没有人能读懂你的心思；如果你不把想法画出来、说清楚，就没人知道你想要什么。",
+      "sourceHash": "9e482597c35b4e166b152b01bf531791ef52b7c03e15da27692909c2af2b0b52",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:13:56.918Z"
+    },
+    "ldb-process--overview-0028": {
+      "text": "布局图通常是俯视的二维平面图，不过等轴测图和透视图也很常见。记住，重点不是成为出色的画家，而是沟通！这张图是一份直观的规划，说明玩家能去哪里、能做什么。",
+      "sourceHash": "9b555438925b858c6362ed28c52eb2a3ab0e9ff3a09869c1313834f9f3c274ed",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:13:56.918Z"
+    },
+    "ldb-process--overview-0029": {
+      "text": "*有关以图示方式规划空间的更多内容，参见* [*关卡布局*](https://book.leveldesignbook.com/process/layout.md)",
+      "sourceHash": "47e978ec20d6db73e85a5be4137aa6d7fb5b8e5d598e0f666bbcd95c032763af",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:13:56.918Z"
+    },
+    "ldb-process--overview-0030": {
+      "text": "![[书架/01-书籍/The Level Design Book/附件/9f751eb812abd7aa45beb618.jpg]]\n\n*Robin Walker 为《军团要塞：经典》多人地图“Warpath”绘制的布局图*",
+      "sourceHash": "85021564806530c92a6da969fd52e836872feaee4c0e7aa35aa6c44716a20762",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:13:56.918Z"
+    },
+    "ldb-process--overview-0031": {
+      "text": "### 4. [搭建白盒](https://book.leveldesignbook.com/process/blockout.md)",
+      "sourceHash": "cec3faed78e6890c678ac6836a43c7d7414b42b914b20e7008ea5d61123d506d",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:13:56.918Z"
+    },
+    "ldb-process--overview-0032": {
+      "text": "**白盒**是可供游玩的关卡初稿，由简单、细节较少的块状三维形体搭建而成。",
+      "sourceHash": "27c6abea1a023e84ac9cb4273baf228a42d5a06e77691217e936d7c850f57490",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:13:56.918Z"
+    },
+    "ldb-process--overview-0033": {
+      "text": "我们将关卡的基本结构做成原型，以便在游戏引擎中进行游玩测试。游玩测试能帮助我们判断关卡是太小还是太大、令人困惑还是富有乐趣、平衡合理还是存在严重缺陷，等等。",
+      "sourceHash": "d6ab34962b96a3b14fa3931d505693406da97149b0c6ebaee0c17155b190c83d",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:13:56.918Z"
+    },
+    "ldb-process--overview-0034": {
+      "text": "对于任何包含战斗的游戏，或任何重新布置房间就可能显著改变玩家行为的游戏，这种游玩测试都很重要。如果你发现某个房间的设计行不通，那么在它还只是由简单形体构成时，修改起来就更容易。",
+      "sourceHash": "231d153d9ca1f45739bc14482343f99900896abceebb7a831f4a600e3adcaea0",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:13:56.918Z"
+    },
+    "ldb-process--overview-0035": {
+      "text": "白盒文件是加载到游戏引擎中的可玩关卡文件或场景文件。",
+      "sourceHash": "130e286e175e1543d737f66da28a8e0e9ba108a6c2d4debd45664209f4d7a775",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:13:56.918Z"
+    },
+    "ldb-process--overview-0036": {
+      "text": "*有关在游戏内制作三维原型的更多内容，参见* [*搭建白盒*](https://book.leveldesignbook.com/process/blockout.md)",
+      "sourceHash": "69c39ced5b24bee5f21542fe9c7f3f5d56a75993d8a634fc463e5133adfec6ad",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:13:56.918Z"
+    },
+    "ldb-process--overview-0037": {
+      "text": "![[书架/01-书籍/The Level Design Book/附件/6754182812eeae5abd118b31.jpg]]\n\n*《神秘海域4》（顽皮狗）的悬崖关卡白盒截图，作者：Em Schatz*",
+      "sourceHash": "e2a9d73228aaf8e50ad041647bf8e782d02cadf0cecc29e157786c61de8ef138",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:14:47.086Z"
+    },
+    "ldb-process--overview-0038": {
+      "text": "### 5. [编写脚本](https://book.leveldesignbook.com/process/scripting.md)",
+      "sourceHash": "25596c725131114ba8ff9c3f32a77fa9fd307ed80404bc2dfea9c92fa25aa88b",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:14:47.086Z"
+    },
+    "ldb-process--overview-0039": {
+      "text": "**编写脚本**就是将行为、事件和游戏逻辑整合到关卡中。",
+      "sourceHash": "225475fc0661b3808ced98d63506011dca247de31de3720e4aec0e0945b9edc7",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:14:47.086Z"
+    },
+    "ldb-process--overview-0040": {
+      "text": "[编写门的脚本](https://book.leveldesignbook.com/process/scripting/doors.md)是游戏开发中最困难的问题之一。火车和移动平台甚至更加复杂。最好先从按钮和收集品入手。",
+      "sourceHash": "a3bcbf2eddcfb914250c620bbd7ec378218916b789107f2b7071fb276bb6be80",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:14:47.086Z"
+    },
+    "ldb-process--overview-0041": {
+      "text": "任务目标、任务、过场动画、动作编排，以及各种 AI 控制 / 战斗 / [遭遇战设计](https://book.leveldesignbook.com/process/combat/encounter.md)，往往都依赖脚本。如果你害怕写代码，也不用担心，许多游戏引擎和工具集都提供了专门的脚本语言和工具，可以简化编程过程。",
+      "sourceHash": "23172a2ccb88f43101c789d878bbd7b500a8493b9638aad086f79c6cbc8c2b01",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:14:47.086Z"
+    },
+    "ldb-process--overview-0042": {
+      "text": "关卡设计领域往往不够重视脚本编写者，但正是脚本让关卡显得“鲜活”，也是将地图转化为体验的关键。",
+      "sourceHash": "b853b08d92e2618864fbb00c3cf2454dbbe6aebc5a00cb53650f1d870a515926",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:14:47.086Z"
+    },
+    "ldb-process--overview-0043": {
+      "text": "*关于如何让关卡中的事物运作起来，详见*[*编写脚本*](https://book.leveldesignbook.com/process/scripting.md)",
+      "sourceHash": "82c9e4eaa4a55f1b9ade8c0a04a65951184dc3d26a7509a3c0eacbf7167c1ade",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:14:47.086Z"
+    },
+    "ldb-process--overview-0044": {
+      "text": "![[书架/01-书籍/The Level Design Book/附件/e5269bda62612df7a9c02fc1.jpg]]\n\n*在《Gone Home》的早期版本中，门还不能正常运作……出自 Johnnemann Nordhagen 的博客文章《Code Judo》*",
+      "sourceHash": "833452df078d34d09c6e41bf11c7bd5f6ad1fd2ffc6bbf3dc3b2468afdbf53a1",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:14:47.086Z"
+    },
+    "ldb-process--overview-0045": {
+      "text": "### 6. [灯光](https://book.leveldesignbook.com/process/lighting.md)",
+      "sourceHash": "4af88f9548cbc9d74d41427b428fdd82b6a3d86965ec11fa5590bd27d46fe5b9",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:14:47.086Z"
+    },
+    "ldb-process--overview-0046": {
+      "text": "**灯光**为白盒增添阴影和纵深感，帮助玩家理解关卡的基本形态。",
+      "sourceHash": "dee712c97bb5e18a24421bf5863f12c5666210ceb1e0377adebc868052826d58",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:14:47.086Z"
+    },
+    "ldb-process--overview-0047": {
+      "text": "没有光照，3D 游戏世界就会更像一幅平面的 2D 图像，玩家也很难估测距离或理解完整的布局。光与影还可以提供掩护，或构成战斗玩法中不可或缺的一层信息。",
+      "sourceHash": "d3b436aabcabd353ed45fe380e909933accc990c018d77e8369e30340d5311e3",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:14:47.086Z"
+    },
+    "ldb-process--overview-0048": {
+      "text": "虽然游戏行业通常更多地将灯光视为场景美术中起装饰作用的一环，但我们认为，灯光具有关键的玩法功能，其设计制作必须与关卡设计师深入协商。",
+      "sourceHash": "ed150804f79273197f0ac8c731967e6f4f496dccfac3ca7269aa2280138de2ca",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:14:47.086Z"
+    },
+    "ldb-process--overview-0049": {
+      "text": "*关于服务于玩法的灯光设计，详见*[*灯光*](https://book.leveldesignbook.com/process/lighting.md)*。*",
+      "sourceHash": "0fcc80494a53c946c7929220997a11a4ecc4cc50980fef2d991c5c514b74d69d",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:14:47.086Z"
+    },
+    "ldb-process--overview-0050": {
+      "text": "![[书架/01-书籍/The Level Design Book/附件/813c88184716ead3996e08d3.jpg]]\n\n\n\n包含光源实体的中世纪场景灯光练习，[作者：Harley Wilson（来自 Artstation.com）](https://www.artstation.com/artwork/lBLzJ)",
+      "sourceHash": "80e67b5ede185d72627e6795bb9556c077f86f83bb49cde63d438fd331404608",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:14:47.086Z"
+    },
+    "ldb-process--overview-0051": {
+      "text": "### 7. [场景美术](https://book.leveldesignbook.com/process/env-art.md)",
+      "sourceHash": "4ed89d50bf0d6b7a08f914b76f8deec3d70ccc3f3690075c1d87d3995a851de1",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:14:47.086Z"
+    },
+    "ldb-process--overview-0052": {
+      "text": "当你对关卡的整体结构与流程有了足够把握后，就可以开始添加更多**场景美术**内容，也就是视觉细节。",
+      "sourceHash": "298f782c5f1b9747fd4b36299c3cfcdc3f514f8bd3da2195cf346da9553bcc76",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:14:47.086Z"
+    },
+    "ldb-process--overview-0053": {
+      "text": "**美术细化**就是添加这些细节的过程。大多数项目都需要进行多轮美术细化。",
+      "sourceHash": "2d0a8972b8a75ea1fbb030c3257b0671bfcc3b0b2c797a3165aacd65438511a4",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:14:47.086Z"
+    },
+    "ldb-process--overview-0054": {
+      "text": "很多人认为，美术细化是“好玩的部分”。初学者往往在规划、布局设计或白盒搭建尚不充分时，就过早地投入美术细化。过早进行美术细化会让早期的设计错误难以纠正，因为修改关卡意味着要重做所有美术内容，代价会变得“高昂”。所以，克制住这股冲动！别急着进行美术细化！",
+      "sourceHash": "1c3a10e3b5d3ddb0d18cc1234464dc2b00323e9576fa3ca4155e6c80b70c3ce8",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:14:47.086Z"
+    },
+    "ldb-process--overview-0055": {
+      "text": "*关于如何让关卡更美观，详见* [*场景美术*](https://book.leveldesignbook.com/process/env-art.md)",
+      "sourceHash": "68641172cfc1f0c48677a95455789d8af62dcabeef4f990b3dc32a5dd2395f6b",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:15:34.497Z"
+    },
+    "ldb-process--overview-0056": {
+      "text": "![[书架/01-书籍/The Level Design Book/附件/e6fc23b9c13e59852a84949e.gif]]\n\n*《狙击精英》中雪地军事码头关卡开发过程的 GIF 动画*",
+      "sourceHash": "37bf4f26296c57ed03816128da6afa7faf33109c5cfd2bc335711d28c090f642",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:15:34.497Z"
+    },
+    "ldb-process--overview-0057": {
+      "text": "### 8. [发布](https://book.leveldesignbook.com/process/release.md)",
+      "sourceHash": "d6ce939be2c858df7f4a280565d37ed3a0ebbd5e2c8952e30ea8a1bf40ee3474",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:15:34.497Z"
+    },
+    "ldb-process--overview-0058": {
+      "text": "项目完成后，就该**发布**了，并确保你的受众能接触到它。",
+      "sourceHash": "bae401748fe7e52ba3558dd6c95b28e0777eca583e84ebdd3a5f48e8096c459e",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:15:34.497Z"
+    },
+    "ldb-process--overview-0059": {
+      "text": "对于商业项目来说，游戏上线只是噩梦的开始——你必须继续推广和宣传项目，评估用户反馈，发布漏洞修复补丁，甚至还要在上线后开发追加内容。",
+      "sourceHash": "aa749a294856303e03ba41441ca9541776a876c2f4b7172fffa3ad0e15df1340",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:15:34.497Z"
+    },
+    "ldb-process--overview-0060": {
+      "text": "对于用于个人作品集的项目，你必须做好关卡设计的文档记录，否则就没人能理解你做了什么。没有有效的文档，这个项目基本上就等于不存在。",
+      "sourceHash": "1200a258d409648e092c59401b2cef89fa71cf61ebb168ae401345dbe5b67a52",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:15:34.497Z"
+    },
+    "ldb-process--overview-0061": {
+      "text": "初学者往往没有在发布阶段投入足够的时间，以为作品会自己说话——*但如果没人知道它的存在，你的作品就连一个听众都没有。*",
+      "sourceHash": "9feb98f6d951a588bb791c0531958451ccb74b95e699cff3837b7cdbb99693e8",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:15:34.497Z"
+    },
+    "ldb-process--overview-0062": {
+      "text": "*关于发布关卡或制作作品集的更多内容，详见* [*发布*](https://book.leveldesignbook.com/process/release.md)*。*",
+      "sourceHash": "652ba859511a7fa518083ec16d204a5e8f36292113aa6ac17b7ca8832569e0f5",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:15:34.497Z"
+    },
+    "ldb-process--overview-0063": {
+      "text": "## 回顾",
+      "sourceHash": "30a9a16bca46669c9cfdfd6b95ee5af8a80c27222080aaaa2c2541106f8727fa",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:15:34.497Z"
+    },
+    "ldb-process--overview-0064": {
+      "text": "关卡设计通常包含多个步骤，大致按以下顺序进行：（1）前期制作，（2）战斗设计（非战斗游戏除外），（3）关卡布局，（4）搭建白盒，（5）编写脚本，（6）打光，（7）场景美术，（8）发布。",
+      "sourceHash": "b6d9a31229d53c2bad942ba55f403ac0cb67771b6bb3c7df571ae1a47f2e23ba",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:15:34.497Z"
+    },
+    "ldb-process--overview-0065": {
+      "text": "但每个项目都不同。有时你可能想跳过布局阶段，或延长脚本编写阶段，或先做场景美术再编写脚本，等等。",
+      "sourceHash": "cf12507a939c92af9ad31d4d7cc5e09f4be2bcf67f67e8b12657446b460f4fd1",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:15:34.497Z"
+    },
+    "ldb-process--overview-0066": {
+      "text": "如果项目还处于早期，或者你刚开始从事关卡设计，那么最好把各个步骤都尝试一遍，直到找到最适合自己的流程。",
+      "sourceHash": "fdba146d842759465260145472275c938451024383bfe83df44b543a74f9ed37",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:15:34.497Z"
+    },
+    "ldb-process--overview-0067": {
+      "text": "## 接下来做什么？",
+      "sourceHash": "8a68a8df4cf345b66f21f3d5bc2387465271a3ba0f17d198c37fdf4e1f41f504",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:15:34.497Z"
+    },
+    "ldb-process--overview-0068": {
+      "text": "* 从头开始——了解关卡设计的[前期制作](https://book.leveldesignbook.com/process/preproduction.md)。哪怕只做一点规划，也会有很大帮助，让你弄清楚自己到底在做什么。\n* 在日常工作中，大多数关卡设计师通常会把精力集中在[关卡布局](https://book.leveldesignbook.com/process/layout.md)和[白盒搭建](https://book.leveldesignbook.com/process/blockout.md)上。",
+      "sourceHash": "55c53851da6455c0dbdcdeb1e79c94cea2124707a5f737ce28522555f4bf6158",
+      "kind": "AI 初译",
+      "preparedAt": "2026-11-13T09:15:34.497Z"
+    }
+  },
+  "assets": {
+    "https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-Lu58xf7oEP7GGmBzX1_%2F-Lu59-ymdYcYVhp24tQN%2Fresearch_dust_underpass.jpg?alt=media&token=0a598225-b30d-46fa-8e67-f8c65e07a62a": "书架/01-书籍/The Level Design Book/附件/00bebba7f3a1f8c7c6486fc8.jpg",
+    "https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-Lu4Y_E2F6Jj22AaTeoF%2F-Lu4cB1iELo7OzM1v7oa%2Fv%26a_lastOfUs_planning_board.jpg?alt=media&token=db00790c-1290-4394-a553-15c3cc974967": "书架/01-书籍/The Level Design Book/附件/1a3d516f24aa684afd5d3560.jpg",
+    "https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-MWv39_9hxX4YRTiVgLr%2F-MWvAiVCuI_Tvzecv6YL%2FLDB_Encounter_Matrix_GodOfWarValkyries_JasonDeHeras.png?alt=media&token=70e31f40-2846-46d2-a2ef-cc38d43e09c4": "书架/01-书籍/The Level Design Book/附件/3308af44e5a9bfadbb105309.png",
+    "https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-Mcfk2SN77KBX1CK8_Ov%2F-McfmtS2lUdC3s1KFrgH%2FLDB_Layout_Warpath_TeamFortressClassic_RobinWalker.jpg?alt=media&token=9c21c702-5e14-44f4-a106-83e1e560a345": "书架/01-书籍/The Level Design Book/附件/9f751eb812abd7aa45beb618.jpg",
+    "https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-LtwoKZ58xOGNTn9g_Qy%2F-Ltwq-JcDDEN7UHH9OLR%2Funcharted4_blockout_em_schatz.jpg?alt=media&token=fe61470c-d734-4540-ab8e-a83eb330da7d": "书架/01-书籍/The Level Design Book/附件/6754182812eeae5abd118b31.jpg",
+    "https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-MVcmniYhUKeyxyT9VDg%2F-MVcnJ7nwe4eCruqHe55%2FLDB_DoorScripting_GoneHome_JohnnemannNordhagen.jpg?alt=media&token=ffcdfdb2-60f4-4517-b870-c80c44095d9c": "书架/01-书籍/The Level Design Book/附件/e5269bda62612df7a9c02fc1.jpg",
+    "https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-MVOe7gOtBO2fR1OaIjJ%2F-MVOeNGkYd_XvSwlSxn7%2FLDB_Sniper_Rebellion_BlockoutArtpass.gif?alt=media&token=a10f1d36-1367-4304-b106-8253f9b9ee1a": "书架/01-书籍/The Level Design Book/附件/e6fc23b9c13e59852a84949e.gif",
+    "https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-Mh1jhg_FeQx6xy8Qe6b%2F-Mh1lkxbVgbUXAxBnb8b%2Fharley-wilson-natlight-b.jpg?alt=media&token=1874b909-60db-4a01-bec9-a70b46939966": "书架/01-书籍/The Level Design Book/附件/813c88184716ead3996e08d3.jpg"
+  },
+  "remoteHash": "252f05e24245fbedcfe727bc1e335f5f118cd84ddfe8cc1326d9643fc71eda32",
+  "syncedAt": "2026-11-13T09:06:54.510Z",
+  "originalPath": "书架/01-书籍/The Level Design Book/英文原文/003-process--overview.md",
+  "translationPath": "书架/01-书籍/The Level Design Book/中文译文/003-process--overview.md",
+  "readingPath": "书架/01-书籍/The Level Design Book/双语正文/003-process--overview.md",
+  "chineseHash": "1caef8cfd78f99f1df6aaff8d71e5a6d4a0673938369c543034793814a134b9b",
+  "chinesePath": "process/quickstart.md",
+  "chineseRevision": "62abae7ef9f35cc168bbe8fd957270a5962c19e7",
+  "localHashes": {
+    "书架/01-书籍/The Level Design Book/英文原文/003-process--overview.md": "56f2bf2400c8124d106d239e82e75f4952fe4b466d1f4f23a6425d8bd54a5272",
+    "书架/01-书籍/The Level Design Book/中文译文/003-process--overview.md": "10f1d2e132a2b0b88ec0605611ea3f386bd0688d149dac92e4c5a87f1ea2843d",
+    "书架/01-书籍/The Level Design Book/双语正文/003-process--overview.md": "18dc3f8b5a7cea3b6b5dda601b87691364bed8abcb7999dcc8d783a1c464a7d7"
+  }
+}
