@@ -2,6 +2,8 @@
 
 从这里选书、继续阅读和找回自己的理解。书籍资料、阅读记录与插件维护文档分别保存。
 
+文库入口：[[The-Level-Design-Book.base|The Level Design Book：原文、社区译文与同步]] · [[Lacan-Chinese-Translation-Project.base|拉康：课文、知识库与同步]]。
+
 ## 正在读
 
 | 书籍 | 阅读入口 | 资料与进度 |

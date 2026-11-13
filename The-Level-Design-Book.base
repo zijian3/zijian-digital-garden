@@ -1,0 +1,7 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.inFolder("书架/学习资料/The Level Design Book/英文原文")
+views:
+  - type: guided-reading-book-library
+    name: 原文与社区译文
