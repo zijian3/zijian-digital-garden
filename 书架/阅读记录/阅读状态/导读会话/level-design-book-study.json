@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "position": {
-    "path": "书架/学习资料/The Level Design Book/双语正文/002-introduction.md",
-    "id": "ldb-introduction-0001",
+    "path": "书架/学习资料/The Level Design Book/双语正文/001-master.md",
+    "id": "ldb-master-0001",
     "startLine": 12
   },
   "furthest": {
     "path": "书架/学习资料/The Level Design Book/双语正文/002-introduction.md",
-    "id": "dc0ecbb37750e608-0",
-    "startLine": 6
+    "id": "ldb-introduction-0001",
+    "startLine": 12
   },
   "threadId": "",
   "instructionHash": "",

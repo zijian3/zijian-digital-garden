@@ -1,0 +1,419 @@
+{
+  "id": "introduction",
+  "title": "What is level design",
+  "url": "https://book.leveldesignbook.com/introduction.md",
+  "description": "What is a level, what is level design, and how to use this book",
+  "order": 2,
+  "blocks": [
+    {
+      "text": "# What is level design",
+      "hash": "d4477c0e7829ab8f907d62dc45965d4b88e243537f6a0c2f002ba6e70a345e17",
+      "id": "ldb-introduction-0001",
+      "markdown": "# What is level design"
+    },
+    {
+      "text": "What is a level, what is level design, and how to use this book",
+      "hash": "936f03388cb4076ab79e44583e8ab32d4a9e431ca32e711498e996aae7b1978a",
+      "id": "ldb-introduction-0002",
+      "markdown": "What is a level, what is level design, and how to use this book"
+    },
+    {
+      "text": "## What is a level",
+      "hash": "0db2e56bf707a832b49d10c565ec98fe9a96d6b29375be8a99c1752d50b5fff2",
+      "id": "ldb-introduction-0003",
+      "markdown": "## What is a level"
+    },
+    {
+      "text": "<figure><img src=\"https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-LtVT8pJjInrrHVCovzy%2Fuploads%2FQ6fLyf3fBmZnzHP8Qm0k%2FLDB_Halo_BloodGulch_BasketballCourt.jpg?alt=media&amp;token=50234527-5221-4178-a91a-4f99e6344f08\" alt=\"\"><figcaption><p>diagram of a basketball court superimposed on overview of Blood Gulch (Halo 1), by <a href=\"https://twitter.com/neilsonks/status/1658549380691968003\">@neilsonks (via Twitter)</a></p></figcaption></figure>",
+      "hash": "fee2d33450639642690c4447b2685859795f3a26595ffb134b9bb9dc1a93a64b",
+      "id": "ldb-introduction-0004",
+      "markdown": "![[书架/The Level Design Book/附件/3e21a7c563236ac181c3be88.jpg]]\n\n\n\ndiagram of a basketball court superimposed on overview of Blood Gulch (Halo 1), by [@neilsonks (via Twitter)](https://twitter.com/neilsonks/status/1658549380691968003)"
+    },
+    {
+      "text": "A **level** is a space where a game happens. Some examples:",
+      "hash": "d3ab007b53461b82b0e867dbedb4479548015cbf0c4e29d18a3736d1f6334bce",
+      "id": "ldb-introduction-0005",
+      "markdown": "A **level** is a space where a game happens. Some examples:"
+    },
+    {
+      "text": "* the Fortnite island, an obstacle course (\"obby\") in Roblox\n* a basketball court, race track, or playground\n* a Monopoly board, crossword puzzle, coloring book",
+      "hash": "97f094b68323b8ce0b2d821d75f4994828997eddfd63295e2a8297562a2fab1c",
+      "id": "ldb-introduction-0006",
+      "markdown": "* the Fortnite island, an obstacle course (\"obby\") in Roblox\n* a basketball court, race track, or playground\n* a Monopoly board, crossword puzzle, coloring book"
+    },
+    {
+      "text": "All these game spaces set **boundaries** for players to move and interact.",
+      "hash": "d49272f4e338c0384ef05923c68e9a7bd7d50292066e16e5a467f37340e5537e",
+      "id": "ldb-introduction-0007",
+      "markdown": "All these game spaces set **boundaries** for players to move and interact."
+    },
+    {
+      "text": "Different levels offer **variation.** For example all basketball courts have similar shapes, but an outdoor court and an indoor gym offer different **experiences**, **cultures,** and **moods.**",
+      "hash": "7e6321ade27347ce23eb8d98e400d2c544d65f7f8fda2ab844493b503fbd32ba",
+      "id": "ldb-introduction-0008",
+      "markdown": "Different levels offer **variation.** For example all basketball courts have similar shapes, but an outdoor court and an indoor gym offer different **experiences**, **cultures,** and **moods.**"
+    },
+    {
+      "text": "Level designers focus on how different game spaces can make players **feel** and **behave**.",
+      "hash": "2b6d3adb0eca927180077f39ba1cf87ed2e4ea95217074ddfd7ebc52f38fbb9c",
+      "id": "ldb-introduction-0009",
+      "markdown": "Level designers focus on how different game spaces can make players **feel** and **behave**."
+    },
+    {
+      "text": "## What is level design",
+      "hash": "1e148d152409b631a7dcf94ea649d6a6d3a84e1053461314cb2e988151b248ec",
+      "id": "ldb-introduction-0010",
+      "markdown": "## What is level design"
+    },
+    {
+      "text": "We define level design broadly, but with a specific disclaimer:",
+      "hash": "788b37744c04d8998a1515a68407bfe20ddb8bdaf7b4bf3e2f0173029b8060cd",
+      "id": "ldb-introduction-0011",
+      "markdown": "We define level design broadly, but with a specific disclaimer:"
+    },
+    {
+      "text": "**Level design is the practice of planning and building spaces for video games...**&#x20;",
+      "hash": "38269838072af01d89ec5fab1ec9dae3d4daf6bd2646e17f6121af083f88be6e",
+      "id": "ldb-introduction-0012",
+      "markdown": "**Level design is the practice of planning and building spaces for video games...**"
+    },
+    {
+      "text": "**... usually first-person or third-person action shooters.**",
+      "hash": "9562a8344e579e66f428dddafe8683e79fd458a31d48f52b0db351dea926b21b",
+      "id": "ldb-introduction-0013",
+      "markdown": "**... usually first-person or third-person action shooters.**"
+    },
+    {
+      "text": "This book is still useful for sidescrolling platformers, top-down strategy games, or non-combat games. But for better or worse, most level design theory engages with 3D shooters as the default medium, dating back to the invention of the level designer role during the shooter-heavy 1990s.",
+      "hash": "84537eff1eebfe57d90603138ca2a27345d56ddf02963bd1ac601c4658120ed9",
+      "id": "ldb-introduction-0014",
+      "markdown": "This book is still useful for sidescrolling platformers, top-down strategy games, or non-combat games. But for better or worse, most level design theory engages with 3D shooters as the default medium, dating back to the invention of the level designer role during the shooter-heavy 1990s."
+    },
+    {
+      "text": "&#x20;   *For more about the history of the level designer role, see* [*History of the level designer*](/culture/history-level-designer.md)*.*",
+      "hash": "ded65fc6ff10e9705c7ea9ee0fb22ee0b7f2f3850192bdba36c744b0338f39cf",
+      "id": "ldb-introduction-0015",
+      "markdown": "*For more about the history of the level designer role, see* [*History of the level designer*](https://book.leveldesignbook.com/culture/history-level-designer.md)*.*"
+    },
+    {
+      "text": "![\"island arrival\" blockout development screenshot by Em Schatz for Uncharted 4](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-LtwoKZ58xOGNTn9g_Qy%2F-Ltwq-JcDDEN7UHH9OLR%2Funcharted4_blockout_em_schatz.jpg?alt=media\\&token=fe61470c-d734-4540-ab8e-a83eb330da7d)",
+      "hash": "0ac84120daf5d684d4e89e38adc5e776f8784e1438c604be4d6ae472e38f05a9",
+      "id": "ldb-introduction-0016",
+      "markdown": "![[书架/The Level Design Book/附件/6754182812eeae5abd118b31.jpg]]\n\n*\"island arrival\" blockout development screenshot by Em Schatz for Uncharted 4*"
+    },
+    {
+      "text": "### Functional level design vs. environment art",
+      "hash": "f34046d64e949fb98cc57b2e28df61d7aa90cd4198ac7ac65969d509472e3d25",
+      "id": "ldb-introduction-0017",
+      "markdown": "### Functional level design vs. environment art"
+    },
+    {
+      "text": "Level designers focus on shaping player behavior. In large studios, they often write documentation, draft [layouts](/process/layout.md), build [blockouts](/process/blockout.md), observe [playtests](/process/blockout/playtesting.md), and [balance](/process/combat/balance.md) maps and [encounters](/process/combat/encounter.md).&#x20;",
+      "hash": "45a38dfa7ce14f46e14750373104e83ca4172d99293b036b9dfd917f1c58744e",
+      "id": "ldb-introduction-0018",
+      "markdown": "Level designers focus on shaping player behavior. In large studios, they often write documentation, draft [layouts](https://book.leveldesignbook.com/process/layout.md), build [blockouts](https://book.leveldesignbook.com/process/blockout.md), observe [playtests](https://book.leveldesignbook.com/process/blockout/playtesting.md), and [balance](https://book.leveldesignbook.com/process/combat/balance.md) maps and [encounters](https://book.leveldesignbook.com/process/combat/encounter.md)."
+    },
+    {
+      "text": "In contrast, an **environment artist** focuses more on graphics. They [art pass](/process/env-art.md) models, materials, set dressing, and [lighting](/process/lighting.md) to refine the level's visual appearance. While this is mostly decoration, good environment art supports experience design goals and helps players play.",
+      "hash": "13bc739af0a85be4b15e2b001c1f3b4a4afff413a281c31fae895b3c97d60964",
+      "id": "ldb-introduction-0019",
+      "markdown": "In contrast, an **environment artist** focuses more on graphics. They [art pass](https://book.leveldesignbook.com/process/env-art.md) models, materials, set dressing, and [lighting](https://book.leveldesignbook.com/process/lighting.md) to refine the level's visual appearance. While this is mostly decoration, good environment art supports experience design goals and helps players play."
+    },
+    {
+      "text": "So there are two ways to understand level design:",
+      "hash": "ad7cb6f94a6c558b1ff96bd9f2ea27d36d306af3e66eabc83731471ed08973b2",
+      "id": "ldb-introduction-0020",
+      "markdown": "So there are two ways to understand level design:"
+    },
+    {
+      "text": "* *formal industrial sense* of capital-L capital-D \"Level Design\" *without environment art*\n* *broad common sense* \"level design\" *includes environment art* / anything in a level",
+      "hash": "277805a1dd2447012cf1f8bdea4a609e39c9c5692a92f7e43ec7aefa470b5633",
+      "id": "ldb-introduction-0021",
+      "markdown": "* *formal industrial sense* of capital-L capital-D \"Level Design\" *without environment art*\n* *broad common sense* \"level design\" *includes environment art* / anything in a level"
+    },
+    {
+      "text": "In this book we emphasize the *formal industrial* \"Level Design\" for learning purposes, but always remember that your players engage with *broad common sense* \"level design\" as a whole.",
+      "hash": "bcc3b10fbfefe73088c03f097a940681ad1fbf8d5b60f0a884801197a1869a32",
+      "id": "ldb-introduction-0022",
+      "markdown": "In this book we emphasize the *formal industrial* \"Level Design\" for learning purposes, but always remember that your players engage with *broad common sense* \"level design\" as a whole."
+    },
+    {
+      "text": "![diagram comparing \"Level Design\" vs \"level design\" vs \"environment art\", using process images of Gallente Research Facility from Dust 514](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-Maev3jxp4WpKXebg88n%2F-Maf5hE1bqDx4IO2HGuP%2FLDB_leveldesign_env-art_compare.jpg?alt=media\\&token=a921482a-e5bf-42f5-83a6-78975cbc4078)",
+      "hash": "40cd834958cb0eb3245ab85f66ff6f979672d1595367d6fc0ae912180304be26",
+      "id": "ldb-introduction-0023",
+      "markdown": "![[书架/The Level Design Book/附件/edc5f67eef9581f6f7cf1ad9.jpg]]\n\n*diagram comparing \"Level Design\" vs \"level design\" vs \"environment art\", using process images of Gallente Research Facility from Dust 514*"
+    },
+    {
+      "text": "### Room design vs. world design",
+      "hash": "5d1b18d72e8b227682fc56f7b9e46edd4835e699369d167cb2737d40431d5d68",
+      "id": "ldb-introduction-0024",
+      "markdown": "### Room design vs. world design"
+    },
+    {
+      "text": "Level designers can spend days or even weeks designing a single room.",
+      "hash": "5834aefdd10ea32d5c6de24ecfecc20ba9bb6e6ebc5c172ba6116971523bb827",
+      "id": "ldb-introduction-0025",
+      "markdown": "Level designers can spend days or even weeks designing a single room."
+    },
+    {
+      "text": "But for a huge battle royale, open world, or MMO with hundreds / thousands of rooms, agonizing over a single room is impractical. A **world designer** considers [flow](/process/layout/flow.md) and [wayfinding](/process/blockout/wayfinding.md) for neighborhoods instead of houses, biomes instead of places, categories instead of instances. This generic approach lets players and systems breathe. But without players or systems to fill that void, the resulting world may feel empty or bland.",
+      "hash": "8a79712d7321dda783118312bc62239ed7505e440c46dd819cc82df64d0c7dde",
+      "id": "ldb-introduction-0026",
+      "markdown": "But for a huge battle royale, open world, or MMO with hundreds / thousands of rooms, agonizing over a single room is impractical. A **world designer** considers [flow](https://book.leveldesignbook.com/process/layout/flow.md) and [wayfinding](https://book.leveldesignbook.com/process/blockout/wayfinding.md) for neighborhoods instead of houses, biomes instead of places, categories instead of instances. This generic approach lets players and systems breathe. But without players or systems to fill that void, the resulting world may feel empty or bland."
+    },
+    {
+      "text": "To build a directed or scripted experience, obsess over every room like an architect.&#x20;",
+      "hash": "86a96cf6db97852b6de9aaa0b1abaa1991cd4037b2c6b9dbfebe198b0534f875",
+      "id": "ldb-introduction-0027",
+      "markdown": "To build a directed or scripted experience, obsess over every room like an architect."
+    },
+    {
+      "text": "But for player-heavy system-heavy games with lots of space, world design offers the lighter touch of an urban planner.",
+      "hash": "6bbb923f9fc304c69d402f0fcea2721de79d617c839763b1a498e6a726baabb8",
+      "id": "ldb-introduction-0028",
+      "markdown": "But for player-heavy system-heavy games with lots of space, world design offers the lighter touch of an urban planner."
+    },
+    {
+      "text": "![in \"Pleasant Park\" in Fortnite, the individual room layout of each house matters less than the overall shape of the neighborhood](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-MPphiBNyOFqTcMnqNAF%2F-MPppJ9ZGig_wxc7cSE0%2FFortnite_PleasantPark_TopDownOverview.jpg?alt=media\\&token=3fd67bec-7be1-4eb5-98f7-e0a3fbc3c6d6)",
+      "hash": "2cff4b3610bb1b442ea564d997b4fccd783f87269b8bffda8cbf13999df0d84d",
+      "id": "ldb-introduction-0029",
+      "markdown": "![[书架/The Level Design Book/附件/4dd0785c83c5e983eb40b8e0.jpg]]\n\n*in \"Pleasant Park\" in Fortnite, the individual room layout of each house matters less than the overall shape of the neighborhood*"
+    },
+    {
+      "text": "### Theory vs. \"go map\"",
+      "hash": "3a25f7baf2dbb2a112b1d2f335abd85b4f659390ba4da52fed026d4ed59f03ec",
+      "id": "ldb-introduction-0030",
+      "markdown": "### Theory vs. \"go map\""
+    },
+    {
+      "text": "This is a book, so obviously we think reading is good.&#x20;",
+      "hash": "6406f64f7422c350fb64b978b3dea22a22494ab213d5e9559497ac829e3ad091",
+      "id": "ldb-introduction-0031",
+      "markdown": "This is a book, so obviously we think reading is good."
+    },
+    {
+      "text": "But as with any other art, a book can only introduce you to the craft. At some point you just have to close the book and go build some levels.&#x20;",
+      "hash": "7562084e51bd5615acd4da1492b62d926d74cc581ce6ffd565f9e6ad12954f1c",
+      "id": "ldb-introduction-0032",
+      "markdown": "But as with any other art, a book can only introduce you to the craft. At some point you just have to close the book and go build some levels."
+    },
+    {
+      "text": "If you ask a Quake community mapper a lot of questions, there is a tradition to respond with the blunt answer: **\"go map.\"** This curt expression might seem rude but it intends to nurture -- as if to say, \"stop procrastinating, you'll figure it out; now go try to do it, you're ready.\"",
+      "hash": "82d4fe6db0dd7454d4f861e7fa842672ef26cbea91b0f52ec9f39421f7d91c57",
+      "id": "ldb-introduction-0033",
+      "markdown": "If you ask a Quake community mapper a lot of questions, there is a tradition to respond with the blunt answer: **\"go map.\"** This curt expression might seem rude but it intends to nurture -- as if to say, \"stop procrastinating, you'll figure it out; now go try to do it, you're ready.\""
+    },
+    {
+      "text": "The only way to become a level designer... is to make levels. Ideally, a lot of levels.",
+      "hash": "2aecf3b36ecf00e3d8b231da4fadb25acdad51ab8f165622b31ecfabc31d35a2",
+      "id": "ldb-introduction-0034",
+      "markdown": "The only way to become a level designer... is to make levels. Ideally, a lot of levels."
+    },
+    {
+      "text": "&#x20;   *Don't know what to make? See our list of suggested* [*Projects*](/learning/projects.md)*.*",
+      "hash": "b899db57e7dabaccd2ad38e2b7916a15467e0af96176ae50d13eaa85e685671c",
+      "id": "ldb-introduction-0035",
+      "markdown": "*Don't know what to make? See our list of suggested* [*Projects*](https://book.leveldesignbook.com/learning/projects.md)*.*"
+    },
+    {
+      "text": "{% hint style=\"info\" %}\nSometimes we say \"map\" instead of \"level.\" A map implies a free-form space that supports variety, while a level implies more scripted direction.&#x20;",
+      "hash": "e1e2d9148b45738d32d995dfbecb673c41f3da96946c375e089bdfd30574aabb",
+      "id": "ldb-introduction-0036",
+      "markdown": "Sometimes we say \"map\" instead of \"level.\" A map implies a free-form space that supports variety, while a level implies more scripted direction."
+    },
+    {
+      "text": "But it's not a big deal. Use these words interchangeably.\n{% endhint %}",
+      "hash": "dc44a526462bcd178dc35d0efe1b5bd51a573ae5be6c15bb8e55fec2352e786c",
+      "id": "ldb-introduction-0037",
+      "markdown": "But it's not a big deal. Use these words interchangeably."
+    },
+    {
+      "text": "![screenshot of start hub in Quake 1 mod Arcane Dimensions, by Simon \"sock\" O'Callaghan et al ](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-MDj_ngSOdI6jitZ76zx%2F-MDjzO9IvS-gUFWrgq6l%2FArcaneDimensions.jpg?alt=media\\&token=7162ef12-dc38-4cd9-8999-ab0c0869e6f2)",
+      "hash": "22dd6c47fdf5ba487c9e0d7648dcc6851db2ca8a38257c45b9f3befa80819038",
+      "id": "ldb-introduction-0038",
+      "markdown": "![[书架/The Level Design Book/附件/4b3745c9da8c8ed395bb89cb.jpg]]\n\n*screenshot of start hub in Quake 1 mod Arcane Dimensions, by Simon \"sock\" O'Callaghan et al *"
+    },
+    {
+      "text": "## Philosophy",
+      "hash": "d179686b43cc229632c94d0875803e391934a2d4a00cea110dbf3db41476e246",
+      "id": "ldb-introduction-0039",
+      "markdown": "## Philosophy"
+    },
+    {
+      "text": "This book was written with specific ideals and beliefs about level design.",
+      "hash": "f2352dc518140a7ac800380b97cc066575ad473c530e7de6e2e34d90203beee7",
+      "id": "ldb-introduction-0040",
+      "markdown": "This book was written with specific ideals and beliefs about level design."
+    },
+    {
+      "text": "### Cleaner theory",
+      "hash": "ad79d923551d314a431be724fb4fb1d7305b150962efb46dcdb75c2d248a8ca8",
+      "id": "ldb-introduction-0041",
+      "markdown": "### Cleaner theory"
+    },
+    {
+      "text": "Most level design books are either too academic and conceptual, or too commercial and reductive. We aim to explain and expand the same language that working level designers use, while also remaining critical enough to prune lazy thinking.",
+      "hash": "1b940c325b746c3e8844f12cc23719196a2f96c85b71babc70e5a3e6ad8b3d8c",
+      "id": "ldb-introduction-0042",
+      "markdown": "Most level design books are either too academic and conceptual, or too commercial and reductive. We aim to explain and expand the same language that working level designers use, while also remaining critical enough to prune lazy thinking."
+    },
+    {
+      "text": "Level designers often lack language for discussing shape and volume, and benefit greatly from the architectural concept of [massing](/process/blockout/massing.md). We cite outside concepts without realizing the deeper roots; for example, [critical paths](/process/layout/flow.md#critical-path) come from critical path method, a scoping and dependency-checking tool in engineering. When we're imprecise with words and theory, thinking and communication suffers.",
+      "hash": "e99133c51e507464ef2e4a665d4eccd7f58d8f3b76384bc42705486dfb883630",
+      "id": "ldb-introduction-0043",
+      "markdown": "Level designers often lack language for discussing shape and volume, and benefit greatly from the architectural concept of [massing](https://book.leveldesignbook.com/process/blockout/massing.md). We cite outside concepts without realizing the deeper roots; for example, [critical paths](https://book.leveldesignbook.com/process/layout/flow.md#critical-path) come from critical path method, a scoping and dependency-checking tool in engineering. When we're imprecise with words and theory, thinking and communication suffers."
+    },
+    {
+      "text": "![Various daylighting strategies used in architecture, by Francis Ching from \"Form, Space, and Order\"](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-M0j1masUKQWiwiDGXN8%2F-M0j2-GH3OSU0m4JRUf2%2FFormSpaceAndOrder_Light_FrancisChing.png?alt=media\\&token=a65a1dcf-1b00-47e4-b858-fea1a643e4d5)",
+      "hash": "bf78ac9c3d7e0e4beb9cd2a89b70c27ec164f917d4872698a2ded6409f32ebae",
+      "id": "ldb-introduction-0044",
+      "markdown": "![[书架/The Level Design Book/附件/6510edb23be7b7279cd08c35.png]]\n\n*Various daylighting strategies used in architecture, by Francis Ching from \"Form, Space, and Order\"*"
+    },
+    {
+      "text": "### Zooming out",
+      "hash": "c4fa0b0e76537f55c5a4d61e73b531116ae2c241d87f6789dc7d20fa0d560d64",
+      "id": "ldb-introduction-0045",
+      "markdown": "### Zooming out"
+    },
+    {
+      "text": "Although level designers should focus on player behavior, sometimes we must zoom out and see the big picture.",
+      "hash": "de766ba87afb26e5fbd766d5dbb7873453adb8fdc28b259d208d8a9733867979",
+      "id": "ldb-introduction-0046",
+      "markdown": "Although level designers should focus on player behavior, sometimes we must zoom out and see the big picture."
+    },
+    {
+      "text": "A level is a combination of spatial design, art, psychology, programming, and culture. From the player's perspective, there is no difference between level design and environment art. Anything that affects the game world is level design.",
+      "hash": "0ef4c161d3c999d1fe4d4ce223a5b9b6fb624b4db162a36ac67e8ffee2b8e349",
+      "id": "ldb-introduction-0047",
+      "markdown": "A level is a combination of spatial design, art, psychology, programming, and culture. From the player's perspective, there is no difference between level design and environment art. Anything that affects the game world is level design."
+    },
+    {
+      "text": "Avoid the lure of simplistic dos-and-don'ts. Levels are more than collections of rooms and cover boxes, and more than landscapes with rocks and trees sprinkled on top. A level possesses history and culture and intent, and as responsible designers we must consider the entire play experience.",
+      "hash": "373bb3e204fd514aa14244a871b1fdd3ff47457157f46addd29068601b47cb09",
+      "id": "ldb-introduction-0048",
+      "markdown": "Avoid the lure of simplistic dos-and-don'ts. Levels are more than collections of rooms and cover boxes, and more than landscapes with rocks and trees sprinkled on top. A level possesses history and culture and intent, and as responsible designers we must consider the entire play experience."
+    },
+    {
+      "text": "![still from \"An Approach to Holistic Level Design\" by Steve Lee at GDC 2017](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-LtwiHYWTP0HfTGol6GY%2F-Ltwj6_WXropnQEVl4pb%2Fan_approach_to_holistic_level_design_gdc2017.png?alt=media\\&token=cffc6cf2-28f9-4247-b90d-46110d7ecbe5)",
+      "hash": "5b9f0669bb111fd2114a1f5b880c789198d33affccf1e4b4c30706eb8ca5a97c",
+      "id": "ldb-introduction-0049",
+      "markdown": "![[书架/The Level Design Book/附件/e4a7a4b4e355ee3a6765a1f2.png]]\n\n*still from \"An Approach to Holistic Level Design\" by Steve Lee at GDC 2017*"
+    },
+    {
+      "text": "### Stay alive and free",
+      "hash": "8c6bae33f40625f464524c96d275f37fc77a307cb51a052494d37c2a87d6a18e",
+      "id": "ldb-introduction-0050",
+      "markdown": "### Stay alive and free"
+    },
+    {
+      "text": "The printed format tends to doom level design books to obsolescence within a few years. Fortunately, this book lives online. For the foreseeable future, we intend to continue updating the book as new developments or trends in level design emerge. Don't die.",
+      "hash": "6e0952cff83f1dd480992c0b1e0814778ea159c2764e138f890252d6a35dabd0",
+      "id": "ldb-introduction-0051",
+      "markdown": "The printed format tends to doom level design books to obsolescence within a few years. Fortunately, this book lives online. For the foreseeable future, we intend to continue updating the book as new developments or trends in level design emerge. Don't die."
+    },
+    {
+      "text": "This online book will stay free and open access until its servers shutdown -- and even then, its content will likely be archived across the internet. The level design community collectively made level design, and so it should continue to belong freely to the community. **We will never paywall this book nor sell any copies of this book.**",
+      "hash": "adacf681baf06fa4efc51f8b318b3175193c04e3960f5660c5a93079fdb869da",
+      "id": "ldb-introduction-0052",
+      "markdown": "This online book will stay free and open access until its servers shutdown -- and even then, its content will likely be archived across the internet. The level design community collectively made level design, and so it should continue to belong freely to the community. **We will never paywall this book nor sell any copies of this book.**"
+    },
+    {
+      "text": "Unattributed book text (and unattributed images / content) are [licensed](/appendix/license.md) under a permissive Creative Commons BY-NC-SA 4.0 license. You cannot sell this book nor sell any ports / translations. **All copies, translations, and derivative works must remain free and open access.**",
+      "hash": "ccfcd18e77d07f3e6cef6ef96c5a8fe5d2d41f6bce3a92776b1590aea0e9bb03",
+      "id": "ldb-introduction-0053",
+      "markdown": "Unattributed book text (and unattributed images / content) are [licensed](https://book.leveldesignbook.com/appendix/license.md) under a permissive Creative Commons BY-NC-SA 4.0 license. You cannot sell this book nor sell any ports / translations. **All copies, translations, and derivative works must remain free and open access.**"
+    },
+    {
+      "text": "![all unattributed text and images are licensed under CC-BY-NC-SA 4.0](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-LtfRE6vMa7dIv6OW2I1%2F-Ltf_CKhdLuJKGDXZ0IR%2Fcreative_commons_BY-NC-SA_4.png?alt=media\\&token=67bdaaa2-ed85-4dc1-8933-9e00c1193c91)",
+      "hash": "5290c0a5eab611c3e81ed568a79c72ba74f09806f0c0e710d6f3579f8f207f13",
+      "id": "ldb-introduction-0054",
+      "markdown": "![[书架/The Level Design Book/附件/878fa90416e6fa5d6e76fc77.png]]\n\n*all unattributed text and images are licensed under CC-BY-NC-SA 4.0*"
+    },
+    {
+      "text": "## How to use this book",
+      "hash": "9ae988515edfc07222f9fcd13d4678603806a3de00da3e06b565e725609ea386",
+      "id": "ldb-introduction-0055",
+      "markdown": "## How to use this book"
+    },
+    {
+      "text": "The book consists of four sections:",
+      "hash": "a8ee22136097ad41f7720be9b28ecce03762acc31bca780a366cdc68e5af4db5",
+      "id": "ldb-introduction-0056",
+      "markdown": "The book consists of four sections:"
+    },
+    {
+      "text": "[**Process**](/process/overview.md) details core level design concepts, and it is essential for beginners and students who need to learn level design workflows and language. Most readers should start here.",
+      "hash": "106733eff6f6fc92e2fae88dd2f752171af1a74906fcd474998e034b47a51892",
+      "id": "ldb-introduction-0057",
+      "markdown": "[**Process**](https://book.leveldesignbook.com/process/overview.md) details core level design concepts, and it is essential for beginners and students who need to learn level design workflows and language. Most readers should start here."
+    },
+    {
+      "text": "[**Culture**](/culture/overview.md) covers level design trends from various perspectives, and offers short primers on the history of architecture, lighting, and other crafts adjacent to level design.",
+      "hash": "87213711558a6cbc893d50546606e718e0b338a042fdceb1c592b1688084a613",
+      "id": "ldb-introduction-0058",
+      "markdown": "[**Culture**](https://book.leveldesignbook.com/culture/overview.md) covers level design trends from various perspectives, and offers short primers on the history of architecture, lighting, and other crafts adjacent to level design."
+    },
+    {
+      "text": "[**Studies**](/studies/overview.md) analyze and unpack how a particular level works, accompanied by diagrams and screenshots.",
+      "hash": "ffcc9b8da020aadfac03490d1dfbeee8490f609da5521dabbdf7d39c70c5b3b5",
+      "id": "ldb-introduction-0059",
+      "markdown": "[**Studies**](https://book.leveldesignbook.com/studies/overview.md) analyze and unpack how a particular level works, accompanied by diagrams and screenshots."
+    },
+    {
+      "text": "[**Projects**](/learning/projects.md) are self-guided tutorials and project ideas for students and hobbyists. Teachers should check [Notes for educators](/learning/notes.md).&#x20;",
+      "hash": "f392203237a70f2a5d8d01e30320779ad5b2fbaac6f72b1e81d1a71e5d489733",
+      "id": "ldb-introduction-0060",
+      "markdown": "[**Projects**](https://book.leveldesignbook.com/learning/projects.md) are self-guided tutorials and project ideas for students and hobbyists. Teachers should check [Notes for educators](https://book.leveldesignbook.com/learning/notes.md)."
+    },
+    {
+      "text": "There's also an appendix, featuring a [**Tools** ](/appendix/tools.md)list with recommended software and game engines, and links to additional level design [**Assets and Resources**](/appendix/resources.md) (free models and textures, recommendations for other level design books, etc.) Lastly, we strongly recommend joining a level design [**Community**](/appendix/communities.md), because a book can't love you back.",
+      "hash": "85461bf8d9765e7774cf67b42d085ecac1885fb1f01df72a6d556775fee689e7",
+      "id": "ldb-introduction-0061",
+      "markdown": "There's also an appendix, featuring a [**Tools** ](https://book.leveldesignbook.com/appendix/tools.md)list with recommended software and game engines, and links to additional level design [**Assets and Resources**](https://book.leveldesignbook.com/appendix/resources.md) (free models and textures, recommendations for other level design books, etc.) Lastly, we strongly recommend joining a level design [**Community**](https://book.leveldesignbook.com/appendix/communities.md), because a book can't love you back."
+    },
+    {
+      "text": "![editor screenshot of an early open world blockout for Alba, by ustwo Games; image by Jessie Van Aelst](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-MeE6S6RE84hTY0E4Lwf%2F-MeEBQvgO3g54xMOuO9K%2FLDB_Alba_Blockout2019_Jesse_UsTwo.jpg?alt=media\\&token=c5e8dc22-5eef-44a8-bf25-44c3f605047f)",
+      "hash": "44a9a46a6520ecda9d80061f81662fabeed71f720b9a8bc89067ed2eebbfc2f1",
+      "id": "ldb-introduction-0062",
+      "markdown": "![[书架/The Level Design Book/附件/e80a697ef4337e4144f9a844.jpg]]\n\n*editor screenshot of an early open world blockout for Alba, by ustwo Games; image by Jessie Van Aelst*"
+    },
+    {
+      "text": "## Now what?",
+      "hash": "8a68a8df4cf345b66f21f3d5bc2387465271a3ba0f17d198c37fdf4e1f41f504",
+      "id": "ldb-introduction-0063",
+      "markdown": "## Now what?"
+    },
+    {
+      "text": "* **Beginners:** get a general understanding of the [Process](/process/overview.md), especially [Pre-production](/process/preproduction.md), [Layout](/process/layout.md), and [Blockout](/process/blockout.md). Then pick a [Tool](/appendix/tools.md), join a level design [Community](/appendix/communities.md), and *go map.*\n* **Somewhat experienced:** read about specific topics such as [Pacing](/process/preproduction/pacing.md), [Flow](/process/layout/flow.md), [Balance](/process/combat/balance.md), [Massing](/process/blockout/massing.md), [Metrics](/process/blockout/metrics.md), and [Lighting](/process/lighting.md) that usually go neglected in most online level design tutorials.&#x20;\n  * We also take a strong stance [against \"leading lines\"](/process/blockout/massing/composition.md) and [against shape psychology / color psychology](/process/env-art/psychology.md), arguing these theories are either misleading, ineffective, or of limited use to level designers.&#x20;\n* **Very experienced:** see our critical design [Studies](/studies/overview.md), and maybe even contribute some of your own.",
+      "hash": "e6bcc925a1eec122bd13297b4902114303ccfb19bf738c66306d839ab40c54ac",
+      "id": "ldb-introduction-0064",
+      "markdown": "* **Beginners:** get a general understanding of the [Process](https://book.leveldesignbook.com/process/overview.md), especially [Pre-production](https://book.leveldesignbook.com/process/preproduction.md), [Layout](https://book.leveldesignbook.com/process/layout.md), and [Blockout](https://book.leveldesignbook.com/process/blockout.md). Then pick a [Tool](https://book.leveldesignbook.com/appendix/tools.md), join a level design [Community](https://book.leveldesignbook.com/appendix/communities.md), and *go map.*\n* **Somewhat experienced:** read about specific topics such as [Pacing](https://book.leveldesignbook.com/process/preproduction/pacing.md), [Flow](https://book.leveldesignbook.com/process/layout/flow.md), [Balance](https://book.leveldesignbook.com/process/combat/balance.md), [Massing](https://book.leveldesignbook.com/process/blockout/massing.md), [Metrics](https://book.leveldesignbook.com/process/blockout/metrics.md), and [Lighting](https://book.leveldesignbook.com/process/lighting.md) that usually go neglected in most online level design tutorials. \n  * We also take a strong stance [against \"leading lines\"](https://book.leveldesignbook.com/process/blockout/massing/composition.md) and [against shape psychology / color psychology](https://book.leveldesignbook.com/process/env-art/psychology.md), arguing these theories are either misleading, ineffective, or of limited use to level designers. \n* **Very experienced:** see our critical design [Studies](https://book.leveldesignbook.com/studies/overview.md), and maybe even contribute some of your own."
+    }
+  ],
+  "retired": [],
+  "translations": {},
+  "assets": {
+    "https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-LtwoKZ58xOGNTn9g_Qy%2F-Ltwq-JcDDEN7UHH9OLR%2Funcharted4_blockout_em_schatz.jpg?alt=media&token=fe61470c-d734-4540-ab8e-a83eb330da7d": "书架/The Level Design Book/附件/6754182812eeae5abd118b31.jpg",
+    "https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-Maev3jxp4WpKXebg88n%2F-Maf5hE1bqDx4IO2HGuP%2FLDB_leveldesign_env-art_compare.jpg?alt=media&token=a921482a-e5bf-42f5-83a6-78975cbc4078": "书架/The Level Design Book/附件/edc5f67eef9581f6f7cf1ad9.jpg",
+    "https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-MPphiBNyOFqTcMnqNAF%2F-MPppJ9ZGig_wxc7cSE0%2FFortnite_PleasantPark_TopDownOverview.jpg?alt=media&token=3fd67bec-7be1-4eb5-98f7-e0a3fbc3c6d6": "书架/The Level Design Book/附件/4dd0785c83c5e983eb40b8e0.jpg",
+    "https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-MDj_ngSOdI6jitZ76zx%2F-MDjzO9IvS-gUFWrgq6l%2FArcaneDimensions.jpg?alt=media&token=7162ef12-dc38-4cd9-8999-ab0c0869e6f2": "书架/The Level Design Book/附件/4b3745c9da8c8ed395bb89cb.jpg",
+    "https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-M0j1masUKQWiwiDGXN8%2F-M0j2-GH3OSU0m4JRUf2%2FFormSpaceAndOrder_Light_FrancisChing.png?alt=media&token=a65a1dcf-1b00-47e4-b858-fea1a643e4d5": "书架/The Level Design Book/附件/6510edb23be7b7279cd08c35.png",
+    "https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-LtwiHYWTP0HfTGol6GY%2F-Ltwj6_WXropnQEVl4pb%2Fan_approach_to_holistic_level_design_gdc2017.png?alt=media&token=cffc6cf2-28f9-4247-b90d-46110d7ecbe5": "书架/The Level Design Book/附件/e4a7a4b4e355ee3a6765a1f2.png",
+    "https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-LtfRE6vMa7dIv6OW2I1%2F-Ltf_CKhdLuJKGDXZ0IR%2Fcreative_commons_BY-NC-SA_4.png?alt=media&token=67bdaaa2-ed85-4dc1-8933-9e00c1193c91": "书架/The Level Design Book/附件/878fa90416e6fa5d6e76fc77.png",
+    "https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-MeE6S6RE84hTY0E4Lwf%2F-MeEBQvgO3g54xMOuO9K%2FLDB_Alba_Blockout2019_Jesse_UsTwo.jpg?alt=media&token=c5e8dc22-5eef-44a8-bf25-44c3f605047f": "书架/The Level Design Book/附件/e80a697ef4337e4144f9a844.jpg",
+    "https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-LtVT8pJjInrrHVCovzy%2Fuploads%2FQ6fLyf3fBmZnzHP8Qm0k%2FLDB_Halo_BloodGulch_BasketballCourt.jpg?alt=media&token=50234527-5221-4178-a91a-4f99e6344f08": "书架/The Level Design Book/附件/3e21a7c563236ac181c3be88.jpg"
+  },
+  "remoteHash": "5e72ab576e1ba1dc2aacb3f44e469726baf18a0680bd9949d86da33cc6b0d4cc",
+  "syncedAt": "2026-11-13T09:06:54.440Z",
+  "originalPath": "书架/The Level Design Book/英文原文/002-introduction.md",
+  "translationPath": "书架/The Level Design Book/中文译文/002-introduction.md",
+  "readingPath": "书架/The Level Design Book/双语正文/002-introduction.md",
+  "chineseHash": "dd9d17e8677a2caeb4d4e2088fd43a4a93919c14f902947706a9ae384cb7bf66",
+  "chinesePath": "what_is_level_design.md",
+  "chineseRevision": "62abae7ef9f35cc168bbe8fd957270a5962c19e7",
+  "localHashes": {
+    "书架/The Level Design Book/英文原文/002-introduction.md": "1937e653b4b543678af647c079cc607a85a43ca6d5fe1a9549ec0fff22bb06b5",
+    "书架/The Level Design Book/中文译文/002-introduction.md": "9e30873a20804f66568bced25a8a228a5738bb195c95f927146766babcb9eac3",
+    "书架/The Level Design Book/双语正文/002-introduction.md": "100f9904374407b3d08f3c2d919c6afc01edc30488342af59290689507f60307"
+  }
+}

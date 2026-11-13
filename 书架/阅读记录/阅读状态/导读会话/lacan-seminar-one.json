@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "position": {
+    "path": "texts/s1-les-ecrits-techniques-de-freud/translation/Leçon-01.md",
+    "id": "s1-01-0001",
+    "startLine": 7
+  },
+  "furthest": {
+    "path": "texts/s1-les-ecrits-techniques-de-freud/translation/Leçon-01.md",
+    "id": "s1-01-0001",
+    "startLine": 7
+  },
+  "threadId": "",
+  "instructionHash": "",
+  "messages": [],
+  "records": [],
+  "draft": "",
+  "readingMap": "",
+  "sourceFingerprint": "7c4a8fca1a3ca15aac6e357a4535317f0100af5bae7d9dbe0c7ed12da373c83c"
+}
