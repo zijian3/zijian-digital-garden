@@ -1,0 +1,10 @@
+{
+  "id": "guided-reading-assistant",
+  "name": "Guided Reading Assistant",
+  "version": "0.2.5",
+  "minAppVersion": "1.8.0",
+  "description": "Read bilingual books with chapter updates, per-book AI guidance, durable notes, language tools, knowledge libraries, and reading history.",
+  "author": "Zijian",
+  "authorUrl": "https://github.com/zijian3",
+  "isDesktopOnly": true
+}
