@@ -38,6 +38,7 @@
 ## Agent 协作
 
 - [[Agent使用经验总结|Agent 使用经验总结]]：在游戏设计、配置和 Unreal 工作中如何限定边界、读取事实、回读和验证。
+- [[40-Agent协作/个人Agent建设方案-Oblivionis借鉴|个人 Agent 建设方案]]：借鉴 Oblivionis 的预设、技能、知识与记忆分层，分阶段建设 DSH 个人助手并检验效果。
 
 ## 放入标准
 
