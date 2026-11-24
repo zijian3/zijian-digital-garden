@@ -38,6 +38,32 @@
         "id": "ldb-master-0001",
         "startLine": 12
       }
+    },
+    {
+      "id": "addc572c-3780-4e8f-86c9-5139e7169669",
+      "role": "user",
+      "text": "开始／继续导读",
+      "action": "guide",
+      "at": "2026-11-24T07:59:26.224Z",
+      "status": "complete",
+      "position": {
+        "path": "书架/01-书籍/The Level Design Book/资料/双语正文/001-master.md",
+        "id": "ldb-master-0001",
+        "startLine": 12
+      }
+    },
+    {
+      "id": "1b0ae035-6c27-44c5-9104-af3e2132ee81",
+      "role": "assistant",
+      "text": "当前提供的原文仍是书名 **The Level Design Book**，可暂译为《关卡设计之书》（助手译法，资料中的中文尚待准备）。\n\n这一单元只有标题。请在阅读器中切到下一单元，收到对应正文后，我们再接着读。\n\n出处：`书架/01-书籍/The Level Design Book/资料/双语正文/001-master.md:16`",
+      "action": "guide",
+      "at": "2026-11-24T07:59:26.224Z",
+      "status": "complete",
+      "position": {
+        "path": "书架/01-书籍/The Level Design Book/资料/双语正文/001-master.md",
+        "id": "ldb-master-0001",
+        "startLine": 12
+      }
     }
   ],
   "records": [],
