@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="780" viewBox="0 0 1120 780">
+<rect width="1120" height="780" fill="#F4F6FA"/>
+<text x="45" y="30" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="34" font-weight="700" fill="#21394D">动作是否存在，与线索怎样表达，分开看</text>
+<text x="47" y="83" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#617487">以下假设玩家的判断如图；实际理解仍需结合观察确认</text>
+<rect x="55" y="145" width="480" height="258" rx="18" fill="white" stroke="none" stroke-width="1"/>
+<rect x="87" y="198" width="94" height="133" rx="3" fill="#9C7955" stroke="#6F7E8C" stroke-width="2"/>
+<rect x="82" y="193" width="104" height="143" rx="5" fill="#F5E8C4" stroke="none" stroke-width="1"/>
+<rect x="87" y="198" width="94" height="133" rx="3" fill="#9C7955" stroke="#C2913E" stroke-width="3"/>
+<circle cx="160" cy="269" r="6" fill="#F8D481" stroke="none" stroke-width="2"/>
+<text x="210" y="182" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#168575">规则：当前能打开</text>
+<text x="210" y="227" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#21394D">玩家：认为能打开</text>
+<text x="210" y="287" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#168575">检查操作与反馈</text>
+<text x="89" y="364" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#617487">动作成立  /  有可用的表象</text>
+<rect x="585" y="145" width="480" height="258" rx="18" fill="white" stroke="none" stroke-width="1"/>
+<rect x="617" y="198" width="94" height="133" rx="3" fill="#D4DBE2" stroke="#6F7E8C" stroke-width="2"/>
+<polyline points="664,198 664,331" fill="none" stroke="#B8C2CB" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="740" y="182" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#168575">规则：当前能打开</text>
+<text x="740" y="227" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#21394D">玩家：认为不能打开</text>
+<text x="740" y="287" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#4169C1">检查缺失或误导的线索</text>
+<text x="619" y="364" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#617487">动作成立  /  缺少可用的表象</text>
+<rect x="55" y="435" width="480" height="258" rx="18" fill="white" stroke="none" stroke-width="1"/>
+<rect x="87" y="488" width="94" height="133" rx="3" fill="#9C7955" stroke="#6F7E8C" stroke-width="2"/>
+<rect x="82" y="483" width="104" height="143" rx="5" fill="#F5E8C4" stroke="none" stroke-width="1"/>
+<rect x="87" y="488" width="94" height="133" rx="3" fill="#9C7955" stroke="#C2913E" stroke-width="3"/>
+<circle cx="160" cy="559" r="6" fill="#F8D481" stroke="none" stroke-width="2"/>
+<text x="210" y="472" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#CC6A3D">规则：当前不能打开</text>
+<text x="210" y="517" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#21394D">玩家：认为能打开</text>
+<text x="210" y="577" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#CC6A3D">检查不存在的操作承诺</text>
+<text x="89" y="654" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#617487">动作不成立  /  有可用的表象</text>
+<rect x="585" y="435" width="480" height="258" rx="18" fill="white" stroke="none" stroke-width="1"/>
+<rect x="617" y="488" width="94" height="133" rx="3" fill="#D4DBE2" stroke="#6F7E8C" stroke-width="2"/>
+<polyline points="664,488 664,621" fill="none" stroke="#B8C2CB" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="740" y="472" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#CC6A3D">规则：当前不能打开</text>
+<text x="740" y="517" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#21394D">玩家：认为不能打开</text>
+<text x="740" y="577" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="700" fill="#617487">检查限制是否符合目的</text>
+<text x="619" y="654" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#617487">动作不成立  /  缺少可用的表象</text>
+<text x="46" y="745" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#617487">门的四种状态为助手假设例子；视觉提示不会自动增加规则允许的动作。</text>
+</svg>

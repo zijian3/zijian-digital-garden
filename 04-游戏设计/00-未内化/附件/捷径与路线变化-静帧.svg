@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="640" viewBox="0 0 1120 640">
+<rect width="1120" height="640" fill="#F4F6FA"/>
+<text x="45" y="30" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="34" font-weight="700" fill="#21394D">打开一条捷径，最少过门数随之改变</text>
+<text x="47" y="83" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#617487">比较同一组房间里从 A 到 F 的路线</text>
+<polyline points="120,290 296,290" fill="none" stroke="#C5D0DC" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="296,290 472,290" fill="none" stroke="#C5D0DC" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="472,290 648,290" fill="none" stroke="#C5D0DC" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="648,290 824,290" fill="none" stroke="#C5D0DC" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="824,290 1000,290" fill="none" stroke="#C5D0DC" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="296,290 296,178 824,178 824,290" fill="none" stroke="#168575" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="560" y="133" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#168575">新开连接：B — E</text>
+<polyline points="120,290 296,290 296,178 824,178 824,290 1000,290" fill="none" stroke="#CC6A3D" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="120" cy="290" r="31" fill="white" stroke="#21394D" stroke-width="2"/>
+<text x="120" y="271" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#21394D">A</text>
+<circle cx="296" cy="290" r="31" fill="white" stroke="#21394D" stroke-width="2"/>
+<text x="296" y="271" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#21394D">B</text>
+<circle cx="472" cy="290" r="31" fill="white" stroke="#21394D" stroke-width="2"/>
+<text x="472" y="271" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#21394D">C</text>
+<circle cx="648" cy="290" r="31" fill="white" stroke="#21394D" stroke-width="2"/>
+<text x="648" y="271" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#21394D">D</text>
+<circle cx="824" cy="290" r="31" fill="white" stroke="#21394D" stroke-width="2"/>
+<text x="824" y="271" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#21394D">E</text>
+<circle cx="1000" cy="290" r="31" fill="white" stroke="#21394D" stroke-width="2"/>
+<text x="1000" y="271" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#21394D">F</text>
+<circle cx="1000.0" cy="290.0" r="11" fill="#CC6A3D" stroke="white" stroke-width="2"/>
+<rect x="80" y="403" width="960" height="136" rx="18" fill="white" stroke="none" stroke-width="1"/>
+<text x="110" y="426" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#168575">捷径打开</text>
+<text x="110" y="468" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#21394D">A → B → E → F</text>
+<text x="1005" y="456" dominant-baseline="text-before-edge" text-anchor="end" font-family="Microsoft YaHei, sans-serif" font-size="32" font-weight="700" fill="#CC6A3D">3 次过门</text>
+<text x="46" y="605" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#617487">每条连接按 1 次过门计；连接图中的线长不代表真实步行时间。</text>
+</svg>
