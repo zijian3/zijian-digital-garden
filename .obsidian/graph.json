@@ -1,10 +1,10 @@
 {
   "collapse-filter": false,
-  "search": "(path:/^知识库\\/[^\\/]+\\.md$/ OR path:/^texts\\/[^\\/]+\\/translation\\/[^\\/]+\\.md$/) -file:/^(README|index|SUMMARY)(\\.md)?$/",
-  "showTags": false,
-  "showAttachments": false,
-  "hideUnresolved": true,
-  "showOrphans": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": true,
+  "hideUnresolved": false,
+  "showOrphans": true,
   "collapse-color-groups": true,
   "colorGroups": [
     {
@@ -32,6 +32,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.08317427835927547,
-  "close": true
+  "scale": 1.2414543899483017,
+  "close": false
 }
