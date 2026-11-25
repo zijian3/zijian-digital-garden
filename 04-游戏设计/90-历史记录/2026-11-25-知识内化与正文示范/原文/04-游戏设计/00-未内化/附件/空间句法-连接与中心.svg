@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="640" viewBox="0 0 1120 640">
+<rect width="1120" height="640" fill="#F4F6FA"/>
+<text x="45" y="30" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="34" font-weight="700" fill="#21394D">相同的连接数，不同的网络位置</text>
+<text x="47" y="83" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#617487">B 与 C 都直接连接两个房间，抵达其他房间的距离却不同</text>
+<polyline points="120,232 296,232" fill="none" stroke="#C5D0DC" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="296,232 472,232" fill="none" stroke="#C5D0DC" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="472,232 648,232" fill="none" stroke="#C5D0DC" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="648,232 824,232" fill="none" stroke="#C5D0DC" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="824,232 1000,232" fill="none" stroke="#C5D0DC" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="120" cy="232" r="36" fill="#E6EBF2" stroke="none" stroke-width="2"/>
+<text x="120" y="213" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700" fill="#21394D">A</text>
+<text x="120" y="292" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#617487">连接数：1</text>
+<circle cx="296" cy="232" r="36" fill="#168575" stroke="none" stroke-width="2"/>
+<text x="296" y="213" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700" fill="white">B</text>
+<text x="296" y="292" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#617487">连接数：2</text>
+<circle cx="472" cy="232" r="36" fill="#4169C1" stroke="none" stroke-width="2"/>
+<text x="472" y="213" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700" fill="white">C</text>
+<text x="472" y="292" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#617487">连接数：2</text>
+<circle cx="648" cy="232" r="36" fill="#E6EBF2" stroke="none" stroke-width="2"/>
+<text x="648" y="213" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700" fill="#21394D">D</text>
+<text x="648" y="292" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#617487">连接数：2</text>
+<circle cx="824" cy="232" r="36" fill="#E6EBF2" stroke="none" stroke-width="2"/>
+<text x="824" y="213" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700" fill="#21394D">E</text>
+<text x="824" y="292" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#617487">连接数：2</text>
+<circle cx="1000" cy="232" r="36" fill="#E6EBF2" stroke="none" stroke-width="2"/>
+<text x="1000" y="213" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700" fill="#21394D">F</text>
+<text x="1000" y="292" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#617487">连接数：1</text>
+<rect x="52" y="356" width="490" height="185" rx="18" fill="white" stroke="none" stroke-width="1"/>
+<rect x="578" y="356" width="490" height="185" rx="18" fill="white" stroke="none" stroke-width="1"/>
+<text x="78" y="381" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#168575">从 B 出发</text>
+<text x="78" y="432" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#21394D">(1 + 1 + 2 + 3 + 4) ÷ 5</text>
+<text x="78" y="480" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#168575">平均步深  2.2</text>
+<text x="605" y="381" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700" fill="#4169C1">从 C 出发</text>
+<text x="605" y="432" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#21394D">(2 + 1 + 1 + 2 + 3) ÷ 5</text>
+<text x="605" y="480" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="700" fill="#4169C1">平均步深  1.8</text>
+<text x="46" y="605" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#617487">每条连接记 1 步；这里只演示平均步深，不是软件的标准化整合度。</text>
+</svg>

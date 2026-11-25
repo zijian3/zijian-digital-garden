@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="660" viewBox="0 0 1120 660">
+<rect width="1120" height="660" fill="#F4F6FA"/>
+<text x="45" y="30" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="34" font-weight="700" fill="#21394D">站位改变，可见区域跟着改变</text>
+<text x="47" y="83" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#617487">绿色区域表示当前几何视域；它不等于玩家已经注意或理解的信息</text>
+<polygon points="56,259 321,259 321,153 692,153 692,577 321,577 321,418 56,418" fill="#FFFFFF" fill-opacity="1.000" stroke="#21394D" stroke-width="4"/>
+<polygon points="321.0,153.0002658840161 321.00000000000006,153.0 321.00102430359505,153.0 691.9997055290797,153.0 692.0,153.0 692.0,153.0001561978302 692.0,576.9988188316561 692.0,577.0 691.9995993076285,577.0 446.79746047322436,577.0 495.90000000000003,433.8999999999999 495.90000000000003,433.89929561690997 495.90000000000003,329.7846880773063 495.90000000000003,329.78444444444426 495.90000000000003,329.7842008123186 495.90000000000003,324.6976754160509 495.90000000000003,324.69744680851056 495.90000000000003,324.6972182016298 495.90000000000003,296.10015712245183 495.90000000000003,296.09999999999997 495.89985137067015,296.1 472.56898277750815,296.1 472.56878306878303,296.1 472.5685833595612,296.1 427.00033950019144,296.1 427.0,296.1 204.6139977598607,418.0 56.00151958742335,418.0 56.00000000000009,417.9999999999999 56.0,417.9994078295914 56.0,302.97925166362063 321.0,259.0 321.0,258.9997440393616 321.0,237.69097236022253 321.0,237.6907216494845 321.0,237.6904709387868" fill="#A8DCC8" fill-opacity="0.706" stroke="#168575" stroke-width="1"/>
+<polygon points="427,296.1 495.90000000000003,296.1 495.90000000000003,433.9 427,433.9" fill="#5D6C7A" fill-opacity="1.000" stroke="none" stroke-width="1"/>
+<text x="461.45000000000005" y="354.4" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="white">柱</text>
+<polyline points="109.0,338.5 130.04857142857142,338.5 151.09714285714284,338.5 172.1457142857143,338.5 193.19428571428568,338.5 214.24285714285713,338.5 235.29142857142855,338.5 256.34000000000003,338.5 277.38857142857137,338.5 298.4371428571428,338.5 319.48571428571427,338.5 340.5342857142857,338.5 361.5828571428571,338.5 363.4,319.2685714285714 363.4,298.22 363.4,277.1714285714286 363.4,256.1228571428572 363.4,235.07428571428574 363.4,214.02571428571437 384.3728571428571,213.95 405.4214285714285,213.95 426.4699999999999,213.95 447.5185714285714,213.95 468.5671428571428,213.95 489.61571428571426,213.95 510.66428571428565,213.95 531.7128571428572,213.95 552.7614285714285,213.95 570.0999999999999,217.65999999999997" fill="none" stroke="#7394CF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="570.0999999999999,217.65999999999997 665.5,365" fill="none" stroke="#168575" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="665.5" cy="365" r="12" fill="#168575" stroke="white" stroke-width="2"/>
+<text x="661.5" y="388" dominant-baseline="text-before-edge" text-anchor="end" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="700" fill="#168575">出口</text>
+<circle cx="570.0999999999999" cy="217.65999999999997" r="12" fill="#4169C1" stroke="white" stroke-width="3"/>
+<text x="585.0999999999999" y="187.65999999999997" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#4169C1">观察点</text>
+<rect x="746" y="145" width="329" height="421" rx="18" fill="white" stroke="none" stroke-width="1"/>
+<text x="772" y="171" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#21394D">俯视 · 全向视域</text>
+<circle cx="784" cy="254" r="8" fill="#4169C1" stroke="none" stroke-width="2"/>
+<text x="805" y="242" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#21394D">观察位置</text>
+<circle cx="784" cy="303" r="8" fill="#9BD4BB" stroke="none" stroke-width="2"/>
+<text x="805" y="291" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#21394D">当前可见区域</text>
+<circle cx="784" cy="352" r="8" fill="#5D6C7A" stroke="none" stroke-width="2"/>
+<text x="805" y="340" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#21394D">不透明障碍</text>
+<rect x="766" y="416" width="289" height="106" rx="12" fill="#E4F3ED" stroke="none" stroke-width="1"/>
+<text x="910" y="438" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#168575">出口进入视域</text>
+<text x="910" y="479" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#617487">位置变化 → 信息变化</text>
+<text x="46" y="625" dominant-baseline="text-before-edge" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#617487">几何示意：不含相机朝向、照明、辨认能力与玩家注意。</text>
+</svg>
