@@ -3,7 +3,7 @@ type: community-translation
 book_id: level-design-book-study
 ---
 
-> 社区中文原译，来自 [dyron503/the-level-design-book-zh](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/pre_production/README.md)。保留原译者内容；对应英文版本可能落后于官网。
+> 社区中文原译，来自 [dyron503/the-level-design-book-zh](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/pre_production/README.md)。保留原译者内容；对应英文版本可能落后于官网。 相对链接已按同一固定版本恢复为远端链接；原译的缺失链接已标出。
 
 # 前期制作
 
@@ -33,8 +33,8 @@ book_id: level-design-book-study
 一个人打 jam 的话，这些问题足矣：
 
 * **精华简介。**&#x31;-2句话描述核心概念，解释它为何有趣。
-* [工具](../../appendix/tools.md)。将使用什么引擎和其它工具？它们适用于本项目吗？你因何作出判断？
-* （最基本的）[范围](scope.md)。关卡有多长？有几个？关卡是大是小，你又如何衡量一个「大关卡」？这些问题衡量项目范围、规模和工作量。
+* [工具](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/appendix/tools.md)。将使用什么引擎和其它工具？它们适用于本项目吗？你因何作出判断？
+* （最基本的）[范围](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/pre_production/scope.md)。关卡有多长？有几个？关卡是大是小，你又如何衡量一个「大关卡」？这些问题衡量项目范围、规模和工作量。
 
 **推荐清单**
 
@@ -49,10 +49,10 @@ book_id: level-design-book-study
 
 如果多于3人一起或者项目横跨三个月之上，多做些规划：
 
-* [节奏](pacing.md)。每个关卡中会发生什么事件？为什么？如何组合这些关卡？
-* [研究](research.md)。列出关卡的灵感/参考。团队成员是否有共同理解和诠释？
-* [世界观](worldbuilding.md)。关卡的背景设定/故事。谁建造了这些地方？关卡结构的形成和功用由哪些因素/情绪主导？
-* （详细的）[范围](scope.md)。每周何时进行哪些工作？什么工作必须完成，又有哪些必要时可以妥协？
+* [节奏](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/pre_production/pacing.md)。每个关卡中会发生什么事件？为什么？如何组合这些关卡？
+* [研究](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/pre_production/research.md)。列出关卡的灵感/参考。团队成员是否有共同理解和诠释？
+* [世界观](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/pre_production/worldbuilding.md)。关卡的背景设定/故事。谁建造了这些地方？关卡结构的形成和功用由哪些因素/情绪主导？
+* （详细的）[范围](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/pre_production/scope.md)。每周何时进行哪些工作？什么工作必须完成，又有哪些必要时可以妥协？
 
 行业内的关卡策划 Steve Lee 在这个视频中介绍了他的工作流。在绘制草图或者打开编辑器前，他首先打开一个文本编辑器，编写关卡内发生事件的大纲。**思考并讨论主要概念**正是规划的核心。
 
@@ -118,11 +118,11 @@ book_id: level-design-book-study
 
 ## 搭建游乐场风格的测试地图
 
-搭建游乐场风格的[白盒](../blockout/)是规划过程的一部分：搭建充满不同层高、房间形状和游戏对象的巨大方形关卡。
+搭建游乐场风格的[白盒](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/blockout/)是规划过程的一部分：搭建充满不同层高、房间形状和游戏对象的巨大方形关卡。
 
 这些简单的游乐场风格测试关卡对于测试游戏机制和玩起来的一般感觉。如果你正在构建自己的角色控制器和玩家物理原型，测试关卡很重要。
 
-_要搭建内部使用的测试关卡，更多信息见_[_关卡体验参数_](../blockout/metrics/)
+_要搭建内部使用的测试关卡，更多信息见_[_关卡体验参数_](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/blockout/metrics/)
 
 
 
@@ -290,11 +290,11 @@ Arkane 内部原型 [_Clockwork Mansion Proof of Concept_](https://www.youtube.c
 ## 下一步怎么办？
 
 * 阅读前期制作的更多细节：
-  * [研究](research.md)对于专注于故事的项目或现实主义项目都很重要。
-  * 单人游戏项目得特别注意[节奏](pacing.md)。
-  * 项目开始时通常规划过大，必须缩小[范围](scope.md)。
-  * 大型叙事项目受益于[世界观设计](worldbuilding.md)工作。
-* 你也可以继续阅读关卡设计的[草图设计](../layout/)阶段。
+  * [研究](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/pre_production/research.md)对于专注于故事的项目或现实主义项目都很重要。
+  * 单人游戏项目得特别注意[节奏](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/pre_production/pacing.md)。
+  * 项目开始时通常规划过大，必须缩小[范围](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/pre_production/scope.md)。
+  * 大型叙事项目受益于[世界观设计](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/pre_production/worldbuilding.md)工作。
+* 你也可以继续阅读关卡设计的[草图设计](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/layout/)阶段。
 
 ## 拓展阅读材料和资源（英语）
 

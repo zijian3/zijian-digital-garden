@@ -3,7 +3,7 @@ type: community-translation
 book_id: level-design-book-study
 ---
 
-> 社区中文原译，来自 [dyron503/the-level-design-book-zh](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/what_is_level_design.md)。保留原译者内容；对应英文版本可能落后于官网。
+> 社区中文原译，来自 [dyron503/the-level-design-book-zh](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/what_is_level_design.md)。保留原译者内容；对应英文版本可能落后于官网。 相对链接已按同一固定版本恢复为远端链接；原译的缺失链接已标出。
 
 # 关卡设计是什么
 
@@ -45,7 +45,7 @@ book_id: level-design-book-study
 
 本书对于卷轴平台游戏、俯视角策略游戏或非战斗型游戏仍然有用。但无论是否有益，大多数关卡设计理论都默认媒介是 3D 射击游戏。这可以追溯到20世纪90年代；关卡策划职位诞生在这一射击游戏盛行的时期。
 
-_关卡策划历史的更多信息见_ [_关卡设计的历史_](culture/history_of_the_level_designer.md)
+_关卡策划历史的更多信息见_ [_关卡设计的历史_](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/culture/history_of_the_level_designer.md)
 
 
 
@@ -63,9 +63,9 @@ _关卡策划历史的更多信息见_ [_关卡设计的历史_](culture/history
 
 ### 关卡设计与场景美术
 
-关卡策划专注塑造玩家行为。在大型工作室中，关卡策划的日常工作包括编写文档、起草[ Layout](process/layout/)、搭建[白盒](process/blockout/)、观察[游戏测试](process/blockout/playtesting/)以及[平衡地图](process/combat/map_balance.md)和设计[遭遇战](process/combat/encounter.md)。
+关卡策划专注塑造玩家行为。在大型工作室中，关卡策划的日常工作包括编写文档、起草[ Layout](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/layout/)、搭建[白盒](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/blockout/)、观察[游戏测试](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/blockout/playtesting/)以及[平衡地图](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/combat/map_balance.md)和设计[遭遇战](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/combat/encounter.md)。
 
-**关卡美术设计师**更关注图形，完善关卡的视觉表现：Ta 们对模型、材质进行[美术加工](process/environment_art/)并添加光照。这些工作看似主要是装饰性质，但良好的场景美术确实支撑体验设计目标，帮助玩家游玩和沉浸。
+**关卡美术设计师**更关注图形，完善关卡的视觉表现：Ta 们对模型、材质进行[美术加工](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/environment_art/)并添加光照。这些工作看似主要是装饰性质，但良好的场景美术确实支撑体验设计目标，帮助玩家游玩和沉浸。
 
 因此，我们可以从两种角度理解关卡设计：
 
@@ -92,7 +92,7 @@ _关卡策划历史的更多信息见_ [_关卡设计的历史_](culture/history
 
 关卡策划有可能花上几天或数周设计一个房间。
 
-但对于尺寸巨大，拥有成百上千房间的战术竞技（battle royale）、开放世界或 MMO 游戏来说，反复推敲一个房间并不现实。**世界设计**和房间设计一样考虑[玩家流动](process/layout/flow/)和[引导](process/blockout/wayfinding.md)但以区块而非房屋为单位，聚落而非地点为重心；也会从更大的范畴而非单个实例层面考量设计。更宏观的设计方法可留出空间给玩家或其它游戏系统——换言之，在这一模式下也需要对空白作填充，免得成品玩起来空虚乏味。
+但对于尺寸巨大，拥有成百上千房间的战术竞技（battle royale）、开放世界或 MMO 游戏来说，反复推敲一个房间并不现实。**世界设计**和房间设计一样考虑[玩家流动](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/layout/flow/)和[引导](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/blockout/wayfinding.md)但以区块而非房屋为单位，聚落而非地点为重心；也会从更大的范畴而非单个实例层面考量设计。更宏观的设计方法可留出空间给玩家或其它游戏系统——换言之，在这一模式下也需要对空白作填充，免得成品玩起来空虚乏味。
 
 要构建情节驱动或剧本式的体验，请像建筑师一样关注每个房间。而对于空间大、玩家多、系统重的游戏来说，用城市规划者的思路做世界设计会更轻松自然。
 
@@ -118,7 +118,7 @@ _关卡策划历史的更多信息见_ [_关卡设计的历史_](culture/history
 
 所以说，你只有通过动手制作关卡……理想情况下，做很多关卡……才能成为关卡策划。
 
-_不知道要做什么？请参阅我们建议的_[_项目列表_](learning/project_plans/)_。_
+_不知道要做什么？请参阅我们建议的_[_项目列表_](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/learning/project_plans/)_。_
 
 
 有时候本书中会用 「地图」 来替代 「关卡」；硬要说的话，地图的意味是空间会更开放，关卡则有着剧本似的倾向。
@@ -148,7 +148,7 @@ _不知道要做什么？请参阅我们建议的_[_项目列表_](learning/proj
 
 大多数关卡设计书籍或过于抽象学术，或过于商业简单。 我们既致力于向读者解释和拓展业界关卡策划之通用术语，又努力保持足够的学术性，削减惰性思维。
 
-许多关卡策划缺乏描述关卡形状和体积的语言，建筑界的[体量](process/blockout/massing/)概念对 Ta 们很有帮助。但很多时候，我们在缺乏背景知识的情况下引用外部知识中的概念；例如，[关键路径](process/layout/critical_path.md)来自工程理论中的关键路径方法：它在工程中用于界定范围和检查依赖性。类似的，当我们缺乏精确的理论和术语时，思维和表达也会相应受限。
+许多关卡策划缺乏描述关卡形状和体积的语言，建筑界的[体量](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/blockout/massing/)概念对 Ta 们很有帮助。但很多时候，我们在缺乏背景知识的情况下引用外部知识中的概念；例如，[关键路径](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/layout/critical_path.md)来自工程理论中的关键路径方法：它在工程中用于界定范围和检查依赖性。类似的，当我们缺乏精确的理论和术语时，思维和表达也会相应受限。
 
 
 
@@ -212,15 +212,15 @@ _不知道要做什么？请参阅我们建议的_[_项目列表_](learning/proj
 
 本书包括四部分：
 
-[流程](broken-reference/)详细介绍了核心关卡设计概念，对于初学者和需要学习关卡设计工作流程和术语的学生来说至关重要。大多数读者应该从这里开始。
+流程〔原译链接缺失〕详细介绍了核心关卡设计概念，对于初学者和需要学习关卡设计工作流程和术语的学生来说至关重要。大多数读者应该从这里开始。
 
-[文化](broken-reference/)从不同角度涵盖了关卡设计趋势，并提供了有关建筑、打光和与关卡设计相关的其他技术历史及简短入门知识。
+文化〔原译链接缺失〕从不同角度涵盖了关卡设计趋势，并提供了有关建筑、打光和与关卡设计相关的其他技术历史及简短入门知识。
 
-[研究](broken-reference/)分析并揭示了特定关卡的工作原理，并附有图表和屏幕截图。
+研究〔原译链接缺失〕分析并揭示了特定关卡的工作原理，并附有图表和屏幕截图。
 
-[教学项目](learning/project_plans/)是为学生和爱好者提供的自学教程和项目创意。教师应检查[教育工作者须知](learning/notes_for_educators.md)。
+[教学项目](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/learning/project_plans/)是为学生和爱好者提供的自学教程和项目创意。教师应检查[教育工作者须知](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/learning/notes_for_educators.md)。
 
-还有一个附录，其中包含包含推荐软件和游戏引擎的工具列表，以及其他关卡设计[资产和资源](appendix/resources/)的链接 （免费模型和纹理，其他关卡设计书籍的推荐等）最后，我们强烈建议加入关卡设计[社区](appendix/communities.md)，仅仅一本书可无法回报你对关卡设计的爱。
+还有一个附录，其中包含包含推荐软件和游戏引擎的工具列表，以及其他关卡设计[资产和资源](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/appendix/resources/)的链接 （免费模型和纹理，其他关卡设计书籍的推荐等）最后，我们强烈建议加入关卡设计[社区](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/appendix/communities.md)，仅仅一本书可无法回报你对关卡设计的爱。
 
 
 
@@ -238,9 +238,9 @@ _不知道要做什么？请参阅我们建议的_[_项目列表_](learning/proj
 
 下一步怎么办？
 
-* 初学者：对流程先有一个总体了解，尤其是[预制作](process/pre_production/)、[草图](process/layout/)和[白盒](process/blockout/)。然后挑选一个[工具](appendix/tools.md)，加入[关卡设计社区](appendix/communities.md)，接着 「去搓几张图」 。
-* 有一定经验：阅读许多教程中会忽视的特定主题，如[节奏设计](process/pre_production/pacing.md)、[玩家流动](process/layout/flow/)、[地图平衡](process/combat/map_balance.md)、[体量设计](process/blockout/massing/)、规划[关卡体验参数](process/blockout/metrics/)和[打光](process/lighting/)。
+* 初学者：对流程先有一个总体了解，尤其是[预制作](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/pre_production/)、[草图](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/layout/)和[白盒](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/blockout/)。然后挑选一个[工具](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/appendix/tools.md)，加入[关卡设计社区](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/appendix/communities.md)，接着 「去搓几张图」 。
+* 有一定经验：阅读许多教程中会忽视的特定主题，如[节奏设计](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/pre_production/pacing.md)、[玩家流动](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/layout/flow/)、[地图平衡](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/combat/map_balance.md)、[体量设计](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/blockout/massing/)、规划[关卡体验参数](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/blockout/metrics/)和[打光](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/lighting/)。
 
 > 我们强烈反对「引导线」或是「形状&色彩心理学」这样的理论。它们要么具有误导性，要么对设计无用或帮助甚少。
 
-* 资深人士：阅读我们的学术设计[研究](process/pre_production/research.md)，也许可以作出你的贡献。
+* 资深人士：阅读我们的学术设计[研究](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/pre_production/research.md)，也许可以作出你的贡献。

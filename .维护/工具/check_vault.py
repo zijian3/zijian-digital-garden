@@ -8,7 +8,7 @@ from urllib.parse import unquote
 
 
 ROOT = Path(__file__).resolve().parents[2]
-IGNORED_PARTS = {".git", ".obsidian", ".维护", ".阅读数据", ".备份", ".归档", ".lark-sync-tmp-assets", "tmp"}
+IGNORED_PARTS = {".git", ".obsidian", ".维护", ".阅读数据", ".备份", ".归档", ".lark-sync-tmp-assets", "tmp", ".trash"}
 REFERENCE_DIRS = {
     "80-参考目录",
     "80-完整表格",
@@ -25,10 +25,40 @@ REFERENCE_DIRS = {
     "90-迭代记录",
     "90-来源与范围",
     "99-数据快照",
+    "英文原文",
+    "社区中文",
+    "中文译文",
+    "双语正文",
 }
-RAW_NOTE_NAMES = {"关卡策划模拟面试记录.md"}
+RAW_NOTE_NAMES = {"关卡策划模拟面试记录.md", "关卡策划模拟面试-原始问答与反馈.md", "这是一个平常的夜晚.md"}
 WIKI_LINK = re.compile(r"!?(?P<link>\[\[([^\]]+)\]\])")
-MARKDOWN_LINK = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
+MARKDOWN_LINK = re.compile(r"!?\[[^\]\n]*\]\((<[^>\n]+>|[^)\n]+)\)")
+
+
+def prose_only(text: str) -> str:
+    """Ignore examples in code fences, inline code, and comments; keep line count."""
+    text = re.sub(r"<!--.*?-->", lambda m: "\n" * m[0].count("\n"), text, flags=re.S)
+    lines = []
+    fence = ""
+    for line in text.splitlines():
+        marker = re.match(r"^\s*(`{3,}|~{3,})", line)
+        if marker:
+            run = marker[1]
+            if not fence:
+                fence = run
+            elif run[0] == fence[0] and len(run) >= len(fence):
+                fence = ""
+            lines.append("")
+        elif fence:
+            lines.append("")
+        else:
+            lines.append(re.sub(r"(`+).*?\1", "", line))
+    return "\n".join(lines)
+
+
+def wiki_target(payload: str) -> str:
+    # Obsidian escapes the alias pipe inside Markdown tables.
+    return payload.split("|", 1)[0].removesuffix("\\").strip()
 
 
 def is_ignored(path: Path) -> bool:
@@ -52,28 +82,40 @@ def markdown_files() -> list[Path]:
 
 
 def candidates_for_wiki(source: Path, target: str, by_stem: dict[str, list[Path]]) -> list[Path]:
-    target = unquote(target.split("#", 1)[0].split("^", 1)[0]).strip()
+    target = unquote(target.split("#", 1)[0]).strip()
     if not target:
-        return []
+        return [source.resolve()]
 
     raw = Path(target)
-    with_suffix = raw if raw.suffix else raw.with_suffix(".md")
+    # A dot may belong to a note title (e.g. "2.1 设计"), rather than an extension.
+    names = [raw] if raw.suffix.casefold() == ".md" else [raw, Path(str(raw) + ".md")]
     candidates: list[Path] = []
 
     if target.startswith(("./", "../")):
-        candidates.append((source.parent / with_suffix).resolve())
+        candidates.extend((source.parent / name).resolve() for name in names)
     elif "/" in target or "\\" in target:
-        candidates.append((ROOT / with_suffix).resolve())
-        candidates.append((source.parent / with_suffix).resolve())
+        candidates.extend((ROOT / name).resolve() for name in names)
+        candidates.extend((source.parent / name).resolve() for name in names)
     else:
-        candidates.extend(by_stem.get(raw.stem.casefold(), []))
+        for parent in [source.parent, ROOT]:
+            local = [(parent / name).resolve() for name in names]
+            existing = [path for path in local if path.exists()]
+            if existing:
+                return existing
+        key = target[:-3] if target.lower().endswith(".md") else target
+        candidates.extend(by_stem.get(key.casefold(), []))
 
     return list(dict.fromkeys(candidates))
 
 
 def resolve_markdown_link(source: Path, target: str) -> Path | None:
-    target = unquote(target.strip().strip("<>"))
-    if not target or target.startswith(("http://", "https://", "mailto:", "obsidian://", "#")):
+    target = unquote(target.strip())
+    if not target.startswith("<"):
+        target = re.sub(r'\s+["\'].*["\']$', '', target)
+    target = target.strip("<>")
+    if not target or target.startswith("#"):
+        return None
+    if re.match(r"^[a-zA-Z][a-zA-Z0-9+.-]*:", target) and not re.match(r"^[a-zA-Z]:[/\\]", target):
         return None
     target = target.split("#", 1)[0]
     return (source.parent / target).resolve()
@@ -85,9 +127,16 @@ def main() -> int:
     for path in files:
         by_stem[path.stem.casefold()].append(path.resolve())
 
+    # Media may also be referenced by its bare filename.
+    for path in ROOT.rglob("*"):
+        if path.is_file() and path.suffix.lower() != ".md" and not is_ignored(path):
+            by_stem[path.name.casefold()].append(path.resolve())
+
     errors: list[str] = []
     warnings: list[str] = []
     inbound: Counter[Path] = Counter()
+    checked_links = 0
+    checked_embeds = 0
 
     for path in files:
         relative = path.relative_to(ROOT)
@@ -125,19 +174,26 @@ def main() -> int:
         ):
             warnings.append(f"LARGE_HUMAN_NOTE {relative} ({path.stat().st_size // 1024} KB)")
 
-        for match in WIKI_LINK.finditer(text):
-            payload = match.group(2).split("|", 1)[0].strip()
+        prose = prose_only(text)
+        for match in WIKI_LINK.finditer(prose):
+            payload = wiki_target(match.group(2))
             candidates = candidates_for_wiki(path, payload, by_stem)
             existing = [candidate for candidate in candidates if candidate.exists()]
+            checked_links += 1
+            checked_embeds += match[0].startswith("!")
             if not existing:
                 errors.append(f"BROKEN_WIKI {relative}: [[{payload}]]")
             elif len(existing) == 1:
                 inbound[existing[0]] += 1
+            else:
+                warnings.append(f"AMBIGUOUS_WIKI {relative}: [[{payload}]]，应补完整路径")
 
-        for match in MARKDOWN_LINK.finditer(text):
+        for match in MARKDOWN_LINK.finditer(prose):
             target = resolve_markdown_link(path, match.group(1))
             if target is None:
                 continue
+            checked_links += 1
+            checked_embeds += match[0].startswith("!")
             if not target.exists():
                 errors.append(f"BROKEN_MD {relative}: ({match.group(1)})")
             else:
@@ -148,13 +204,30 @@ def main() -> int:
         for stem, paths in by_stem.items()
         if len(paths) > 1 and stem != "readme"
     }
+    book_title_groups = 0
     for stem, paths in sorted(duplicate_stems.items()):
+        if all(path.is_relative_to(ROOT / '书架/01-书籍') for path in paths):
+            book_title_groups += 1
+            continue
         joined = ", ".join(str(path.relative_to(ROOT)) for path in paths)
         warnings.append(f"DUPLICATE_TITLE {stem}: {joined}")
+
+    for path in ROOT.rglob("*.base"):
+        if is_ignored(path):
+            continue
+        if re.fullmatch(r"\s*views:\s*-\s*type:\s*table\s*name:\s*视图\s*", path.read_text(encoding="utf-8-sig")):
+            warnings.append(f"EMPTY_BASE {path.relative_to(ROOT)}")
+
+    old_snapshots = ROOT / "04-游戏设计/90-历史记录"
+    if old_snapshots.exists():
+        warnings.append("VISIBLE_BACKUPS 04-游戏设计/90-历史记录：整理副本应退出日常检索")
 
     print(f"Markdown files: {len(files)}")
     print(f"Errors: {len(errors)}")
     print(f"Warnings: {len(warnings)}")
+    print(f"Local links checked: {checked_links} (embeds: {checked_embeds})")
+    print(f"Book reference title groups: {book_title_groups} (translations/book entries; ambiguous links still reported)")
+    print("Scope: local file/media existence; external URLs, headings, and project implementation are not validated.")
     for item in errors:
         print(item)
     for item in warnings:

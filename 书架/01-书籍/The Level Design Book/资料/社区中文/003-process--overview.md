@@ -3,20 +3,20 @@ type: community-translation
 book_id: level-design-book-study
 ---
 
-> 社区中文原译，来自 [dyron503/the-level-design-book-zh](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/quickstart.md)。保留原译者内容；对应英文版本可能落后于官网。
+> 社区中文原译，来自 [dyron503/the-level-design-book-zh](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/quickstart.md)。保留原译者内容；对应英文版本可能落后于官网。 相对链接已按同一固定版本恢复为远端链接；原译的缺失链接已标出。
 
 # 如何制作关卡
 
 大多数 3D 关卡设计项目都经历此过程：
 
-1. [前期制作](quickstart.md#id-1.-yu-zhi-zuo)：规划宏观创意，进行整体体验设计；
-2. [战斗设计](combat/)（可选）：对于包含战斗的游戏，定义玩家和敌人类型，设计它们如何交互；
-3. [绘制关卡草图](layout/)：制作关卡的俯视角 2D 草图；
-4. [搭建白盒](blockout/)：构建基本的游戏内 3D 草图并进行跑测；
-5. [编写脚本](scripting/)：集成事件与行为（任务、委托、门、按钮、人工智能）；
-6. [打光](lighting/)：设置光源，提高深度和可读性；
-7. [场景美术设计](environment_art/)：使用道具和布景技术对关卡进行艺术处理；
-8. [发布](release.md)：记录、宣传和发布项目。
+1. [前期制作](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/quickstart.md#id-1.-yu-zhi-zuo)：规划宏观创意，进行整体体验设计；
+2. [战斗设计](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/combat/)（可选）：对于包含战斗的游戏，定义玩家和敌人类型，设计它们如何交互；
+3. [绘制关卡草图](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/layout/)：制作关卡的俯视角 2D 草图；
+4. [搭建白盒](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/blockout/)：构建基本的游戏内 3D 草图并进行跑测；
+5. [编写脚本](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/scripting/)：集成事件与行为（任务、委托、门、按钮、人工智能）；
+6. [打光](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/lighting/)：设置光源，提高深度和可读性；
+7. [场景美术设计](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/environment_art/)：使用道具和布景技术对关卡进行艺术处理；
+8. [发布](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/release.md)：记录、宣传和发布项目。
 
 如果您不知道从哪里开始，请尝试做所有事情。随着经验的积累，您将了解何时跳过或扩展某个步骤。
 
@@ -38,9 +38,9 @@ Dave“DaveJ”Johnston 为《反恐精英》 1.6 设计的 de_dust 地下通道
 
 关卡/项目间需求各异，没有制作关卡的所谓定式。
 
-* 团队项目需要更充分的[前期制作](quickstart.md#id-1.-yu-zhi-zuo)和规划，在如[节奏设计](pre_production/pacing.md)大纲和[关卡草图](layout/)绘制的流程中投入更多精力。如缺乏足够的沟通和文档，成员难以协作；
-* 战斗游戏/多人地图需要更多的事件调整[白盒](blockout/)，处理[交战点](combat/encounter.md)[地图平衡](combat/map_balance.md)，同时重点关注[跑测](blockout/playtesting/)结果；
-* 相反，[**叙事**](environment_art/storytelling.md)**目的较强的单人游戏关卡**无需在白盒层面纠结太多。听起来不错？但此类游戏开发会遭遇特殊的，难以预料的困境。什么时候一个故事 「足够好」 ？为了达到这一目标，可能要大量迭代[脚本](scripting/)和[场景美术](environment_art/)。如果故事改变，则所有事情要推翻重来，更何况不同元素之间很难保持一致。你是否玩过故事毫无意义的游戏？你的游戏也可能面临同样的问题。
+* 团队项目需要更充分的[前期制作](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/quickstart.md#id-1.-yu-zhi-zuo)和规划，在如[节奏设计](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/pre_production/pacing.md)大纲和[关卡草图](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/layout/)绘制的流程中投入更多精力。如缺乏足够的沟通和文档，成员难以协作；
+* 战斗游戏/多人地图需要更多的事件调整[白盒](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/blockout/)，处理[交战点](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/combat/encounter.md)[地图平衡](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/combat/map_balance.md)，同时重点关注[跑测](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/blockout/playtesting/)结果；
+* 相反，[**叙事**](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/environment_art/storytelling.md)**目的较强的单人游戏关卡**无需在白盒层面纠结太多。听起来不错？但此类游戏开发会遭遇特殊的，难以预料的困境。什么时候一个故事 「足够好」 ？为了达到这一目标，可能要大量迭代[脚本](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/scripting/)和[场景美术](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/environment_art/)。如果故事改变，则所有事情要推翻重来，更何况不同元素之间很难保持一致。你是否玩过故事毫无意义的游戏？你的游戏也可能面临同样的问题。
 
 ## 流程概览
 
@@ -52,7 +52,7 @@ Dave“DaveJ”Johnston 为《反恐精英》 1.6 设计的 de_dust 地下通道
 
 前期制作步骤中的计划通常是文本文档、带有可移动卡片的看板和电子表格。
 
-_有关概念规划的更多信息见_[_预制作_](pre_production/)
+_有关概念规划的更多信息见_[_预制作_](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/pre_production/)
 
 
 
@@ -76,9 +76,9 @@ _有关概念规划的更多信息见_[_预制作_](pre_production/)
 
 如果从头制作格斗游戏的话，可能需要程序和美术深度参与并添加功能和表现后，战斗玩起来才会「感觉良好」；基本上，需要把游戏做得差不多之后才能得到战斗相关的反馈！由于这样做工作量太大，我们建议改造现有的格斗游戏，你可以在预先构建并经过测试的战斗系统上进行练习。
 
-_设计战斗、武器和敌人的更多信息见_[_战斗设计_](combat/)
+_设计战斗、武器和敌人的更多信息见_[_战斗设计_](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/combat/)
 
-_推荐修改的格斗游戏列表见_[_工具_](../appendix/tools.md)
+_推荐修改的格斗游戏列表见_[_工具_](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/appendix/tools.md)
 
 
 
@@ -104,7 +104,7 @@ _推荐修改的格斗游戏列表见_[_工具_](../appendix/tools.md)
 
 关卡草图通常是俯视角 2D 平面图，等轴测图/透视图也很常见。绘制关卡草图的重点并不在于美观，而是信息传达！它是玩家可以去哪里做什么的可视规划。
 
-_视觉空间规划的更多信息见_[_绘制关卡草图_](layout/)
+_视觉空间规划的更多信息见_[_绘制关卡草图_](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/layout/)
 
 
 
@@ -148,13 +148,13 @@ _视觉空间规划的更多信息见_[_绘制关卡草图_](layout/)
 
 通过编写脚本，将行为、事件和游戏逻辑集成到关卡中。
 
-[门脚本](layout/typology/gates.md)是游戏开发中最困难的问题之一。火车和移动平台更加复杂。最好从按钮和收集品开始。
+[门脚本](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/layout/typology/gates.md)是游戏开发中最困难的问题之一。火车和移动平台更加复杂。最好从按钮和收集品开始。
 
-任务目标、支线、过场动画、动作编排——以及任何人工智能控制/战斗系统/[遭遇战设计](combat/encounter.md)——通常依赖于脚本。如果你害怕编程，不用担心，许多游戏引擎和工具集都有特殊的脚本语言和工具来简化编程。
+任务目标、支线、过场动画、动作编排——以及任何人工智能控制/战斗系统/[遭遇战设计](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/combat/encounter.md)——通常依赖于脚本。如果你害怕编程，不用担心，许多游戏引擎和工具集都有特殊的脚本语言和工具来简化编程。
 
 在关卡设计领域，脚本编写者往往被低估。但正是脚本赋予了关卡生命力，将地图转化为可玩的体验。
 
-_使得关卡可玩的更多信息见_[_编写脚本_](scripting/)
+_使得关卡可玩的更多信息见_[_编写脚本_](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/scripting/)
 
 
 
@@ -178,7 +178,7 @@ _使得关卡可玩的更多信息见_[_编写脚本_](scripting/)
 
 虽然行业更多将打光视为装饰性的场景美术工作，但我们认为光照具备重要的游戏性作用，设计时需要灯光师/场景美术设计师与关卡策划深入协商。
 
-_光照设计的更多信息见_[_打光_](lighting/)
+_光照设计的更多信息见_[_打光_](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/lighting/)
 
 
 
@@ -202,7 +202,7 @@ _光照设计的更多信息见_[_打光_](lighting/)
 
 许多人觉得视觉包装是「有趣的部分」；初学者通常在缺乏充分规划、草图设计或白盒验证之时过早开始美术包装。改变关卡并重做所有美术资产很昂贵，这让早期的设计错误难以修正。一定要克制住这种冲动，不要急于开始做场景美术！
 
-_对关卡进行视觉包装的更多信息见_[_场景美术_](environment_art/)
+_对关卡进行视觉包装的更多信息见_[_场景美术_](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/environment_art/)
 
 
 
@@ -228,7 +228,7 @@ _对关卡进行视觉包装的更多信息见_[_场景美术_](environment_art/
 
 初学者通常在这一阶段投入的时间不足，Ta 们假设项目自身就能传达设计信息；但如果观看者不知道项目内设计点存在于何处的话，自然也很难知道开发者的工作做在哪里了。
 
-_发布关卡/构筑作品集的更多信息见_[_发布_](release.md)
+_发布关卡/构筑作品集的更多信息见_[_发布_](https://github.com/dyron503/the-level-design-book-zh/blob/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/release.md)
 
 ## 回顾
 
@@ -240,5 +240,5 @@ _发布关卡/构筑作品集的更多信息见_[_发布_](release.md)
 
 ## 下一步怎么办？
 
-* 从头开始 — 了解关卡设计的[前期制作](pre_production/)过程。即便只做一点点计划，也可能有很大帮助；它将帮你弄清自己在做什么。
-* 在日常工作中，大多数关卡策划会重点关注[关卡草图](layout/)和[关卡白盒](blockout/)。
+* 从头开始 — 了解关卡设计的[前期制作](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/pre_production/)过程。即便只做一点点计划，也可能有很大帮助；它将帮你弄清自己在做什么。
+* 在日常工作中，大多数关卡策划会重点关注[关卡草图](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/layout/)和[关卡白盒](https://github.com/dyron503/the-level-design-book-zh/tree/62abae7ef9f35cc168bbe8fd957270a5962c19e7/process/blockout/)。

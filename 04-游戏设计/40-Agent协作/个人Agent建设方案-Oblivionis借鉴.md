@@ -43,7 +43,7 @@
 
 ### 阶段 2：补三项任务技能（优先级最高）
 
-放在 `C:\Users\ss176\.dsh\skills\<技能名>\SKILL.md`，文件采用带 `name`、`description` 的 YAML frontmatter；DSH 0.2.2 的文件系统技能提供器会扫描用户技能根并按需加载，见[安装版技能文档](<C:/Users/ss176/AppData/Local/Programs/DeepSeek Harness/resources/app.asar/dsh/node_modules/@deepseek-ai/dsh-skill-filesystem/README.md>)。
+放在 `C:\Users\ss176\.dsh\skills\<技能名>\SKILL.md`，文件采用带 `name`、`description` 的 YAML frontmatter；DSH 0.2.2 的文件系统技能提供器会扫描用户技能根并按需加载，见安装版技能文档（历史安装包内部路径：`C:/Users/ss176/AppData/Local/Programs/DeepSeek Harness/resources/app.asar/dsh/node_modules/@deepseek-ai/dsh-skill-filesystem/README.md`）。
 
 | 拟建技能 | 触发场景 | 必做步骤 | 成功输出 |
 | --- | --- | --- | --- |
@@ -64,7 +64,7 @@
 
 ### 阶段 4：再决定是否做独立预设
 
-当常驻规则与三个技能经过真实任务试用后，再设计名为“子健协作”的独立预设，保留 DSH 标准预设作为对照。DSH 当前的预设应通过**独立 bundle 声明**创建，而不是覆盖标准预设或直接编辑安装包；安装和验收参照[安装版预设说明](<C:/Users/ss176/AppData/Local/Programs/DeepSeek Harness/resources/app.asar/dsh/node_modules/@deepseek-ai/dsh-agent-preset/skills/dsh-doc/references/compositions.md>)。
+当常驻规则与三个技能经过真实任务试用后，再设计名为“子健协作”的独立预设，保留 DSH 标准预设作为对照。DSH 当前的预设应通过**独立 bundle 声明**创建，而不是覆盖标准预设或直接编辑安装包；安装和验收参照安装版预设说明（历史安装包内部路径：`C:/Users/ss176/AppData/Local/Programs/DeepSeek Harness/resources/app.asar/dsh/node_modules/@deepseek-ai/dsh-agent-preset/skills/dsh-doc/references/compositions.md`）。
 
 - 预设只负责身份、默认工作原则与所需工具组合；项目事实仍留在思维库和工程里。
 - 先做 Full 版。Fast 版只有在量化出明显延迟/上下文成本后才做；削减工具必须以**实际需要**为准，不照搬同事的屏蔽清单。
@@ -93,4 +93,4 @@
 
 - 同事包的[使用说明](<C:/Users/ss176/Downloads/DSH-Oblivionis-Portable-0.12.1-win-x64/DSH-Oblivionis/README-使用说明.md>)与[预设配置](<C:/Users/ss176/Downloads/DSH-Oblivionis-Portable-0.12.1-win-x64/DSH-Oblivionis/data/harness/profiles/web/node_modules/@local/dsh-sakiko-openclaw-preset/cordis.patch.yml>)。
 - 其中的[事实核对技能](<C:/Users/ss176/Downloads/DSH-Oblivionis-Portable-0.12.1-win-x64/DSH-Oblivionis/templates/skills/magiscapes-fact-check/SKILL.md>)、[记忆维护技能](<C:/Users/ss176/Downloads/DSH-Oblivionis-Portable-0.12.1-win-x64/DSH-Oblivionis/templates/skills/eternal-memory-maintenance/SKILL.md>)、[决策简报技能](<C:/Users/ss176/Downloads/DSH-Oblivionis-Portable-0.12.1-win-x64/DSH-Oblivionis/templates/skills/decision-briefing/SKILL.md>)。
-- 当前安装版的[预设规范](<C:/Users/ss176/AppData/Local/Programs/DeepSeek Harness/resources/app.asar/dsh/node_modules/@deepseek-ai/dsh-agent-preset/skills/dsh-doc/references/compositions.md>)与[技能发现规范](<C:/Users/ss176/AppData/Local/Programs/DeepSeek Harness/resources/app.asar/dsh/node_modules/@deepseek-ai/dsh-skill-filesystem/README.md>)。
+- 当前安装版的预设规范（历史安装包内部路径：`C:/Users/ss176/AppData/Local/Programs/DeepSeek Harness/resources/app.asar/dsh/node_modules/@deepseek-ai/dsh-agent-preset/skills/dsh-doc/references/compositions.md`）与技能发现规范（历史安装包内部路径：`C:/Users/ss176/AppData/Local/Programs/DeepSeek Harness/resources/app.asar/dsh/node_modules/@deepseek-ai/dsh-skill-filesystem/README.md`）。
