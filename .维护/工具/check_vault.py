@@ -8,7 +8,7 @@ from urllib.parse import unquote
 
 
 ROOT = Path(__file__).resolve().parents[2]
-IGNORED_PARTS = {".git", ".obsidian", ".维护", ".阅读数据", ".备份", ".归档", ".lark-sync-tmp-assets", "tmp", ".trash"}
+IGNORED_PARTS = {".git", ".obsidian", ".维护", ".备份", ".归档", ".lark-sync-tmp-assets", "tmp", ".trash"}
 REFERENCE_DIRS = {
     "80-参考目录",
     "80-完整表格",
@@ -25,10 +25,6 @@ REFERENCE_DIRS = {
     "90-迭代记录",
     "90-来源与范围",
     "99-数据快照",
-    "英文原文",
-    "社区中文",
-    "中文译文",
-    "双语正文",
 }
 RAW_NOTE_NAMES = {"关卡策划模拟面试记录.md", "关卡策划模拟面试-原始问答与反馈.md", "这是一个平常的夜晚.md"}
 WIKI_LINK = re.compile(r"!?(?P<link>\[\[([^\]]+)\]\])")
@@ -204,11 +200,7 @@ def main() -> int:
         for stem, paths in by_stem.items()
         if len(paths) > 1 and stem != "readme"
     }
-    book_title_groups = 0
     for stem, paths in sorted(duplicate_stems.items()):
-        if all(path.is_relative_to(ROOT / '书架/01-书籍') for path in paths):
-            book_title_groups += 1
-            continue
         joined = ", ".join(str(path.relative_to(ROOT)) for path in paths)
         warnings.append(f"DUPLICATE_TITLE {stem}: {joined}")
 
@@ -226,7 +218,6 @@ def main() -> int:
     print(f"Errors: {len(errors)}")
     print(f"Warnings: {len(warnings)}")
     print(f"Local links checked: {checked_links} (embeds: {checked_embeds})")
-    print(f"Book reference title groups: {book_title_groups} (translations/book entries; ambiguous links still reported)")
     print("Scope: local file/media existence; external URLs, headings, and project implementation are not validated.")
     for item in errors:
         print(item)

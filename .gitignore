@@ -3,19 +3,9 @@
 .obsidian/workspaces.json
 
 # Keep third-party plugins and device-specific plugin state local by default.
-# The Guided Reading Assistant runtime is tracked because the vault's .base
-# files depend on its custom views.
 .obsidian/plugins/*
-!.obsidian/plugins/guided-reading-assistant/
-!.obsidian/plugins/guided-reading-assistant/**
-.obsidian/plugins/guided-reading-assistant/project-sync/
-.obsidian/plugins/guided-reading-assistant/sessions/
-.obsidian/plugins/guided-reading-assistant/data.json
-.obsidian/plugins/guided-reading-assistant/reading-tools.json
-.obsidian/plugins/guided-reading-assistant/reading-tools.json.bak
 
-# Track the enabled-plugin list so another checkout activates the bundled plugin.
-# Entries whose runtime remains ignored still need a local install.
+# Track the enabled-plugin list; plugin runtimes need a local install.
 
 # Local trash and operating-system files
 .trash/
@@ -30,5 +20,5 @@ __pycache__/
 .pytest_cache/
 tmp/
 
-# Local recovery archives may contain plugin settings and history.
+# Local recovery archives.
 .维护/归档/

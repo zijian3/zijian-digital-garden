@@ -63,6 +63,8 @@ REFERENCE_ONLY = {
     "种植玩法思维导图", "自动化", "自动化机关&谜题房间随想",
     "道具生成系统（画板）", "祭坛系统迭代",
     "预制地图程序填充功能策划案", "预制地图蔓延填充功能策划案",
+    # This former wrapper contained no task flow; do not recreate it on sync.
+    "任务流程",
 }
 
 NAME_OVERRIDES = {
@@ -131,7 +133,9 @@ def render_sheet(source, display, url):
 
 def planned_notes(manifest, source_root):
     notes = {}
-    skipped = {"empty": [], "reference": [], "snapshot": []}
+    ambiguous_targets = set()
+    skipped = {"empty": [], "reference": [], "snapshot": [], "retired": [], "ambiguous": [], "protected": []}
+    previous = json.loads(VIEW_MANIFEST.read_text(encoding="utf-8")) if VIEW_MANIFEST.exists() else {}
     for key, item in manifest.items():
         kind = item.get("kind")
         title = item.get("title", "未命名")
@@ -148,6 +152,25 @@ def planned_notes(manifest, source_root):
             raise ValueError(f"Missing or ambiguous export for {title}: {sources}")
         category = category_for(title)
         target = Path(category) / (safe_name(display) + ".md")
+        # Reuse a note's maintained location after directory organization.
+        existing = [path for path in PROJECT.rglob(target.name) if path.is_file()]
+        if len(existing) == 1:
+            target = existing[0].relative_to(PROJECT)
+            if target in notes or target in ambiguous_targets:
+                notes.pop(target, None)
+                ambiguous_targets.add(target)
+                skipped["ambiguous"].append(title)
+                skipped["protected"].append(target.as_posix())
+                continue
+        elif len(existing) > 1:
+            skipped["ambiguous"].append(title)
+            skipped["protected"].extend(path.relative_to(PROJECT).as_posix() for path in existing)
+            continue
+        elif target.as_posix() in previous:
+            # A previously imported file has been retired or renamed. An import
+            # must not silently restore its old path alongside curated content.
+            skipped["retired"].append(title)
+            continue
         if target in notes:
             for suffix in ("补充", "另一份", "第三份", "第四份", "第五份"):
                 candidate = Path(category) / (safe_name(f"{display}（{suffix}）") + ".md")
@@ -192,6 +215,9 @@ def build_view(source_root, dry_run=False):
         current[name] = digest(data)
     for name, old_hash in previous.items():
         if name == "README.md":
+            continue
+        if name in skipped["protected"]:
+            current[name] = old_hash
             continue
         if name not in current:
             target = PROJECT / name
