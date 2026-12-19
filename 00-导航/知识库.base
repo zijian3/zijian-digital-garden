@@ -1,6 +1,0 @@
-views:
-  - type: cards
-    name: 视图
-    cardSize: 450
-    markers: none
-    imageFit: contain

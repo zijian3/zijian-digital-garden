@@ -4,7 +4,7 @@
 
 ## 收录范围
 
-- 共 42 条中文主提示词：40 条 `chat`，2 条 `text`。
+- 来源目录登记 42 条中文主提示词：40 条 `chat`，2 条 `text`。当前保留 41 条可读正文（39 条 `chat`、2 条 `text`），另有 1 条损坏导出缺口。
 - 只收录名称不以 `_EN`、`_JA`、`_ES` 结尾的主版本；英语、日语和西班牙语本地化版本未收录。
 - 每条保存 2026-11-11 抓取时的 Langfuse `latest` 版本、角色顺序、变量占位符、Markdown 和代码块原文。
 - 本目录不合并同类提示词，也不判断提示词是否仍被运行时调用；需要确认使用状态时应回到代码、配置或 Langfuse 观察记录。
@@ -23,7 +23,7 @@
 | [[关卡-放置物资产筛选]] | `LEVEL_ASSET_SELECTION_PROMPT` | v15 | chat | 2026/10/30 20:36:53 |
 | [[道具-强度等级判定]] | `ITEM_TIER_DETECTION` | v13 | chat | 2026/10/30 20:36:52 |
 | [[道具-属性关键词设计]] | `ITEM_KEYWORD_EXTRACTION` | v17 | chat | 2026/10/30 20:36:51 |
-| [[道具-类型判定]] | `ITEM_TYPE_DETECTION` | v16 | chat | 2026/10/30 20:36:51 |
+| 道具类型判定（原导出损坏） | `ITEM_TYPE_DETECTION` | v16 | chat | 2026/10/30 20:36:51 |
 | [[角色-职业选择]] | `PROFESSION_SELECTION` | v19 | chat | 2026/10/30 02:46:51 |
 | [[角色记忆-群聊记忆价值评估]] | `NPC_EVALUATE_GROUP_CHAT_VALUE` | v12 | chat | 2026/10/30 02:46:51 |
 | [[角色记忆-群聊内容总结]] | `NPC_SUMMARY_GROUP_CHAT_PROMPT` | v12 | chat | 2026/10/30 02:46:51 |
@@ -55,3 +55,7 @@
 | [[角色-描述转视觉标签]] | `CHARACTER_DESCRIPTION_TRANSLATION` | v15 | chat | 2026/9/11 13:18:49 |
 | [[世界观-奥兹大陆设定]] | `WORLD_SETTING` | v5 | chat | 2026/2/3 14:21:50 |
 | [[角色-通用角色描述资料]] | `CHARACTER_GENERAL_DESCRIPTION` | v2 | text | 2025/10/29 08:23:45 |
+
+## 缺失的导出
+
+`ITEM_TYPE_DETECTION` v16 的原导出正文几乎全部为问号，已退出使用。目录保留来源名称、版本与创建时间；需要使用时从 Langfuse 取回对应版本，不按其他类型表猜填原提示词。此处缺失指本地导出，不代表线上功能未实现。

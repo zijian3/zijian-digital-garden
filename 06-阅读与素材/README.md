@@ -1,11 +1,14 @@
 # 阅读与素材
 
-这里保存可能支持未来阅读、学习和创作的资源入口，不追求收藏完整。
+- [[06-阅读与素材/阅读与学习路线|阅读与学习路线]]：历史方向记录，来源状态在文内说明。
+- [[06-阅读与素材/哲学与精神分析书单|哲学与精神分析书单]]：书目线索，不代表已读或认同。
+- [[06-阅读与素材/灵感作品清单|灵感作品清单]]：音乐、影视与动画。
 
-- [[阅读与学习路线]]：当前学习路径。
-- [[哲学与精神分析书单]]：书目与阅读线索。
-- [[灵感作品清单]]：可能影响创作的作品。
-- [[书架/书架首页|书架]]：实际阅读入口、书籍资料与个人阅读记录；插件使用和设计文档归在书架的插件维护目录。
+## 关卡设计练习来源
 
-只有当资源与当前问题产生关系时，才继续提炼为设计方法或 [[03-哲思啊/10-议题/README|议题]]；纯链接收藏不自动扩张。
+以下是原《设计练习》采用的课程与项目来源，按实际问题选用：
 
+- The Level Design Book：[Notes for educators](https://book.leveldesignbook.com/learning/notes)、[Project plans](https://book.leveldesignbook.com/learning/projects)、[Classic Combat](https://book.leveldesignbook.com/learning/projects/classic-combat)。
+- [未完成项目页](https://book.leveldesignbook.com/learning/projects/unfinished-wip-pages)与[发布阶段](https://book.leveldesignbook.com/process/release)。原笔记指出部分项目尚未完成；课程周数与作业规模不作为个人学习要求。
+
+阅读带来的问题、感受与理解变化写回相应主题，新的书名和链接可以先留作线索。
