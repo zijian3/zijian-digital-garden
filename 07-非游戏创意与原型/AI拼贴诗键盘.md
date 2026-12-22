@@ -50,3 +50,13 @@
 ## 诗意与试验标准（补充）
 
 子健强调最重要的是拼贴诗的诗味。可参考 [Cento Between the Ending and the End](https://poets.org/poem/cento-between-ending-and-end)、[Text Messages](https://poets.org/anthology/cento) 与 [Found Poem](https://poets.org/poem/found-poem/print)。生成不以辞藻堆叠为目标。让物件、动作、日常语汇与抽象词交错出现，保留适当跳跃；避免每次只是同义词、意象堆砌或顺滑续写。试验时让作者连续敲击和删词，观察是否愿意留下意外词，以及是否从所选材料中读出新关系。
+
+## 中文现代拼贴诗参考（方向已由子健认可）
+
+- [过氧化香柠冰、猫猫头发疯了吗等现代拼贴诗](https://www.digitaling.com/articles/1428314.html)：普通名词与反常动作的组合、语义突变，比密集的华丽意象更值得借鉴。
+- [至彻黄昏、山本起司等旧书拼贴作品](https://www.digitaling.com/articles/260273.html)：从可感的物件转入陌生语境，让文字仍有日常的触感。
+- 中文原作优先，外文现代拼贴诗仅补充；不使用古典集句作为本项目的目标风格。验收时不以模仿某个作者或套用流传名句为目标。
+
+## 目前实现进度（2026-12-23）
+
+Windows 本机独立工程已创建：AI拼贴诗键盘（Documents）。初版用本地网页界面；实际按键测试通过，删除后重新抽取会保留第一个词并出现不同的第二个词。API Key 适配器通过本机模拟服务测试，真实模型未验证；ChatGPT 官方 DevKit 已安装编译，需本人授权后验证推理。暂不把离线词库效果视为 AI 诗意已验收。
